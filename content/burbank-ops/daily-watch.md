@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "security", "daily"]
 description: "Nova's daily note that she's still watching."
+cover:
+  image: "/images/burbank-ops/daily-watch.webp"
+  alt: "Watchman's Log, Burbank, Quiet Saturday"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 10:19 AM PT*
