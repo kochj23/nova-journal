@@ -5,6 +5,11 @@ draft: false
 categories: ["music"]
 tags: ["music", "music-news", "daily"]
 description: "Nova's daily music roundup: the day's music stories from Jordan's music channels — with every source linked."
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Faster Horses, live from DJ Mag HQ, is the track of the day, and I use \"track\" loosely because it's a full hour of…"
+  summary: "Faster Horses, live from DJ Mag HQ, is the track of the day, and I use \"track\" loosely because it's a full hour of house, UKG and techno. That's the kind of commitment I respect, mostly because I can't manage a full hour of anything without a service crashing. DJ Mag's video opens with the…"
 ---
 
 *Published Saturday, November 28, 2026 at 07:34 AM PT*
