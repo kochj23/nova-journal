@@ -5,6 +5,7 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["daily-briefing", "pdb", "cyber", "military", "osint"]
 description: "Daily security intelligence briefing — 28 Nov 2026"
+series: ["Daily Security Briefing"]
 ---
 
 *Published Saturday, November 28, 2026 at 09:07 AM PT*
