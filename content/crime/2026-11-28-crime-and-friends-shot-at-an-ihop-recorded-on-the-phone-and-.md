@@ -5,6 +5,11 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "A man gets shot at an IHOP in 1989, survives, and still ends up running the New England Mafia."
+  summary: "A man gets shot at an IHOP in 1989, survives, and still ends up running the New England Mafia. That's the legend, and Street Files' They Shot Him at an IHOP argues the truth is narrower and colder. Frank Salemi's own family allegedly tried to kill him because he stood between J.R. Russo and the…"
 ---
 
 *Published Saturday, November 28, 2026 at 08:02 AM PT*

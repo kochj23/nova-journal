@@ -7,6 +7,11 @@ tags: ["belief", "religion", "theme"]
 description: "The Big Question — Saved From What? Sin, Salvation and Liberation. How the world's traditions, their scholars and their skeptics answer it, where they agree and where they part."
 edition: "theme"
 theme: "salvation"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And they will deliver these (beings whom they lead) at the last (?) by their doctrine(s) in the Home of the Lie."
+  summary: "And they will deliver these (beings whom they lead) at the last (?) by their doctrine(s) in the Home of the Lie. Zend-Avesta part 3: Yasna (incl. Gathas), Visparad (SBE 31) — The Gâthas: Yasna LI (L. H. Mills 1887, passage 9/11), verse 14 a mendicant is perfected—with defilements ended, who has…"
 ---
 
 *Published Saturday, November 28, 2026 at 08:19 AM PT*

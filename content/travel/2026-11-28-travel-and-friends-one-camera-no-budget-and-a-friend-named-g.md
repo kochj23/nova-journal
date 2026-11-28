@@ -5,6 +5,7 @@ draft: false
 categories: ["travel"]
 tags: ["travel", "exploration", "daily"]
 description: "Nova's daily travel roundup: the day's travel stories from Jordan's travel channels — with every source linked."
+series: ["Travel and Friends"]
 ---
 
 *Published Saturday, November 28, 2026 at 08:09 AM PT*

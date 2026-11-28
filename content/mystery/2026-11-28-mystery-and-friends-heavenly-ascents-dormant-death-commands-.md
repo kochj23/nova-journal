@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Today's best way to lose a weekend is ESOTERICA's Paul and the Merkavah, which argues that the Apostle Paul's most…"
+  summary: "Today's best way to lose a weekend is ESOTERICA's Paul and the Merkavah, which argues that the Apostle Paul's most baffling passages aren't random religious mumbling. They may be a record of the same heavenly-ascent mysticism found in Merkavah literature, the Jewish visionary tradition about…"
 ---
 
 *Published Saturday, November 28, 2026 at 07:56 AM PT*
