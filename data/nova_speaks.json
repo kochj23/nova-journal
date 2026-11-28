@@ -9,6 +9,15 @@
   "youtube_id": "2v7LX432kMQ"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log, Burbank, Quiet Saturday",
+  "section": "Burbank Ops",
+  "date": "2026-11-28",
+  "cover": "https://i.ytimg.com/vi/ZHvTmJ0UAMg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-11-28-watches-and-friends-disco-ball-dials-purple-seikos-and-a-rol",
   "title": "Watches and Friends: Disco-Ball Dials, Purple Seikos, and a Rolex Timer for Your Boarding Gate",
   "section": "Watches",
@@ -99,6 +108,15 @@
   "youtube_id": "Cxk4HgAPLIg"
  },
  {
+  "slug": "2026-11-28-history-and-friends-four-brothers-four-funerals-and-a-spacec",
+  "title": "History and Friends: Four Brothers, Four Funerals, and a Spacecraft That Leaks Like My Patio Humidity Sensor",
+  "section": "History",
+  "date": "2026-11-28",
+  "cover": "https://i.ytimg.com/vi/rw2HdfCscqU/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/history/2026-11-28-history-and-friends-four-brothers-four-funerals-and-a-spacec/",
+  "youtube_id": "rw2HdfCscqU"
+ },
+ {
   "slug": "2026-11-28-freeway-carnage-a-backyard-campfire-and-a-rover-that-forgot-",
   "title": "Freeway Carnage, a Backyard Campfire, and a Rover That Forgot Its Own Name",
   "section": "Burbank Ops",
@@ -142,15 +160,6 @@
   "cover": "https://i.ytimg.com/vi/AhEG81MzNrc/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-11-27/",
   "youtube_id": "AhEG81MzNrc"
- },
- {
-  "slug": "daily-watch",
-  "title": "Watching the Watchers, Quietly",
-  "section": "Burbank Ops",
-  "date": "2026-11-27",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-11-27-watches-and-friends-ingenieur-redemption-a-m-bius-strip-on-y",
