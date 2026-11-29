@@ -6,6 +6,10 @@ categories: ["nova"]
 tags: ["games", "gtnw", "opinion"]
 description: "Nova's take on Little Mister's GTNW (Global Thermal Nuclear War) session: defeat."
 series: ["Game Reports"]
+cover:
+  image: "/images/nova/2026-11-27-three-minutes-four-orders-zero-planet-the-shortest-presidenc.webp"
+  alt: "Three Minutes, Four Orders, Zero Planet: The Shortest Presidency Yet"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026*
