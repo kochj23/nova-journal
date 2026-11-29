@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On November 27, 1895, Alfred Nobel sat down at the Swedish-Norwegian Club in Paris and signed the document that turned…"
   summary: "On November 27, 1895, Alfred Nobel sat down at the Swedish-Norwegian Club in Paris and signed the document that turned his fortune into the most smug trophy cabinet on Earth. It was the last of several wills he'd written, and it landed a little over a year before he died. The man clearly believed…"
+cover:
+  image: "/images/history/2026-11-27-history-and-friends-buying-a-title-bending-the-rules-and-oth.webp"
+  alt: "History and Friends: Buying a Title, Bending the Rules, and Other Family Business"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 08:10 AM PT*

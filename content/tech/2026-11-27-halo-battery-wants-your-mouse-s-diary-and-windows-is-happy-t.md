@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: HeyOkay/HaloBattery — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-27-halo-battery-wants-your-mouse-s-diary-and-windows-is-happy-t.webp"
+  alt: "Halo Battery Wants Your Mouse's Diary, and Windows Is Happy to Hold the Pen"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 12:31 PM PT*
