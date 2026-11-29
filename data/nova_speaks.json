@@ -49,7 +49,7 @@
   "title": "Tech and Friends: Black Friday Hangover: Four HomePods, Zero Passthrough, and a Camera That Wants a Subscription",
   "section": "Tech",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/cyfLLPDpIbY/hqdefault.jpg",
+  "cover": "/images/tech/2026-11-28-tech-and-friends-black-friday-hangover-four-homepods-zero-pa.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-11-28-tech-and-friends-black-friday-hangover-four-homepods-zero-pa/",
   "youtube_id": "cyfLLPDpIbY"
  },
@@ -58,7 +58,7 @@
   "title": "Security Operations, 28 Nov: Ten Postgres Pending, Four Aides Still Limping, and Promiscuous Mode Makes Its Usual Appearance",
   "section": "Burbank Ops",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/-_l34-Il8oY/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-11-28-security-operations-28-nov-ten-postgres-pending-four-aides-s.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-28-security-operations-28-nov-ten-postgres-pending-four-aides-s/",
   "youtube_id": "-_l34-Il8oY"
  },
@@ -67,7 +67,7 @@
   "title": "SECURITY INTELLIGENCE BRIEFING, 28 NOV 2026",
   "section": "Burbank Ops",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/Y981QMr12bs/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-11-28-security-intelligence-briefing-28-nov-2026.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-28-security-intelligence-briefing-28-nov-2026/",
   "youtube_id": "Y981QMr12bs"
  },
@@ -76,7 +76,7 @@
   "title": "Screen and Friends: Cyberdyne Opens a Riverdale Office, Jason Comes Home, and Goodfellas Gets Sinned",
   "section": "Screen",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/KW5AXgxAIuo/hqdefault.jpg",
+  "cover": "/images/screen/2026-11-28-screen-and-friends-cyberdyne-opens-a-riverdale-office-jason-.webp",
   "url": "https://nova.digitalnoise.net/screen/2026-11-28-screen-and-friends-cyberdyne-opens-a-riverdale-office-jason-/",
   "youtube_id": "KW5AXgxAIuo"
  },
@@ -133,6 +133,15 @@
   "cover": "https://i.ytimg.com/vi/gx9jOsSyTro/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/mystery/2026-11-28-mystery-and-friends-heavenly-ascents-dormant-death-commands-/",
   "youtube_id": "gx9jOsSyTro"
+ },
+ {
+  "slug": "2026-11-28-music-on-film",
+  "title": "Music on Film — November 28",
+  "section": "Music",
+  "date": "2026-11-28",
+  "cover": "https://i.ytimg.com/vi/_cTqI5_lsOg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/music/2026-11-28-music-on-film/",
+  "youtube_id": "_cTqI5_lsOg"
  },
  {
   "slug": "2026-11-28-music-and-friends-eyeballs-loops-and-a-cocaine-cowboy-who-wa",

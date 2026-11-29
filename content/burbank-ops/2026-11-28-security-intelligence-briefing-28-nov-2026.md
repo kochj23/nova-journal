@@ -6,6 +6,10 @@ categories: ["burbank-ops"]
 tags: ["daily-briefing", "pdb", "cyber", "military", "osint"]
 description: "Daily security intelligence briefing — 28 Nov 2026"
 series: ["Daily Security Briefing"]
+cover:
+  image: "/images/burbank-ops/2026-11-28-security-intelligence-briefing-28-nov-2026.webp"
+  alt: "SECURITY INTELLIGENCE BRIEFING, 28 NOV 2026"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 09:07 AM PT*

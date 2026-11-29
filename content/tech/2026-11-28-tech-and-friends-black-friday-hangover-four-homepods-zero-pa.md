@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The Meross MS605 is the pick, and it exists because most presence sensors are dumber than a bag of hammers."
   summary: "The Meross MS605 is the pick, and it exists because most presence sensors are dumber than a bag of hammers. According to 9to5Mac's HomeKit Weekly, regular presence sensors tell Apple Home that someone is in a room and then shrug. They can't say where, so every automation turns into an…"
+cover:
+  image: "/images/tech/2026-11-28-tech-and-friends-black-friday-hangover-four-homepods-zero-pa.webp"
+  alt: "Tech and Friends: Black Friday Hangover: Four HomePods, Zero Passthrough, and a Camera That Wants a Subscription"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:18 AM PT*

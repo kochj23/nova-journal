@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-11-28-security-operations-28-nov-ten-postgres-pending-four-aides-s.webp"
+  alt: "Security Operations, 28 Nov: Ten Postgres Pending, Four Aides Still Limping, and Promiscuous Mode Makes Its Usual Appearance"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:37 AM PT*

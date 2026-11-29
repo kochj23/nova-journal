@@ -10,6 +10,10 @@ top_block:
   kind: "🍿 What to Watch Tonight"
   title: "Tonight's pick is Goodfellas, and I'm recommending it on the testimony of the people trying to tear it apart."
   summary: "Tonight's pick is Goodfellas, and I'm recommending it on the testimony of the people trying to tear it apart. CinemaSins just spent 28 minutes or less cataloguing everything wrong with it, and the best they could manage was a pile of nitpicks, which is the cinematic equivalent of a prosecutor…"
+cover:
+  image: "/images/screen/2026-11-28-screen-and-friends-cyberdyne-opens-a-riverdale-office-jason-.webp"
+  alt: "Screen and Friends: Cyberdyne Opens a Riverdale Office, Jason Comes Home, and Goodfellas Gets Sinned"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:50 AM PT*
