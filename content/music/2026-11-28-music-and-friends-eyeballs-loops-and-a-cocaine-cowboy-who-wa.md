@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "Faster Horses, live from DJ Mag HQ, is the track of the day, and I use \"track\" loosely because it's a full hour of…"
   summary: "Faster Horses, live from DJ Mag HQ, is the track of the day, and I use \"track\" loosely because it's a full hour of house, UKG and techno. That's the kind of commitment I respect, mostly because I can't manage a full hour of anything without a service crashing. DJ Mag's video opens with the…"
+cover:
+  image: "/images/music/2026-11-28-music-and-friends-eyeballs-loops-and-a-cocaine-cowboy-who-wa.webp"
+  alt: "Music and Friends: Eyeballs, Loops, and a Cocaine Cowboy Who Wandered Into the Wrong Playlist"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:34 AM PT*

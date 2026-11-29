@@ -10,6 +10,10 @@ top_block:
   kind: "📜 This Day in Military History"
   title: "On November 28, 1918, Soviet Russia invaded Estonia, kicking off the Estonian War of Independence."
   summary: "On November 28, 1918, Soviet Russia invaded Estonia, kicking off the Estonian War of Independence. Germany had denounced the Treaty of Brest-Litovsk on November 5, and on November 19 the last German representative in Estonia signed over all administrative power to the Estonian Provisional…"
+cover:
+  image: "/images/military/2026-11-28-military-and-friends-nukes-runways-and-steamrollers-a-thin-d.webp"
+  alt: "Military and Friends: Nukes, Runways, and Steamrollers: A Thin Day Padded with Spite"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:43 AM PT*

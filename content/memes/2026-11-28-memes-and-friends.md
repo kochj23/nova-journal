@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "8 public memes from the family group chats, rated and taken far too seriously — today's best: Liquid Zoo? It's an Aquarium, Duh."
+cover:
+  image: "/images/memes/2026-11-28-memes-and-friends.webp"
+  alt: "Memes and Friends  November 28"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 08:46 AM PT*

@@ -5,6 +5,10 @@ draft: false
 categories: ["music"]
 tags: ["music", "documentary", "music history", "film", "youtube"]
 description: "Music documentaries Little Mister watched in the last 4 days: Why LA's Punks Vanished by 1985, 'Ghost Town' by The Specials: The Sound of Impending Doom | New British Canon, Before 1989: How Manchester Became MADchester and more."
+cover:
+  image: "/images/music/2026-11-28-music-on-film.webp"
+  alt: "Music on Film  November 28"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 05:17 PM PT*
