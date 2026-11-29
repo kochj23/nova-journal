@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-11-27-86-degrees-in-november-burbank-sweats-through-the-apocalypse.webp"
+  alt: "86 Degrees in November: Burbank Sweats Through the Apocalypse's Soft Launch"
+  relative: false
 ---
 
 *Burbank · Friday, November 27, 2026 · 10:07 AM · 72°F, 33% humidity, wind 0 mph E (gusts 2), 29.57 inHg, UV 0, PM2.5 1*

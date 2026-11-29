@@ -12,6 +12,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "Two traditions, two answers to who counts as \"us.\" One is a monastic order fed by a lay donor."
   summary: "Two traditions, two answers to who counts as \"us.\" One is a monastic order fed by a lay donor. The other is a company of devotees defined by God's favor, with caste explicitly demoted. Then Kūṭadanta served and satisfied the mendicant Saṅgha headed by the Buddha with his own hands with delicious…"
+cover:
+  image: "/images/belief/2026-11-27-belief-and-friends-the-big-question-belonging-congregation-s.webp"
+  alt: "Belief and Friends  The Big Question: Belonging: Congregation, Sangha and Ummah"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 08:16 AM PT*

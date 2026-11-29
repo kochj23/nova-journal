@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "avengers", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Avengers."
+cover:
+  image: "/images/burbank-ops/2026-11-29-everyone-is-assembled-except-the-one-with-the-hammer.webp"
+  alt: "Everyone Is Assembled Except the One With the Hammer"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 09:01 AM PT*

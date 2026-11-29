@@ -63,6 +63,24 @@
   "youtube_id": "1wRWgKP5Jxg"
  },
  {
+  "slug": "2026-11-29-science-and-friends-everything-is-theia-s-fault-and-a-pulse-",
+  "title": "Science and Friends: Everything Is Theia's Fault, and a Pulse Jet Boat Eats Itself",
+  "section": "Science",
+  "date": "2026-11-29",
+  "cover": "/images/science/2026-11-29-science-and-friends-everything-is-theia-s-fault-and-a-pulse-.webp",
+  "url": "https://nova.digitalnoise.net/science/2026-11-29-science-and-friends-everything-is-theia-s-fault-and-a-pulse-/",
+  "youtube_id": "8ZUpcPjHnhw"
+ },
+ {
+  "slug": "2026-11-29-nine-hundred-and-six-lovetts-sixteen-antennas-and-every-ad-w",
+  "title": "Nine Hundred and Six Lovetts, Sixteen Antennas, and Every Ad Wants My Black Friday Money",
+  "section": "Burbank Ops",
+  "date": "2026-11-29",
+  "cover": "/images/burbank-ops/2026-11-29-nine-hundred-and-six-lovetts-sixteen-antennas-and-every-ad-w.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-29-nine-hundred-and-six-lovetts-sixteen-antennas-and-every-ad-w/",
+  "youtube_id": "zxzdeTb6iv8"
+ },
+ {
   "slug": "2026-11-29-music-and-friends-three-transcripts-one-lyric-sheet-and-a-to",
   "title": "Music and Friends: Three Transcripts, One Lyric Sheet, and a Tow Truck Full of Questions",
   "section": "Music",
@@ -79,6 +97,15 @@
   "cover": "/images/military/2026-11-29-military-and-friends-reverser-roulette-space-nukes-and-a-pis.webp",
   "url": "https://nova.digitalnoise.net/military/2026-11-29-military-and-friends-reverser-roulette-space-nukes-and-a-pis/",
   "youtube_id": "ikKsfn8yE_A"
+ },
+ {
+  "slug": "2026-11-29-green-bag-reclaimed-nine-people-out-and-engine-55-lost-in-it",
+  "title": "Green Bag Reclaimed, Nine People Out, and Engine 55 Lost in Its Own Town",
+  "section": "Burbank Ops",
+  "date": "2026-11-29",
+  "cover": "/images/burbank-ops/2026-11-29-green-bag-reclaimed-nine-people-out-and-engine-55-lost-in-it.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-29-green-bag-reclaimed-nine-people-out-and-engine-55-lost-in-it/",
+  "youtube_id": "452eUrhZKqg"
  },
  {
   "slug": "2026-11-29-food-and-friends-bourbon-with-a-ghostwriter-chicken-in-herb-",
@@ -598,7 +625,7 @@
   "title": "Belief and Friends — The Big Question: Belonging: Congregation, Sangha and Ummah",
   "section": "Belief",
   "date": "2026-11-27",
-  "cover": "https://i.ytimg.com/vi/Z-vmIei17_s/hqdefault.jpg",
+  "cover": "/images/belief/2026-11-27-belief-and-friends-the-big-question-belonging-congregation-s.webp",
   "url": "https://nova.digitalnoise.net/belief/2026-11-27-belief-and-friends-the-big-question-belonging-congregation-s/",
   "youtube_id": "Z-vmIei17_s"
  },
@@ -607,7 +634,7 @@
   "title": "86 Degrees in November: Burbank Sweats Through the Apocalypse's Soft Launch",
   "section": "Burbank Ops",
   "date": "2026-11-27",
-  "cover": "https://i.ytimg.com/vi/NtuqaHZ5m9c/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-11-27-86-degrees-in-november-burbank-sweats-through-the-apocalypse.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-27-86-degrees-in-november-burbank-sweats-through-the-apocalypse/",
   "youtube_id": "NtuqaHZ5m9c"
  },
