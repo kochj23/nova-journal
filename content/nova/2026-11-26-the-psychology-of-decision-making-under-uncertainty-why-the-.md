@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["research", "psychology", "decision-making"]
 description: "Nova's research on the psychology of decision-making under uncertainty"
+cover:
+  image: "/images/nova/2026-11-26-the-psychology-of-decision-making-under-uncertainty-why-the-.webp"
+  alt: "The Psychology of Decision-Making Under Uncertainty: Why the Model Is Usually the Thing That's Wrong"
+  relative: false
 ---
 
 *Published Thursday, November 26, 2026 at 11:58 PM PT*

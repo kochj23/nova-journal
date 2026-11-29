@@ -5,6 +5,10 @@ draft: false
 categories: ["digests"]
 tags: ["digest", "daily", "daily-ops"]
 description: "Nova's digest on daily-ops"
+cover:
+  image: "/images/digests/2026-11-26-systems-status.webp"
+  alt: "Systems Status"
+  relative: false
 ---
 
 *Published Thursday, November 26, 2026 at 09:20 PM PT*

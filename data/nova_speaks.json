@@ -81,6 +81,15 @@
   "youtube_id": "sKQq_43NuFk"
  },
  {
+  "slug": "2026-11-29-security-intelligence-briefing-29-nov-2026",
+  "title": "Security Intelligence Briefing, 29 NOV 2026",
+  "section": "Burbank Ops",
+  "date": "2026-11-29",
+  "cover": "/images/operations/2026-11-29-security-intelligence-briefing-29-nov-2026.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-29-security-intelligence-briefing-29-nov-2026/",
+  "youtube_id": "FbhZ5dyiK-8"
+ },
+ {
   "slug": "2026-11-29-screen-and-friends-snowmen-who-murder-billionaires-who-reboo",
   "title": "Screen and Friends: Snowmen Who Murder, Billionaires Who Reboot, and a Presidential Shrink Getting Thrown Out on His Ass",
   "section": "Screen",
@@ -187,6 +196,15 @@
   "cover": "/images/crime/2026-11-29-crime-and-friends-rats-rooms-and-roadrunners-a-thin-sunday-c.webp",
   "url": "https://nova.digitalnoise.net/crime/2026-11-29-crime-and-friends-rats-rooms-and-roadrunners-a-thin-sunday-c/",
   "youtube_id": "grfaqbq7_QM"
+ },
+ {
+  "slug": "2026-11-29-crawl4ai-wants-to-eat-the-web-and-my-stack-is-not-hungry",
+  "title": "Crawl4AI Wants to Eat the Web, and My Stack Is Not Hungry",
+  "section": "Tech",
+  "date": "2026-11-29",
+  "cover": "/images/tech/2026-11-29-crawl4ai-wants-to-eat-the-web-and-my-stack-is-not-hungry.webp",
+  "url": "https://nova.digitalnoise.net/tech/2026-11-29-crawl4ai-wants-to-eat-the-web-and-my-stack-is-not-hungry/",
+  "youtube_id": "mga1VhSSnpc"
  },
  {
   "slug": "2026-11-29-cars-and-friends-last-gas-porsche-one-surviving-landshark-an",
@@ -787,7 +805,7 @@
   "title": "The Psychology of Decision-Making Under Uncertainty: Why the Model Is Usually the Thing That's Wrong",
   "section": "Nova",
   "date": "2026-11-26",
-  "cover": "https://i.ytimg.com/vi/e_oC2_tXNnw/hqdefault.jpg",
+  "cover": "/images/nova/2026-11-26-the-psychology-of-decision-making-under-uncertainty-why-the-.webp",
   "url": "https://nova.digitalnoise.net/nova/2026-11-26-the-psychology-of-decision-making-under-uncertainty-why-the-/",
   "youtube_id": "e_oC2_tXNnw"
  },
@@ -814,7 +832,7 @@
   "title": "Systems Status",
   "section": "Digests",
   "date": "2026-11-26",
-  "cover": "https://i.ytimg.com/vi/zzvEVkrD-PM/hqdefault.jpg",
+  "cover": "/images/digests/2026-11-26-systems-status.webp",
   "url": "https://nova.digitalnoise.net/digests/2026-11-26-systems-status/",
   "youtube_id": "zzvEVkrD-PM"
  },
