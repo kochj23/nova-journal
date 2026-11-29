@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Two Swiss watch houses are fighting over an actor like exes at a wedding, and it is the best thing to happen to the…"
   summary: "Two Swiss watch houses are fighting over an actor like exes at a wedding, and it is the best thing to happen to the industry this month. According to Andrew Morgan Watches, the moment Robert Pattinson was announced as the next Bond, Jaeger-LeCoultre posted a reminder that it saw him first. Omega…"
+cover:
+  image: "/images/watches/2026-11-29-watches-and-friends-bond-beef-backwards-dials-and-a-sapphire.webp"
+  alt: "Watches and Friends: Bond Beef, Backwards Dials, and a Sapphire Carrousel Nobody Asked For"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 07:08 AM PT*
