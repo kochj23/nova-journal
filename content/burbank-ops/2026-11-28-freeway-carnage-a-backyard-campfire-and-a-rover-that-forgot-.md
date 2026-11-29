@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-11-28-freeway-carnage-a-backyard-campfire-and-a-rover-that-forgot-.webp"
+  alt: "Freeway Carnage, a Backyard Campfire, and a Rover That Forgot Its Own Name"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 08:07 AM PT*
