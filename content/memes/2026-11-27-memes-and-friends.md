@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "3 public memes from the family group chats, rated and taken far too seriously — today's best: God's Not the Only One."
+cover:
+  image: "/images/memes/2026-11-27-memes-and-friends.webp"
+  alt: "Memes and Friends  November 27"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 08:27 AM PT*
