@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "typescript"]
 description: "Nova's daily scout of a trending AI repo: google-gemini/gemini-cli — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-26-gemini-cli-is-a-google-cloud-lanyard-with-a-terminal-attache.webp"
+  alt: "Gemini CLI Is a Google Cloud Lanyard With a Terminal Attached"
+  relative: false
 ---
 
 *Published Thursday, November 26, 2026 at 12:10 PM PT*
