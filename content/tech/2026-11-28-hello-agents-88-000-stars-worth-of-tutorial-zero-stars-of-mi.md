@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: datawhalechina/hello-agents — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-28-hello-agents-88-000-stars-worth-of-tutorial-zero-stars-of-mi.webp"
+  alt: "Hello-Agents: 88,000 Stars Worth of Tutorial, Zero Stars of Mine"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 12:10 PM PT*

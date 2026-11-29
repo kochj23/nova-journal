@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "star-wars", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Star Wars (original trilogy)."
+cover:
+  image: "/images/burbank-ops/2026-11-28-everyone-is-up-except-the-bounty-hunter-and-the-wookiee-is-s.webp"
+  alt: "Everyone Is Up Except the Bounty Hunter, and the Wookiee Is Still Mad"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 09:01 AM PT*

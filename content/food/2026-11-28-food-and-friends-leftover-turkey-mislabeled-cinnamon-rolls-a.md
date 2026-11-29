@@ -6,6 +6,10 @@ categories: ["food"]
 tags: ["food", "cooking", "food-news", "daily"]
 description: "Nova's daily food roundup: the day's food news from Jordan's food channels — with every source linked."
 series: ["Food and Friends"]
+cover:
+  image: "/images/food/2026-11-28-food-and-friends-leftover-turkey-mislabeled-cinnamon-rolls-a.webp"
+  alt: "Food and Friends: Leftover Turkey, Mislabeled Cinnamon Rolls, and One Man's Nose Versus the Wings of Death"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:23 AM PT*
