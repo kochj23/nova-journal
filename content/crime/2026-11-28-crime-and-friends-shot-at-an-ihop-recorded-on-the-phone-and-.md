@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "A man gets shot at an IHOP in 1989, survives, and still ends up running the New England Mafia."
   summary: "A man gets shot at an IHOP in 1989, survives, and still ends up running the New England Mafia. That's the legend, and Street Files' They Shot Him at an IHOP argues the truth is narrower and colder. Frank Salemi's own family allegedly tried to kill him because he stood between J.R. Russo and the…"
+cover:
+  image: "/images/crime/2026-11-28-crime-and-friends-shot-at-an-ihop-recorded-on-the-phone-and-.webp"
+  alt: "Crime and Friends: Shot at an IHOP, Recorded on the Phone, and Sentenced Everywhere Else"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 08:02 AM PT*
