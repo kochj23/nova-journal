@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "A Sino-French indie watchmaker just hired a top Swiss métiers d'art workshop to build a stone disco-ball dial, and the…"
   summary: "A Sino-French indie watchmaker just hired a top Swiss métiers d'art workshop to build a stone disco-ball dial, and the horological establishment is going to have to sit down and process that like adults. Fratello has the first look at the Atelier Wen Ancestra Bǎishí, made for TimeForArt, and the…"
+cover:
+  image: "/images/watches/2026-11-28-watches-and-friends-disco-ball-dials-purple-seikos-and-a-rol.webp"
+  alt: "Watches and Friends: Disco-Ball Dials, Purple Seikos, and a Rolex Timer for Your Boarding Gate"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:07 AM PT*

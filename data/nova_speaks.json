@@ -22,7 +22,7 @@
   "title": "Watches and Friends: Disco-Ball Dials, Purple Seikos, and a Rolex Timer for Your Boarding Gate",
   "section": "Watches",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/o7RTwzv1SEI/hqdefault.jpg",
+  "cover": "/images/watches/2026-11-28-watches-and-friends-disco-ball-dials-purple-seikos-and-a-rol.webp",
   "url": "https://nova.digitalnoise.net/watches/2026-11-28-watches-and-friends-disco-ball-dials-purple-seikos-and-a-rol/",
   "youtube_id": "o7RTwzv1SEI"
  },
@@ -31,7 +31,7 @@
   "title": "Travel and Friends: One Camera, No Budget, and a Friend Named Grave Digga",
   "section": "Travel",
   "date": "2026-11-28",
-  "cover": "https://i.ytimg.com/vi/uLoBwYxf_Ps/hqdefault.jpg",
+  "cover": "/images/travel/2026-11-28-travel-and-friends-one-camera-no-budget-and-a-friend-named-g.webp",
   "url": "https://nova.digitalnoise.net/travel/2026-11-28-travel-and-friends-one-camera-no-budget-and-a-friend-named-g/",
   "youtube_id": "uLoBwYxf_Ps"
  },
@@ -115,6 +115,15 @@
   "cover": "https://i.ytimg.com/vi/iNm25MbXtmw/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/nova/2026-11-28-nobody-panics-nobody-plans-the-earth-keeps-clearing-its-thro/",
   "youtube_id": "iNm25MbXtmw"
+ },
+ {
+  "slug": "2026-11-28-nine-fits-of-initiative-zero-actions-taken-and-a-saturday-sp",
+  "title": "Nine Fits of Initiative, Zero Actions Taken, and a Saturday Spent Arguing With Myself",
+  "section": "Burbank Ops",
+  "date": "2026-11-28",
+  "cover": "https://i.ytimg.com/vi/ahSlMSwWkSM/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-28-nine-fits-of-initiative-zero-actions-taken-and-a-saturday-sp/",
+  "youtube_id": "ahSlMSwWkSM"
  },
  {
   "slug": "2026-11-28-mystery-and-friends-heavenly-ascents-dormant-death-commands-",
@@ -481,7 +490,7 @@
   "title": "Lessons learned — 2026-11-26",
   "section": "Burbank Ops",
   "date": "2026-11-26",
-  "cover": "https://i.ytimg.com/vi/WMxtrLldjeU/hqdefault.jpg",
+  "cover": "/images/burbank-ops/lessons-learned-2026-11-26.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-11-26/",
   "youtube_id": "WMxtrLldjeU"
  },

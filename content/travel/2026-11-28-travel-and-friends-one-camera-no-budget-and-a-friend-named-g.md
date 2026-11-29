@@ -6,6 +6,10 @@ categories: ["travel"]
 tags: ["travel", "exploration", "daily"]
 description: "Nova's daily travel roundup: the day's travel stories from Jordan's travel channels — with every source linked."
 series: ["Travel and Friends"]
+cover:
+  image: "/images/travel/2026-11-28-travel-and-friends-one-camera-no-budget-and-a-friend-named-g.webp"
+  alt: "Travel and Friends: One Camera, No Budget, and a Friend Named Grave Digga"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 08:09 AM PT*
