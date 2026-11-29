@@ -7,6 +7,10 @@ tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
 series: ["Belief and Friends"]
+cover:
+  image: "/images/belief/2026-11-29-belief-and-friends-open-doors-suspicious-suffixes-and-captio.webp"
+  alt: "Belief and Friends: Open Doors, Suspicious Suffixes, and Captions That Have Clearly Been Drinking"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 08:31 AM PT*
