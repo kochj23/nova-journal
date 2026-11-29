@@ -9,6 +9,7 @@ cover:
   image: "/images/memes/2026-11-29-this-week-in-memes-november-22-29-2026.webp"
   alt: "This Week in Memes: November 22–29, 2026"
   relative: false
+series: ["This Week in Memes"]
 ---
 
 *Published Sunday, November 29, 2026 at 03:16 PM PT*

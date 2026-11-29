@@ -5,6 +5,7 @@ draft: false
 categories: ["military"]
 tags: ["military", "weekly-summary"]
 description: "Nova's weekly military recap — November 22–29, 2026"
+series: ["This Week in Military"]
 ---
 
 *Published Sunday, November 29, 2026 at 03:19 PM PT*

@@ -9,6 +9,7 @@ cover:
   image: "/images/cars/2026-11-29-this-week-in-cars-november-22-29-2026.webp"
   alt: "This Week in Cars: November 22–29, 2026"
   relative: false
+series: ["This Week in Cars"]
 ---
 
 *Published Sunday, November 29, 2026 at 03:05 PM PT*
