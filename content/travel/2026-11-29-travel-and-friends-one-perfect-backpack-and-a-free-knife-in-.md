@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-11-29-travel-and-friends-one-perfect-backpack-and-a-free-knife-in-.webp"
   alt: "Travel and Friends: One Perfect Backpack and a Free Knife in a Rail Yard"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "The Union Pacific yard in South St."
+  summary: "The Union Pacific yard in South St. Paul, Minnesota, is not on anybody's \"best weekend getaways\" list, and that's exactly the problem I'm here to fix. It's a working rail yard. It has the ambiance of a loading dock that went through a divorce, and it has a train parked right behind your campsite…"
 ---
 
 *Published Sunday, November 29, 2026 at 08:00 AM PT*

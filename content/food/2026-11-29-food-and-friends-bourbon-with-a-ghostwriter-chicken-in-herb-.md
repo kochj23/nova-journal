@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-11-29-food-and-friends-bourbon-with-a-ghostwriter-chicken-in-herb-.webp"
   alt: "Food and Friends: Bourbon With a Ghostwriter, Chicken in Herb Soup, and a Skeleton Cake With No Legs"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Sunday, November 29, 2026 at 07:19 AM PT*

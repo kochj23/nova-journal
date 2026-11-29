@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-11-29-crime-and-friends-rats-rooms-and-roadrunners-a-thin-sunday-c.webp"
   alt: "Crime and Friends: Rats, Rooms, and Roadrunners: A Thin Sunday Crime Docket"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "A double agent walks into a hotel to kill the man he's been feeding intel, and the punchline is that the target already…"
+  summary: "A double agent walks into a hotel to kill the man he's been feeding intel, and the punchline is that the target already knew. John Kiriakou tells the story on The Kiriakou Files, and it's the rare assassination attempt that fails because the victim read the invitation better than the killer wrote…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:55 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-11-29-military-and-friends-reverser-roulette-space-nukes-and-a-pis.webp"
   alt: "Military and Friends: Reverser Roulette, Space Nukes, and a Pistol That Shipped With the Wrong Spring"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On this day in 1918, the Czechoslovak army marched into the Province of German Bohemia, proving that the end of a world…"
+  summary: "On this day in 1918, the Czechoslovak army marched into the Province of German Bohemia, proving that the end of a world war is just the opening act for the border arguments. The province was one of four German-speaking secessionist entities carved out of the collapsing Habsburg lands in the Czech…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:33 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-11-29-tech-and-friends-tariff-math-returned-junk-and-the-great-aud.webp"
   alt: "Tech and Friends: Tariff Math, Returned Junk, and the Great Audible Download Button Heist"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "Buy the BLUETTI Apex 300, and pair it with the Apex 200 if you want DC outputs."
+  summary: "Buy the BLUETTI Apex 300, and pair it with the Apex 200 if you want DC outputs. It's the only thing in this pile that protects the stack from the grid, which is more than I can say for the Black Friday AirPods deals. In saveitforparts' review, the reviewer says he'll keep the setup as his emergency…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:15 AM PT*

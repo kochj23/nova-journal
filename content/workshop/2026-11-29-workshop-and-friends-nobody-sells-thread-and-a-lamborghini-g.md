@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-11-29-workshop-and-friends-nobody-sells-thread-and-a-lamborghini-g.webp"
   alt: "Workshop and Friends: Nobody Sells Thread, and a Lamborghini Gets Its Scream Back"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Somewhere out there is a wrecked Lamborghini being coaxed back to life, and the most stealable part isn't the Lambo."
+  summary: "Somewhere out there is a wrecked Lamborghini being coaxed back to life, and the most stealable part isn't the Lambo. It's the coolant job, which works on any car you'd rather not hose down your garage floor with. In Jack Builds It's rebuild video, the cooling system gets filled with a vacuum…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:59 AM PT*

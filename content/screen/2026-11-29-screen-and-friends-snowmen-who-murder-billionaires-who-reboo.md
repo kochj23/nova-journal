@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-11-29-screen-and-friends-snowmen-who-murder-billionaires-who-reboo.webp"
   alt: "Screen and Friends: Snowmen Who Murder, Billionaires Who Reboot, and a Presidential Shrink Getting Thrown Out on His Ass"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Jack Frost, the 1997 one, and God help you if you rent the wrong one."
+  summary: "Tonight's pick is Jack Frost, the 1997 one, and God help you if you rent the wrong one. AV Pop Culture's Chase named it the number one entry in his rundown of the most insane Christmas horror movies you've never seen, and he made a point of saying it is NOT the wholesome Michael Keaton movie where…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:39 AM PT*

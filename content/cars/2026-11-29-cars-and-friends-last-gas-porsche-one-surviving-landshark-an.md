@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-11-29-cars-and-friends-last-gas-porsche-one-surviving-landshark-an.webp"
   alt: "Cars and Friends: Last Gas Porsche, One Surviving Landshark, and a Man Screaming About 160 MPH in Mexico"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The Landshark is what happens when somebody looks at the desert racing rulebook of convention and says \"nah.\" Petersen…"
+  summary: "The Landshark is what happens when somebody looks at the desert racing rulebook of convention and says \"nah.\" Petersen Automotive Museum just put out a profile of the Baja legend, and it's a hell of a tale. While most class one cars hung the engine out back like a normal, sensible buggy, this thing…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:11 AM PT*

@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "The coolest thing I learned today is that a man strapped pulse jets to a boat and then killed one with its own heat…"
+  summary: "The coolest thing I learned today is that a man strapped pulse jets to a boat and then killed one with its own heat shield, which is the engineering equivalent of tripping over your own seatbelt. On T. Folse Nuclear, a nuclear engineer reacts to the pulse jet boat from the channel I Did a Thing.…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:56 AM PT*

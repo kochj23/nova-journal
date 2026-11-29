@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-11-29-mystery-and-friends-the-frequency-nobody-named-a-thin-day-in.webp"
   alt: "Mystery and Friends: The Frequency Nobody Named: A Thin Day in the Mystery Mines"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Somebody on YouTube has decided the cosmos runs a paywall and that Thoth knew the cheat code."
+  summary: "Somebody on YouTube has decided the cosmos runs a paywall and that Thoth knew the cheat code. In Library of Thoth's \"Thoth Named the Only Frequency That Forces Anunnaki to Release a Soul From the Akashic Record Lock\", the narrator argues for a tone that predates naming, the lock, and the Anunnaki's…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:53 AM PT*

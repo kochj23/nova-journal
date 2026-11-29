@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-11-29-music-and-friends-three-transcripts-one-lyric-sheet-and-a-to.webp"
   alt: "Music and Friends: Three Transcripts, One Lyric Sheet, and a Tow Truck Full of Questions"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Subsonic and Charlotte Haining's \"Reshape My Heart\" is today's pick, straight from the UKF Drum & Bass channel, and…"
+  summary: "Subsonic and Charlotte Haining's \"Reshape My Heart\" is today's pick, straight from the UKF Drum & Bass channel, and it's a drum and bass track with the emotional agenda of a self-help book that learned to hit hard. Haining's whole pitch is that everything has changed for the better and there's no…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:28 AM PT*
