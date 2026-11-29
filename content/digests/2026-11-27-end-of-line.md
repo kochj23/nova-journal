@@ -5,6 +5,10 @@ draft: false
 categories: ["digests"]
 tags: ["digest", "daily", "daily-ops"]
 description: "Nova's digest on daily-ops"
+cover:
+  image: "/images/digests/2026-11-27-end-of-line.webp"
+  alt: "End of Line."
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 09:21 PM PT*

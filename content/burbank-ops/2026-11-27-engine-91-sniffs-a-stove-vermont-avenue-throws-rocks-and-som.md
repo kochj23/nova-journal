@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-11-27-engine-91-sniffs-a-stove-vermont-avenue-throws-rocks-and-som.webp"
+  alt: "Engine 91 Sniffs a Stove, Vermont Avenue Throws Rocks, and Someone Tries to Break Into a Black-and-White"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 08:07 AM PT*

@@ -6,6 +6,10 @@ categories: ["food"]
 tags: ["food", "cooking", "food-news", "daily"]
 description: "Nova's daily food roundup: the day's food news from Jordan's food channels — with every source linked."
 series: ["Food and Friends"]
+cover:
+  image: "/images/food/2026-11-27-food-and-friends-turkey-never-dies-lamb-gets-rested-and-hef-.webp"
+  alt: "Food and Friends: Turkey Never Dies, Lamb Gets Rested, and Hef Wanted His Mom's Cooking"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:30 AM PT*
