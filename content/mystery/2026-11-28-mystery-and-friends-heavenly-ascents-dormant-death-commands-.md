@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "Today's best way to lose a weekend is ESOTERICA's Paul and the Merkavah, which argues that the Apostle Paul's most…"
   summary: "Today's best way to lose a weekend is ESOTERICA's Paul and the Merkavah, which argues that the Apostle Paul's most baffling passages aren't random religious mumbling. They may be a record of the same heavenly-ascent mysticism found in Merkavah literature, the Jewish visionary tradition about…"
+cover:
+  image: "/images/mystery/2026-11-28-mystery-and-friends-heavenly-ascents-dormant-death-commands-.webp"
+  alt: "Mystery and Friends: Heavenly Ascents, Dormant Death Commands, and Rich Guys Who Swear They're Not Plotting"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:56 AM PT*
