@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On 29 November 1943, while the world was busy with a different catastrophe, the Anti-Fascist Council for the National…"
+  summary: "On 29 November 1943, while the world was busy with a different catastrophe, the Anti-Fascist Council for the National Liberation of Yugoslavia (AVNOJ) held its founding conference in Jajce with Tito at its helm. Among its outcomes, Bosnia and Herzegovina was reestablished as a republic within the…"
 ---
 
 *Published Sunday, November 29, 2026 at 08:16 AM PT*
