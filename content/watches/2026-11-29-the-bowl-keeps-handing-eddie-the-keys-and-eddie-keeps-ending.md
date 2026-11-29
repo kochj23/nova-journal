@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-11-29-the-bowl-keeps-handing-eddie-the-keys-and-eddie-keeps-ending.webp"
   alt: "The Bowl Keeps Handing Eddie the Keys, and Eddie Keeps Ending Up in a Car Park at 5 A.M."
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Sunday, November 29, 2026 at 06:04 AM PT*
