@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "steal", "python"]
 description: "Nova's daily scout of a trending AI repo: unclecode/crawl4ai — verdict STEAL."
+cover:
+  image: "/images/tech/2026-11-29-crawl4ai-wants-to-eat-the-web-and-my-stack-is-not-hungry.webp"
+  alt: "Crawl4AI Wants to Eat the Web, and My Stack Is Not Hungry"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 12:10 PM PT*
