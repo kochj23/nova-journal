@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 28 Nov 2026"
+cover:
+  image: "/images/burbank-ops/2026-11-28-breaking-malibu-evacuation-warning-for-debris-flows-plus-a-5.webp"
+  alt: "BREAKING: Malibu evacuation warning for debris flows, plus a 5.0 quake and its aftershocks off the LA coast"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 11:14 PM PT*

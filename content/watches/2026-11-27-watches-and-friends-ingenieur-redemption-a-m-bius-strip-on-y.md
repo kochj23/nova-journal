@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "The watch world lost one of its loudest voices this week, and the bastard did it quietly."
   summary: "The watch world lost one of its loudest voices this week, and the bastard did it quietly. French designer Alain Silberstein died on November 25, aged 76, and Time+Tide Watches led the remembrance by calling him \"the architect who made watchmaking more colourful.\" That's the polite version. The…"
+cover:
+  image: "/images/watches/2026-11-27-watches-and-friends-ingenieur-redemption-a-m-bius-strip-on-y.webp"
+  alt: "Watches and Friends: Ingenieur Redemption, a Möbius Strip on Your Wrist, and One Tourbillon Dive Watch Everyone Wants Dead"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:07 AM PT*

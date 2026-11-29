@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-11-27-the-watch-stream-flew-to-shanghai-left-the-watches-at-home-a.webp"
+  alt: "The Watch Stream Flew to Shanghai, Left the Watches at Home, and Called It Thanksgiving"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 06:09 AM PT*
