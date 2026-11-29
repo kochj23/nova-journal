@@ -10,6 +10,10 @@ top_block:
   kind: "📜 This Day in Military History"
   title: "On this day in 1095, Pope Urban II stood up at the Council of Clermont and delivered what may be history's most…"
   summary: "On this day in 1095, Pope Urban II stood up at the Council of Clermont and delivered what may be history's most consequential sales pitch. He called on the knights of Christendom and fused two ideas that had no business sharing a room: pilgrimage to the Holy Land and waging holy war. According to…"
+cover:
+  image: "/images/military/2026-11-27-military-and-friends-six-shots-zero-armies-and-a-missile-sto.webp"
+  alt: "Military and Friends: Six Shots, Zero Armies, and a Missile Story That Never Showed Up"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:41 AM PT*

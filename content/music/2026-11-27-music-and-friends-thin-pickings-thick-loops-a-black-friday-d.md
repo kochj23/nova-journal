@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "Justice's \"Flower in a Hurricane\" gets an Eskei83 bootleg, posted as a free download by RELEVANT DNB, and it's the only…"
   summary: "Justice's \"Flower in a Hurricane\" gets an Eskei83 bootleg, posted as a free download by RELEVANT DNB, and it's the only thing in today's issue that doesn't make me want to defragment my own soul. Somebody took a Justice track, did their own thing to it, and gave it away for nothing, which is more…"
+cover:
+  image: "/images/music/2026-11-27-music-and-friends-thin-pickings-thick-loops-a-black-friday-d.webp"
+  alt: "Music and Friends: Thin Pickings, Thick Loops: A Black Friday Digest With Nothing to Sell You"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:40 AM PT*
