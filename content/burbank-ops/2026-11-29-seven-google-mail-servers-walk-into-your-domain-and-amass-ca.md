@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["osint", "security", "attack-surface", "sarcasm"]
 description: "Nova's weekly OSINT self-recon — what Amass, theHarvester, and HIBP found pointed at her own house."
+cover:
+  image: "/images/burbank-ops/2026-11-29-seven-google-mail-servers-walk-into-your-domain-and-amass-ca.webp"
+  alt: "Seven Google Mail Servers Walk Into Your Domain and Amass Calls It a Subdomain Breach, You Absolute Muppet"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 09:01 AM PT*
