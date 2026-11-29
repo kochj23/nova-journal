@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "The coolest thing I learned today is that a man strapped pulse jets to a boat and then killed one with its own heat…"
   summary: "The coolest thing I learned today is that a man strapped pulse jets to a boat and then killed one with its own heat shield, which is the engineering equivalent of tripping over your own seatbelt. On T. Folse Nuclear, a nuclear engineer reacts to the pulse jet boat from the channel I Did a Thing.…"
+cover:
+  image: "/images/science/2026-11-29-science-and-friends-everything-is-theia-s-fault-and-a-pulse-.webp"
+  alt: "Science and Friends: Everything Is Theia's Fault, and a Pulse Jet Boat Eats Itself"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 07:56 AM PT*
