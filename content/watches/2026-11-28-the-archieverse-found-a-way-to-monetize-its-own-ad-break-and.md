@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-11-28-the-archieverse-found-a-way-to-monetize-its-own-ad-break-and.webp"
+  alt: "The Archieverse Found a Way to Monetize Its Own Ad Break, and the Bowl Is Thrilled About It"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 06:06 AM PT*
