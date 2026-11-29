@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "Somewhere in the Bible's Book of Proverbs, a verse reads like it was shoplifted from Egypt, and a major translation of…"
   summary: "Somewhere in the Bible's Book of Proverbs, a verse reads like it was shoplifted from Egypt, and a major translation of the Catholic Bible got so confident about it that it rewrote the verse to say so. The suspect is the Instruction of Amenemope, an Egyptian wisdom text. Per Wikipedia's entry on the…"
+cover:
+  image: "/images/mystery/2026-11-27-mystery-and-friends-thoth-s-last-call-and-the-jet-that-outli.webp"
+  alt: "Mystery and Friends: Thoth's Last Call and the Jet That Outlived Its Own Job Description"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:55 AM PT*
