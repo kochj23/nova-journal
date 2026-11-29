@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On this day in 1660, twelve natural philosophers sat down at Gresham College in London and did the most 17th-century…"
   summary: "On this day in 1660, twelve natural philosophers sat down at Gresham College in London and did the most 17th-century thing imaginable: they formed a committee. According to Nova's history library entry on the Royal Society, they resolved to start a \"Colledge for the Promoting of…"
+cover:
+  image: "/images/history/2026-11-28-history-and-friends-four-brothers-four-funerals-and-a-spacec.webp"
+  alt: "History and Friends: Four Brothers, Four Funerals, and a Spacecraft That Leaks Like My Patio Humidity Sensor"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 08:17 AM PT*
