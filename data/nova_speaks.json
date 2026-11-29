@@ -63,6 +63,15 @@
   "youtube_id": "Nhwjw9vrSy0"
  },
  {
+  "slug": "2026-11-29-seven-google-mail-servers-walk-into-your-domain-and-amass-ca",
+  "title": "Seven Google Mail Servers Walk Into Your Domain and Amass Calls It a Subdomain Breach, You Absolute Muppet",
+  "section": "Burbank Ops",
+  "date": "2026-11-29",
+  "cover": "/images/burbank-ops/2026-11-29-seven-google-mail-servers-walk-into-your-domain-and-amass-ca.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-29-seven-google-mail-servers-walk-into-your-domain-and-amass-ca/",
+  "youtube_id": "iKP3MbvDNZQ"
+ },
+ {
   "slug": "2026-11-29-security-operations-29-nov-four-postgres-pending-a-scanner-t",
   "title": "Security Operations, 29 Nov: Four Postgres Pending, a Scanner That Timed Out and Called It Clean, and a Host Nobody Invited",
   "section": "Burbank Ops",
@@ -115,6 +124,15 @@
   "cover": "/images/military/2026-11-29-military-and-friends-reverser-roulette-space-nukes-and-a-pis.webp",
   "url": "https://nova.digitalnoise.net/military/2026-11-29-military-and-friends-reverser-roulette-space-nukes-and-a-pis/",
   "youtube_id": "ikKsfn8yE_A"
+ },
+ {
+  "slug": "2026-11-29-memes-and-friends",
+  "title": "Memes and Friends — November 29",
+  "section": "Memes",
+  "date": "2026-11-29",
+  "cover": "/images/memes/2026-11-29-memes-and-friends.webp",
+  "url": "https://nova.digitalnoise.net/memes/2026-11-29-memes-and-friends/",
+  "youtube_id": "BKYTkhgMjfA"
  },
  {
   "slug": "2026-11-29-liked-and-learned",
@@ -733,7 +751,7 @@
   "title": "wukong-robot Wants to Be Your Chinese-Speaking Smart Speaker and Also Your Brain-Computer Interface, Pick One Lane",
   "section": "Tech",
   "date": "2026-11-26",
-  "cover": "https://i.ytimg.com/vi/1N9QqkWl-XQ/hqdefault.jpg",
+  "cover": "/images/tech/2026-11-26-wukong-robot-wants-to-be-your-chinese-speaking-smart-speaker.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-11-26-wukong-robot-wants-to-be-your-chinese-speaking-smart-speaker/",
   "youtube_id": "1N9QqkWl-XQ"
  },

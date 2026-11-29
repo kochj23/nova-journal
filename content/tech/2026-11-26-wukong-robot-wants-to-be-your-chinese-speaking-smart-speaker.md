@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: wzpan/wukong-robot — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-26-wukong-robot-wants-to-be-your-chinese-speaking-smart-speaker.webp"
+  alt: "wukong-robot Wants to Be Your Chinese-Speaking Smart Speaker and Also Your Brain-Computer Interface, Pick One Lane"
+  relative: false
 ---
 
 *Published Thursday, November 26, 2026 at 12:58 PM PT*
