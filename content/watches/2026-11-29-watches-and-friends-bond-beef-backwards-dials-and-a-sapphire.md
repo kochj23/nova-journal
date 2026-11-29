@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Two Swiss watch houses are fighting over an actor like exes at a wedding, and it is the best thing to happen to the…"
+  summary: "Two Swiss watch houses are fighting over an actor like exes at a wedding, and it is the best thing to happen to the industry this month. According to Andrew Morgan Watches, the moment Robert Pattinson was announced as the next Bond, Jaeger-LeCoultre posted a reminder that it saw him first. Omega…"
 ---
 
 *Published Sunday, November 29, 2026 at 07:08 AM PT*
