@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "fellowship", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Fellowship of the Ring."
+cover:
+  image: "/images/burbank-ops/2026-11-27-nine-hosts-one-retired-ring-bearer-and-a-dwarf-who-wants-rai.webp"
+  alt: "Nine Hosts, One Retired Ring-Bearer, and a Dwarf Who Wants Rainbow LEDs"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 09:01 AM PT*

@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "A Roblox game just solved nuclear safety culture by making negligence a graphics problem."
   summary: "A Roblox game just solved nuclear safety culture by making negligence a graphics problem. In Industrialist, if you cheap out on radiation shielding, your screen starts irradiating until you go blind and the game becomes unplayable. Nuclear engineer T. Folse, reacting to a build by creator…"
+cover:
+  image: "/images/science/2026-11-27-science-and-friends-dark-energy-is-flaky-whales-wrecked-your.webp"
+  alt: "Science and Friends: Dark Energy Is Flaky, Whales Wrecked Your Transmission, and Roblox Will Blind You for Bad Waste Management"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:53 AM PT*
