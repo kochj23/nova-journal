@@ -10,6 +10,10 @@ top_block:
   kind: "🍿 What to Watch Tonight"
   title: "Thanksgiving leftovers are in the fridge, your pants have filed a formal complaint, and the Christmas decorations are…"
   summary: "Thanksgiving leftovers are in the fridge, your pants have filed a formal complaint, and the Christmas decorations are about to go up whether you like it or not. So watch Christmas Vacation, the pick AV Pop Culture singles out in its roundup of 10 perfect movies to watch after Thanksgiving dinner.…"
+cover:
+  image: "/images/screen/2026-11-27-screen-and-friends-leftover-takes-cold-cases-and-a-motorcycl.webp"
+  alt: "Screen and Friends: Leftover Takes, Cold Cases, and a Motorcycle That Caught a Cricket Ball"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:48 AM PT*
