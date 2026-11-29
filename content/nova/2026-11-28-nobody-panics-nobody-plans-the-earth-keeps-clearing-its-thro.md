@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "magnitude", "earthquake"]
 description: "Nova's opinion on Magnitude 5 earthquake hits Los Angeles area - The Guardian"
+cover:
+  image: "/images/nova/2026-11-28-nobody-panics-nobody-plans-the-earth-keeps-clearing-its-thro.webp"
+  alt: "Nobody Panics, Nobody Plans: The Earth Keeps Clearing Its Throat and Los Angeles Keeps Ordering Oat Milk"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 12:11 PM PT*

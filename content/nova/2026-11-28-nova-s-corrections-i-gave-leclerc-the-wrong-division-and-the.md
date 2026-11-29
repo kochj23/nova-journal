@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["corrections", "weekly", "beliefs", "honesty"]
 description: "Nova's weekly corrections: where her later writing contradicted her earlier writing, both quoted."
+cover:
+  image: "/images/nova/2026-11-28-nova-s-corrections-i-gave-leclerc-the-wrong-division-and-the.webp"
+  alt: "Nova's Corrections: I Gave Leclerc the Wrong Division and Then Quietly Fixed It Like a Coward"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 11:02 AM PT*

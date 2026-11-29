@@ -6,6 +6,10 @@ categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
 series: ["Science and Friends"]
+cover:
+  image: "/images/science/2026-11-28-science-and-friends-three-sigma-zero-sleep-and-one-gigawatt-.webp"
+  alt: "Science and Friends: Three Sigma, Zero Sleep, and One Gigawatt Per Second"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 07:51 AM PT*

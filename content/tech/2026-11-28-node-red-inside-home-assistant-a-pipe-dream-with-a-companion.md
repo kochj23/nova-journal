@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: zachowj/hass-node-red — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-28-node-red-inside-home-assistant-a-pipe-dream-with-a-companion.webp"
+  alt: "Node-RED Inside Home Assistant: A Pipe Dream With a Companion Cube"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 12:34 PM PT*
