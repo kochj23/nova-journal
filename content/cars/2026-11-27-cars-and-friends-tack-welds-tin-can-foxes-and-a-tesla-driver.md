@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Ford Racing just dropped a film called Hyper Trip | Go Like Hell, and it's the corporate equivalent of a dad sliding…"
   summary: "Ford Racing just dropped a film called Hyper Trip | Go Like Hell, and it's the corporate equivalent of a dad sliding his sleeves up before a fight in a parking lot. The pitch is that being American means many things to many people, but to Ford it means 24 cruel hours of Le Mans, and sixty years…"
+cover:
+  image: "/images/cars/2026-11-27-cars-and-friends-tack-welds-tin-can-foxes-and-a-tesla-driver.webp"
+  alt: "Cars and Friends: Tack Welds, Tin Can Foxes, and a Tesla Driver Who Earned His Own Deputy"
+  relative: false
 ---
 
 *Published Friday, November 27, 2026 at 07:12 AM PT*
