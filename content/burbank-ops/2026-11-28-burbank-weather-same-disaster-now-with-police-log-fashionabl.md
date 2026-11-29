@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-11-28-burbank-weather-same-disaster-now-with-police-log-fashionabl.webp"
+  alt: "Burbank Weather: Same Disaster, Now With Police Log Fashionably Late"
+  relative: false
 ---
 
 *Burbank · Saturday, November 28, 2026 · 10:06 AM · 61°F, 61% humidity, wind 0 mph ENE (gusts 2), 29.46 inHg, UV 0, PM2.5 9*

@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "earthquake-m5-0-6-km-wsw-of-manhattan-be", "security", "bk-0ab6cd0a14"]
 description: "BREAKING: Earthquake M5.0 — 6 km WSW of Manhattan Beach, CA"
+cover:
+  image: "/images/burbank-ops/2026-11-28-breaking-m5-0-earthquake-strikes-near-manhattan-beach-los-an.webp"
+  alt: "BREAKING: M5.0 earthquake strikes near Manhattan Beach, Los Angeles County, CA; no damage or injuries reported in available sources; monitor USGS for updates"
+  relative: false
 ---
 
 *Published Saturday, November 28, 2026 at 09:53 AM PT*
