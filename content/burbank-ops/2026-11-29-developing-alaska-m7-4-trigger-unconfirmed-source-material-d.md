@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "earthquake-m7-4-295-km-ese-of-attu-stati", "security", "bk-d29e6a4074"]
 description: "BREAKING: Earthquake M7.4 — 295 km ESE of Attu Station, Alaska"
+cover:
+  image: "/images/burbank-ops/2026-11-29-developing-alaska-m7-4-trigger-unconfirmed-source-material-d.webp"
+  alt: "DEVELOPING: Alaska M7.4 Trigger Unconfirmed; Source Material Describes a Separate M6.1 Quake Near Cuba (June 8, 2026)"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 07:28 PM PT*
