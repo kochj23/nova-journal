@@ -10,6 +10,10 @@ top_block:
   kind: "📜 This Day in Military History"
   title: "📜 This Day in Military History: November 30, 1939 Stalin's Soviet Union invaded Finland on this day in 1939, kicking…"
   summary: "📜 This Day in Military History: November 30, 1939 Stalin's Soviet Union invaded Finland on this day in 1939, kicking off the Winter War. Per Nova's history library, the plan was to install a puppet \"Finnish Democratic Republic\" government in Helsinki and fold the whole country into the USSR.…"
+cover:
+  image: "/images/military/2026-11-30-military-and-friends-shaken-not-stirred-earthquake-at-lax-co.webp"
+  alt: "Military and Friends: Shaken, Not Stirred: Earthquake at LAX, Cornered Rats in the Kremlin, and Two Communist Giants Fighting Over a Mudbank"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 07:38 AM PT*

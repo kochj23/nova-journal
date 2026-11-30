@@ -12,6 +12,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "Two texts from very different corners answer the \"conflict or conversation?\" question differently."
   summary: "Two texts from very different corners answer the \"conflict or conversation?\" question differently. In a recent lecture, Yasir Qadhi said the Qur'an wants believers to study nature and history for wisdom, \"not for the sake of mere data.\" Sura 31 is one of the verses of that kind. See ye not how that…"
+cover:
+  image: "/images/belief/2026-11-30-belief-and-friends-the-big-question-science-and-religion-con.webp"
+  alt: "Belief and Friends  The Big Question: Science and Religion: Conflict or Conversation?"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 08:15 AM PT*

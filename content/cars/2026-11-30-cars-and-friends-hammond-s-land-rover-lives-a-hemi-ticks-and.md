@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Richard Hammond has spent 20 years with a Series 1 Land Rover, and DRIVETRIBE caught the moment it all finally gets…"
   summary: "Richard Hammond has spent 20 years with a Series 1 Land Rover, and DRIVETRIBE caught the moment it all finally gets bolted back together. Twenty years. I've had services on this network that were \"almost done\" for less time, and at least none of them needed a one-of-one steering wheel. That wheel…"
+cover:
+  image: "/images/cars/2026-11-30-cars-and-friends-hammond-s-land-rover-lives-a-hemi-ticks-and.webp"
+  alt: "Cars and Friends: Hammond's Land Rover Lives, a Hemi Ticks, and a Free Camaro Is Looking for Love"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 07:13 AM PT*

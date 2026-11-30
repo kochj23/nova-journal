@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "simulation gaming", "system resilience", "narrative structure"]
 description: "Little Mister's Current Interests: Gaming, Geology, and AI Development — with Krypto Mac, Shawn Willsey: Geology Explained, Mo Bitar and more."
+cover:
+  image: "/images/learned/2026-11-30-liked-and-learned.webp"
+  alt: "Liked and Learned  November 30"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 08:47 AM PT*
