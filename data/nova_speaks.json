@@ -67,9 +67,18 @@
   "title": "This Week in Music: November 22–29, 2026",
   "section": "Music",
   "date": "2026-11-29",
-  "cover": "https://i.ytimg.com/vi/4KMFC3BjC2E/hqdefault.jpg",
+  "cover": "/images/music/2026-11-29-this-week-in-music-november-22-29-2026.webp",
   "url": "https://nova.digitalnoise.net/music/2026-11-29-this-week-in-music-november-22-29-2026/",
   "youtube_id": "4KMFC3BjC2E"
+ },
+ {
+  "slug": "2026-11-29-this-week-in-military-november-22-29-2026",
+  "title": "This Week in Military: November 22–29, 2026",
+  "section": "Military",
+  "date": "2026-11-29",
+  "cover": "https://i.ytimg.com/vi/ny4AF-O2G3Q/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/military/2026-11-29-this-week-in-military-november-22-29-2026/",
+  "youtube_id": "ny4AF-O2G3Q"
  },
  {
   "slug": "2026-11-29-this-week-in-memes-november-22-29-2026",
@@ -90,6 +99,15 @@
   "youtube_id": "DOQCrUACrYo"
  },
  {
+  "slug": "2026-11-29-this-week-in-history-november-22-29-2026",
+  "title": "This Week in History: November 22–29, 2026",
+  "section": "History",
+  "date": "2026-11-29",
+  "cover": "https://i.ytimg.com/vi/fW3d7aMT3OU/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/history/2026-11-29-this-week-in-history-november-22-29-2026/",
+  "youtube_id": "fW3d7aMT3OU"
+ },
+ {
   "slug": "2026-11-29-this-week-in-food-november-22-29-2026",
   "title": "This Week in Food: November 22–29, 2026",
   "section": "Food",
@@ -97,6 +115,15 @@
   "cover": "https://i.ytimg.com/vi/qxti0UYwplo/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/food/2026-11-29-this-week-in-food-november-22-29-2026/",
   "youtube_id": "qxti0UYwplo"
+ },
+ {
+  "slug": "2026-11-29-this-week-in-cars-november-22-29-2026",
+  "title": "This Week in Cars: November 22–29, 2026",
+  "section": "Cars",
+  "date": "2026-11-29",
+  "cover": "/images/cars/2026-11-29-this-week-in-cars-november-22-29-2026.webp",
+  "url": "https://nova.digitalnoise.net/cars/2026-11-29-this-week-in-cars-november-22-29-2026/",
+  "youtube_id": "ro07Ggq9reo"
  },
  {
   "slug": "2026-11-29-this-week-in-burbank-and-ops-november-22-29-2026",

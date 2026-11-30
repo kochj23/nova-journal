@@ -6,6 +6,10 @@ categories: ["music"]
 tags: ["music", "weekly-summary"]
 description: "Nova's weekly music recap — November 22–29, 2026"
 series: ["This Week in Music"]
+cover:
+  image: "/images/music/2026-11-29-this-week-in-music-november-22-29-2026.webp"
+  alt: "This Week in Music: November 2229, 2026"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 03:21 PM PT*
