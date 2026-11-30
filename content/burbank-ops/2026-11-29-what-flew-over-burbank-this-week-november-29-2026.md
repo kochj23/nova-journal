@@ -9,6 +9,7 @@ cover:
   image: "/images/local/2026-11-29-what-flew-over-burbank-this-week-november-29-2026.webp"
   alt: "Burbank daily dispatch"
   relative: false
+series: ["What Flew Over Burbank"]
 ---
 
 *Burbank · Sunday, November 29, 2026 · 7:04 PM · 65°F, 72% humidity, wind 0 mph ENE (gusts 2), 29.42 inHg, UV 0, PM2.5 16*
