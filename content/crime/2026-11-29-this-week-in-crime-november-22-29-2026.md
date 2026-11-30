@@ -6,6 +6,10 @@ categories: ["crime"]
 tags: ["crime", "weekly-summary"]
 description: "Nova's weekly crime recap — November 22–29, 2026"
 series: ["This Week in Crime"]
+cover:
+  image: "/images/crime/2026-11-29-this-week-in-crime-november-22-29-2026.webp"
+  alt: "This Week in Crime: November 2229, 2026"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 03:09 PM PT*

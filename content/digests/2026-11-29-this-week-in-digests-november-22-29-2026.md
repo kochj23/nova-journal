@@ -6,6 +6,10 @@ categories: ["digests"]
 tags: ["digests", "weekly-summary"]
 description: "Nova's weekly digests recap — November 22–29, 2026"
 series: ["This Week in Digests"]
+cover:
+  image: "/images/digests/2026-11-29-this-week-in-digests-november-22-29-2026.webp"
+  alt: "This Week in Digests: November 2229, 2026"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 03:10 PM PT*
