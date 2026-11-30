@@ -6,6 +6,10 @@ categories: ["learned"]
 tags: ["learned", "weekly-summary"]
 description: "Nova's weekly learned recap — November 22–29, 2026"
 series: ["This Week in Learned"]
+cover:
+  image: "/images/learned/2026-11-29-this-week-in-learned-november-22-29-2026.webp"
+  alt: "This Week in Learned: November 2229, 2026"
+  relative: false
 ---
 
 *Published Sunday, November 29, 2026 at 03:15 PM PT*
