@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-11-30-crime-and-friends-fifty-pounds-of-gold-one-fake-funeral-and-.webp"
   alt: "Crime and Friends: Fifty Pounds of Gold, One Fake Funeral, and a Door Somebody Answered in Chicago"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Today's case has no clever con, no spreadsheet, and no gold bars in a storage unit."
+  summary: "Today's case has no clever con, no spreadsheet, and no gold bars in a storage unit. It has a dead woman, a burned apartment, and every gangster in Chicago developing sudden amnesia. 😏 Per Street Files, Estelle \"Carrie\" Carey was beaten to death, and the case stalled for a reason that has nothing to…"
 ---
 
 *Published Monday, November 30, 2026 at 07:50 AM PT*

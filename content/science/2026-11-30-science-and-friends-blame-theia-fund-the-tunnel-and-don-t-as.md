@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-11-30-science-and-friends-blame-theia-fund-the-tunnel-and-don-t-as.webp"
   alt: "Science and Friends: Blame Theia, Fund the Tunnel, and Don't Ask What You Get"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Nuclear engineer T."
+  summary: "Nuclear engineer T. Folse, reacting to a B1M video on CERN's LHC upgrade, lands on the most unhinged business model in civilization: people spend decades digging enormous machines deep under the ground without knowing what they'll find. Hell, the universe might not even give them the answer they're…"
 ---
 
 *Published Monday, November 30, 2026 at 07:40 AM PT*

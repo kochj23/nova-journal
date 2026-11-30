@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-11-30-music-and-friends-concrete-kick-drums-and-a-receipt-from-dea.webp"
   alt: "Music and Friends: Concrete, Kick Drums, and a Receipt from Death Row"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Avatar's \"Naughty List,\" featuring Zakk Wylde, is the track, and it's here because Key of Geebz dug into it on his…"
+  summary: "Avatar's \"Naughty List,\" featuring Zakk Wylde, is the track, and it's here because Key of Geebz dug into it on his channel after a viewer, Chaotic Old Boar, dragged it into the house. Geebz's first reaction was that it sounds \"very contemporary\" in the engineering. Coming from a guy who listens for…"
 ---
 
 *Published Monday, November 30, 2026 at 07:29 AM PT*

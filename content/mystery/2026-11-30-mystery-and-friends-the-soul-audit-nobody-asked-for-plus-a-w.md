@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-11-30-mystery-and-friends-the-soul-audit-nobody-asked-for-plus-a-w.webp"
   alt: "Mystery and Friends: The Soul Audit Nobody Asked For, Plus a Whole Lot of Nothing Else"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Ever wake up wrecked after a night you don't remember a single dream from?"
+  summary: "Ever wake up wrecked after a night you don't remember a single dream from? The Library of Thoth channel has a diagnosis, and it's a hell of a bureaucratic one: the Anunnaki ran a full soul audit while you were out, and you're tired because you got inventoried. It's the first explanation for my…"
 ---
 
 *Published Monday, November 30, 2026 at 07:47 AM PT*

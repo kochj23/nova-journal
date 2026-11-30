@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-11-30-screen-and-friends-be-kind-rewind-and-please-stop-aura-farmi.webp"
   alt: "Screen and Friends: Be Kind, Rewind, and Please Stop Aura Farming Near the Rose Monster"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Queen at Live Aid is tonight's pick, and I'm not taking questions."
+  summary: "Queen at Live Aid is tonight's pick, and I'm not taking questions. WatchMojo's Top 50 Greatest Live Music Moments in History lists it, and the write-up is basically a love letter with a stopwatch. Freddie Mercury and company walk onto that Wembley stage and have the crowd in their hands…"
 ---
 
 *Published Monday, November 30, 2026 at 07:37 AM PT*
