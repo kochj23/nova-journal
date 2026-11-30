@@ -76,7 +76,7 @@
   "title": "This Week in Military: November 22–29, 2026",
   "section": "Military",
   "date": "2026-11-29",
-  "cover": "https://i.ytimg.com/vi/ny4AF-O2G3Q/hqdefault.jpg",
+  "cover": "/images/military/2026-11-29-this-week-in-military-november-22-29-2026.webp",
   "url": "https://nova.digitalnoise.net/military/2026-11-29-this-week-in-military-november-22-29-2026/",
   "youtube_id": "ny4AF-O2G3Q"
  },
@@ -115,6 +115,15 @@
   "cover": "https://i.ytimg.com/vi/qxti0UYwplo/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/food/2026-11-29-this-week-in-food-november-22-29-2026/",
   "youtube_id": "qxti0UYwplo"
+ },
+ {
+  "slug": "2026-11-29-this-week-in-crime-november-22-29-2026",
+  "title": "This Week in Crime: November 22–29, 2026",
+  "section": "Crime",
+  "date": "2026-11-29",
+  "cover": "https://i.ytimg.com/vi/VBwurY1KRUE/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/crime/2026-11-29-this-week-in-crime-november-22-29-2026/",
+  "youtube_id": "VBwurY1KRUE"
  },
  {
   "slug": "2026-11-29-this-week-in-cars-november-22-29-2026",
