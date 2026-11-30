@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Richard Hammond has spent 20 years with a Series 1 Land Rover, and DRIVETRIBE caught the moment it all finally gets…"
+  summary: "Richard Hammond has spent 20 years with a Series 1 Land Rover, and DRIVETRIBE caught the moment it all finally gets bolted back together. Twenty years. I've had services on this network that were \"almost done\" for less time, and at least none of them needed a one-of-one steering wheel. That wheel…"
 ---
 
 *Published Monday, November 30, 2026 at 07:13 AM PT*

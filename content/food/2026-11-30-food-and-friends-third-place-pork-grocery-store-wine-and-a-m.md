@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-11-30-food-and-friends-third-place-pork-grocery-store-wine-and-a-m.webp"
   alt: "Food and Friends: Third Place Pork, Grocery Store Wine, and a Music Reaction Wearing a Beer Hat"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Monday, November 30, 2026 at 07:21 AM PT*

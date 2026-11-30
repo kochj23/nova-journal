@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "IWC just fixed the thing that made perpetual calendars a hostage situation, and Adrian Barker's walkthrough is the…"
+  summary: "IWC just fixed the thing that made perpetual calendars a hostage situation, and Adrian Barker's walkthrough is the clearest account of it so far. Anyone who's owned one knows the drill: the calendar needs adjusting, and you're jabbing at tiny corrector pushers on the case flank with a stylus like…"
 ---
 
 *Published Monday, November 30, 2026 at 07:08 AM PT*
