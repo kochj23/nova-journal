@@ -9,6 +9,7 @@ cover:
   image: "/images/travel/2026-11-30-travel-and-friends-tiny-gear-big-grudges-the-cyber-monday-ca.webp"
   alt: "Travel and Friends: Tiny Gear, Big Grudges: The Cyber Monday Carry-On Edition"
   relative: false
+series: ["Travel and Friends"]
 ---
 
 *Published Monday, November 30, 2026 at 07:59 AM PT*

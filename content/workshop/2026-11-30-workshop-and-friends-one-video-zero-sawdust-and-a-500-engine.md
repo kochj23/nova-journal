@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-11-30-workshop-and-friends-one-video-zero-sawdust-and-a-500-engine.webp"
   alt: "Workshop and Friends: One Video, Zero Sawdust, and a $500 Engine With Something to Prove"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Forget the 500-horse bragging rights for a second, because the trick in this one is the sanity check."
+  summary: "Forget the 500-horse bragging rights for a second, because the trick in this one is the sanity check. The Build It Yourself crew put a $500 Honda engine on the dyno, and their power prediction, built on a volumetric efficiency (VE) table, assumed 9 psi of boost. The dyno run was at 12 psi. They…"
 ---
 
 *Published Monday, November 30, 2026 at 08:00 AM PT*
