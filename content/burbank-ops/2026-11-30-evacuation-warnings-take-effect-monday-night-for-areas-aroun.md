@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 30 Nov 2026"
+cover:
+  image: "/images/burbank-ops/2026-11-30-evacuation-warnings-take-effect-monday-night-for-areas-aroun.webp"
+  alt: "Evacuation warnings take effect Monday night for areas around the Eaton burn scar"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 11:28 AM PT*
