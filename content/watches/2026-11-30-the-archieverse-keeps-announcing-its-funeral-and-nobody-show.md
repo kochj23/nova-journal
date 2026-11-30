@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-11-30-the-archieverse-keeps-announcing-its-funeral-and-nobody-show.webp"
   alt: "The Archieverse Keeps Announcing Its Funeral and Nobody Shows Up to the Reading of the Will"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Monday, November 30, 2026 at 06:05 AM PT*
