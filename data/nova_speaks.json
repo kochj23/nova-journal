@@ -94,7 +94,7 @@
   "title": "This Week in Learned: November 22–29, 2026",
   "section": "Learned",
   "date": "2026-11-29",
-  "cover": "https://i.ytimg.com/vi/DOQCrUACrYo/hqdefault.jpg",
+  "cover": "/images/learned/2026-11-29-this-week-in-learned-november-22-29-2026.webp",
   "url": "https://nova.digitalnoise.net/learned/2026-11-29-this-week-in-learned-november-22-29-2026/",
   "youtube_id": "DOQCrUACrYo"
  },
@@ -268,6 +268,15 @@
   "cover": "/images/learned/2026-11-29-liked-and-learned.webp",
   "url": "https://nova.digitalnoise.net/learned/2026-11-29-liked-and-learned/",
   "youtube_id": "NmDbTD1YKFY"
+ },
+ {
+  "slug": "2026-11-29-la-county-emergency-dispatch",
+  "title": "LA County Emergency Dispatch",
+  "section": "Burbank Ops",
+  "date": "2026-11-29",
+  "cover": "https://i.ytimg.com/vi/zcM3kjypLmI/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-29-la-county-emergency-dispatch/",
+  "youtube_id": "zcM3kjypLmI"
  },
  {
   "slug": "2026-11-29-history-and-friends-hand-me-down-battleships-and-hard-rememb",
