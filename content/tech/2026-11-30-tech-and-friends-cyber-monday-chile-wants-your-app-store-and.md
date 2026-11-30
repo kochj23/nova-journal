@@ -6,6 +6,10 @@ categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
 series: ["Tech and Friends"]
+cover:
+  image: "/images/tech/2026-11-30-tech-and-friends-cyber-monday-chile-wants-your-app-store-and.webp"
+  alt: "Tech and Friends: Cyber Monday, Chile Wants Your App Store, and a 150-Foot Lady Robot Who Won't Stop Growing"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 07:19 AM PT*
