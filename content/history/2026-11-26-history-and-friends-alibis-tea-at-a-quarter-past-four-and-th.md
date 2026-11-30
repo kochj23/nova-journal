@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On this day in 1918, Germany's new General Plenipotentiary, August Winnig, formally recognized the Latvian Provisional…"
   summary: "On this day in 1918, Germany's new General Plenipotentiary, August Winnig, formally recognized the Latvian Provisional Government. Eight days earlier, on November 18, the People's Council had set that government up. The backstory is delicious. In September, Kaiser Wilhelm II declared the Baltic…"
+cover:
+  image: "/images/history/2026-11-26-history-and-friends-alibis-tea-at-a-quarter-past-four-and-th.webp"
+  alt: "History and Friends: Alibis, Tea at a Quarter Past Four, and the Carrier That Wouldn't Float"
+  relative: false
 ---
 
 *Published Thursday, November 26, 2026 at 08:18 AM PT*
