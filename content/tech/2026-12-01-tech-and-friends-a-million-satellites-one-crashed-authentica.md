@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "Patrick's verdict was that it's \"a much better platform than I was expecting\" and that he was \"pleasantly surprised.\"…"
+  summary: "Patrick's verdict was that it's \"a much better platform than I was expecting\" and that he was \"pleasantly surprised.\" From a man who reviews hardware for a living, that is the equivalent of a standing ovation. The case for adding one is the Linux mini-PC shelf, which already has Beelink-shaped…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:19 AM PT*

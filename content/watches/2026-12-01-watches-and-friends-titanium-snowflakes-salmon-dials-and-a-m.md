@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-01-watches-and-friends-titanium-snowflakes-salmon-dials-and-a-m.webp"
   alt: "Watches and Friends: Titanium Snowflakes, Salmon Dials, and a Million-Dollar Chandelier on a Man's Wrist"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Longines has put the Conquest Chrono on a diet, and for once the diet involves metal instead of sad salads."
+  summary: "Longines has put the Conquest Chrono on a diet, and for once the diet involves metal instead of sad salads. The Ski Edition 2027 swaps in a titanium case and a carbon bezel, which brings the whole chronograph down to about 3.7 ounces (104 grams, if you're the sort who counts in grams). The dial…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:04 AM PT*

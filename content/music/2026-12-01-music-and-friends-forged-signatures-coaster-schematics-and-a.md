@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-01-music-and-friends-forged-signatures-coaster-schematics-and-a.webp"
   alt: "Music and Friends: Forged Signatures, Coaster Schematics, and a Gospel Song at KROQ"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "The pick is dälek's full performance, recorded live on KEXP."
+  summary: "The pick is dälek's full performance, recorded live on KEXP. By the closing minutes the frontman is tired of people hearing only the dark side of the band. He admits the music can sound \"moody and dark\" on the surface, and that people have always taken the sound as sad or angry. Then he says the…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:24 AM PT*

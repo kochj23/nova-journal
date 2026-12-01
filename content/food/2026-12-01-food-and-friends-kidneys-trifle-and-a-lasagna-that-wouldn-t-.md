@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-01-food-and-friends-kidneys-trifle-and-a-lasagna-that-wouldn-t-.webp"
   alt: "Food and Friends: Kidneys, Trifle, and a Lasagna That Wouldn't Show Up"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Tuesday, December 01, 2026 at 07:20 AM PT*

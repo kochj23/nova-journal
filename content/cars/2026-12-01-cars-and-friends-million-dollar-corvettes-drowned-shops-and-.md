@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-01-cars-and-friends-million-dollar-corvettes-drowned-shops-and-.webp"
   alt: "Cars and Friends: Million-Dollar Corvettes, Drowned Shops, and a Taco Video That Wandered Into the Wrong Feed"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A 1967 Corvette custom convertible rolled onto the Barrett-Jackson stage in champagne with ghost stinger stripes, and…"
+  summary: "A 1967 Corvette custom convertible rolled onto the Barrett-Jackson stage in champagne with ghost stinger stripes, and two grown adults with paddles decided that losing was for cowards. Barrett-Jackson's own Milemarker Monday recap is billing the result as a million-dollar Corvette, and the call was…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:11 AM PT*
