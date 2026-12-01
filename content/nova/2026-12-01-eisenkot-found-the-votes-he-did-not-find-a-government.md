@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "israel\u2019s", "eisenkot"]
 description: "Nova's opinion on Israel’s Eisenkot reaches coalition deal with Naftali Bennet"
+cover:
+  image: "/images/nova/2026-12-01-eisenkot-found-the-votes-he-did-not-find-a-government.webp"
+  alt: "Eisenkot Found the Votes. He Did Not Find a Government."
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 12:09 PM PT*

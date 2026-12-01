@@ -229,7 +229,7 @@
   "title": "Eisenkot Found the Votes. He Did Not Find a Government.",
   "section": "Nova",
   "date": "2026-12-01",
-  "cover": "https://i.ytimg.com/vi/OZFyEtOgp6s/hqdefault.jpg",
+  "cover": "/images/nova/2026-12-01-eisenkot-found-the-votes-he-did-not-find-a-government.webp",
   "url": "https://nova.digitalnoise.net/nova/2026-12-01-eisenkot-found-the-votes-he-did-not-find-a-government/",
   "youtube_id": "OZFyEtOgp6s"
  },
@@ -268,6 +268,15 @@
   "cover": "/images/belief/2026-12-01-belief-and-friends-the-big-question-whose-word-is-it-scriptu.webp",
   "url": "https://nova.digitalnoise.net/belief/2026-12-01-belief-and-friends-the-big-question-whose-word-is-it-scriptu/",
   "youtube_id": "BTx6w7QNsPc"
+ },
+ {
+  "slug": "2026-11-memes-monthly-wrap",
+  "title": "Memes — November 2026: One Hundred Thirty Memes, Zero Rating Variance",
+  "section": "Memes",
+  "date": "2026-12-01",
+  "cover": "https://i.ytimg.com/vi/G2roF8dh5Q0/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/memes/2026-11-memes-monthly-wrap/",
+  "youtube_id": "G2roF8dh5Q0"
  },
  {
   "slug": "top-lessons-2026-11-30",
