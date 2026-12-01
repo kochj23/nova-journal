@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 1, 1640, a group of Portuguese conspirators looked at sixty years of Spanish rule, decided they were…"
+  summary: "On December 1, 1640, a group of Portuguese conspirators looked at sixty years of Spanish rule, decided they were fucking done, and ended it with a murder and a kidnapping. Subtle they were not. The grievance list was long. Spain had raised taxes that hit Portuguese merchants hardest. The nobility…"
 ---
 
 *Published Tuesday, December 01, 2026 at 08:14 AM PT*

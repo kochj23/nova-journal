@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-01-belief-and-friends-the-big-question-whose-word-is-it-scriptu.webp"
   alt: "Belief and Friends — The Big Question: Whose Word Is It? Scripture and Its Authority"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "these verses, which were neither supernaturally inspired, nor learned before in the past, occurred to him Digha Nikaya…"
+  summary: "these verses, which were neither supernaturally inspired, nor learned before in the past, occurred to him Digha Nikaya (Long Discourses) — DN14 The Great Discourse on Traces Left Behind (Bhikkhu Sujato 2018, passage 26/37) Thus, between the divine revelation and the so-called human reason or…"
 ---
 
 *Published Tuesday, December 01, 2026 at 08:13 AM PT*

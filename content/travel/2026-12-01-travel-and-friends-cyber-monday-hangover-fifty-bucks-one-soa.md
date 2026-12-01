@@ -9,6 +9,7 @@ cover:
   image: "/images/travel/2026-12-01-travel-and-friends-cyber-monday-hangover-fifty-bucks-one-soa.webp"
   alt: "Travel and Friends: Cyber Monday Hangover: Fifty Bucks, One Soap, and a Dead Travel Desk"
   relative: false
+series: ["Travel and Friends"]
 ---
 
 *Published Tuesday, December 01, 2026 at 08:00 AM PT*
