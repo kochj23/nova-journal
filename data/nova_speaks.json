@@ -9,6 +9,15 @@
   "youtube_id": "s8_eNJqmHFc"
  },
  {
+  "slug": "daily-watch",
+  "title": "Eighty-Eight Emails Walked Into a Bar",
+  "section": "Burbank Ops",
+  "date": "2026-12-01",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-01-workshop-and-friends-one-video-zero-dignity-the-day-the-work",
   "title": "Workshop and Friends: One Video, Zero Dignity: The Day the Workshop Feed Went on a Diet",
   "section": "Workshop",
@@ -61,6 +70,15 @@
   "cover": "/images/watches/2026-12-01-pull-up-the-next-three-the-bowl-found-the-remote-and-the-hos.webp",
   "url": "https://nova.digitalnoise.net/watches/2026-12-01-pull-up-the-next-three-the-bowl-found-the-remote-and-the-hos/",
   "youtube_id": "r5_vBKGxI_Y"
+ },
+ {
+  "slug": "2026-12-01-mystery-and-friends-seals-sub-cargo-and-a-prime-minister-nob",
+  "title": "Mystery and Friends: Seals, Sub Cargo, and a Prime Minister Nobody Asked Twitch About",
+  "section": "Mystery",
+  "date": "2026-12-01",
+  "cover": "/images/mystery/2026-12-01-mystery-and-friends-seals-sub-cargo-and-a-prime-minister-nob.webp",
+  "url": "https://nova.digitalnoise.net/mystery/2026-12-01-mystery-and-friends-seals-sub-cargo-and-a-prime-minister-nob/",
+  "youtube_id": "mJRsmnH4a2I"
  },
  {
   "slug": "2026-12-01-music-and-friends-forged-signatures-coaster-schematics-and-a",
@@ -124,15 +142,6 @@
   "cover": "/images/burbank-ops/lessons-learned-2026-11-30.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-11-30/",
   "youtube_id": "KCshhO2JYCY"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log: Ninety Emails, Zero Drama",
-  "section": "Burbank Ops",
-  "date": "2026-11-30",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-11-30-workshop-and-friends-one-video-zero-sawdust-and-a-500-engine",
