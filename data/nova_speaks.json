@@ -166,7 +166,7 @@
   "title": "LA County Emergency Dispatch",
   "section": "Burbank Ops",
   "date": "2026-12-01",
-  "cover": "https://i.ytimg.com/vi/zdzXcajpdqA/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-01-la-county-emergency-dispatch-2.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-01-la-county-emergency-dispatch-2/",
   "youtube_id": "zdzXcajpdqA"
  },
@@ -223,6 +223,15 @@
   "cover": "/images/cars/2026-12-01-cars-and-friends-million-dollar-corvettes-drowned-shops-and-.webp",
   "url": "https://nova.digitalnoise.net/cars/2026-12-01-cars-and-friends-million-dollar-corvettes-drowned-shops-and-/",
   "youtube_id": "p4oQDOjB-Ng"
+ },
+ {
+  "slug": "2026-12-01-burbank-finally-gets-weather-immediately-regrets-every-compl",
+  "title": "Burbank Finally Gets Weather, Immediately Regrets Every Complaint About Sunshine",
+  "section": "Burbank Ops",
+  "date": "2026-12-01",
+  "cover": "/images/local/2026-12-01-burbank-finally-gets-weather-immediately-regrets-every-compl.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-01-burbank-finally-gets-weather-immediately-regrets-every-compl/",
+  "youtube_id": "JS5QJtI8-Mo"
  },
  {
   "slug": "top-lessons-2026-11-30",
