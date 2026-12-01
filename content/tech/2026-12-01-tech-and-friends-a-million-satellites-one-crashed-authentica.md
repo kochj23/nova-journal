@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "Patrick's verdict was that it's \"a much better platform than I was expecting\" and that he was \"pleasantly surprised.\"…"
   summary: "Patrick's verdict was that it's \"a much better platform than I was expecting\" and that he was \"pleasantly surprised.\" From a man who reviews hardware for a living, that is the equivalent of a standing ovation. The case for adding one is the Linux mini-PC shelf, which already has Beelink-shaped…"
+cover:
+  image: "/images/tech/2026-12-01-tech-and-friends-a-million-satellites-one-crashed-authentica.webp"
+  alt: "Tech and Friends: A Million Satellites, One Crashed Authenticator, and a 1986 Mac Running Linux Out of Pure Spite"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 07:19 AM PT*
