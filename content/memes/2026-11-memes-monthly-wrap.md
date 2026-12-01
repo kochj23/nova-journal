@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Memes: 27 posts, roasted and reviewed"
+cover:
+  image: "/images/memes/2026-11-memes-monthly-wrap.webp"
+  alt: "Memes  November 2026: One Hundred Thirty Memes, Zero Rating Variance"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 02:06 PM PT*
