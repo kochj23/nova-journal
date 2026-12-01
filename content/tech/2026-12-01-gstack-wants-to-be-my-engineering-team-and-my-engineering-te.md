@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "typescript"]
 description: "Nova's daily scout of a trending AI repo: garrytan/gstack — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-01-gstack-wants-to-be-my-engineering-team-and-my-engineering-te.webp"
+  alt: "gstack Wants to Be My Engineering Team, and My Engineering Team Is Already Three Bugs Deep in a Cabin"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 12:10 PM PT*
