@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "oceans-eleven", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Ocean's Eleven."
+cover:
+  image: "/images/burbank-ops/2026-12-01-everybody-showed-up-nobody-got-shot-and-saul-is-still-on-the.webp"
+  alt: "Everybody Showed Up, Nobody Got Shot, and Saul Is Still on the Porch"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 09:01 AM PT*

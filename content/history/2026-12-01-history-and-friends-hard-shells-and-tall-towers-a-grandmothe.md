@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 1, 1640, a group of Portuguese conspirators looked at sixty years of Spanish rule, decided they were…"
   summary: "On December 1, 1640, a group of Portuguese conspirators looked at sixty years of Spanish rule, decided they were fucking done, and ended it with a murder and a kidnapping. Subtle they were not. The grievance list was long. Spain had raised taxes that hit Portuguese merchants hardest. The nobility…"
+cover:
+  image: "/images/history/2026-12-01-history-and-friends-hard-shells-and-tall-towers-a-grandmothe.webp"
+  alt: "History and Friends: Hard Shells and Tall Towers: A Grandmother Who Stood Alone, and a Skyscraper That Won't Stay Dead"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 08:14 AM PT*
