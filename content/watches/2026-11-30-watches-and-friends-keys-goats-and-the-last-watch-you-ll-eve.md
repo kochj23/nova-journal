@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "IWC just fixed the thing that made perpetual calendars a hostage situation, and Adrian Barker's walkthrough is the…"
   summary: "IWC just fixed the thing that made perpetual calendars a hostage situation, and Adrian Barker's walkthrough is the clearest account of it so far. Anyone who's owned one knows the drill: the calendar needs adjusting, and you're jabbing at tiny corrector pushers on the case flank with a stylus like…"
+cover:
+  image: "/images/watches/2026-11-30-watches-and-friends-keys-goats-and-the-last-watch-you-ll-eve.webp"
+  alt: "Watches and Friends: Keys, Goats, and the Last Watch You'll Ever Need (Allegedly)"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 07:08 AM PT*
