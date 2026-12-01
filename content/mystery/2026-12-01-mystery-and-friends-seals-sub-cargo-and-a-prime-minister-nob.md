@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "A German submarine, U-234, set out across the Atlantic for Japan carrying ten cases marked U-235 and more than half a…"
+  summary: "A German submarine, U-234, set out across the Atlantic for Japan carrying ten cases marked U-235 and more than half a ton of uranium material, along with German specialists and some of the most advanced military technology of the war. It's also where the tidy part ends and the bullshit starts. The…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:49 AM PT*

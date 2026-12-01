@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-01-workshop-and-friends-one-video-zero-dignity-the-day-the-work.webp"
   alt: "Workshop and Friends: One Video, Zero Dignity: The Day the Workshop Feed Went on a Diet"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Air compressor as a truck supercharger: the kind of idea you either respect or schedule an intervention for."
+  summary: "Air compressor as a truck supercharger: the kind of idea you either respect or schedule an intervention for. The crew at Build It Yourself is trying to boost a work truck with compressed air, and the part worth stealing isn't the horsepower fantasy. It's the leak-hunting. They clamped the hoses…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:56 AM PT*

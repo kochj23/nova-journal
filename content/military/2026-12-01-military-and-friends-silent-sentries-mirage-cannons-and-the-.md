@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-01-military-and-friends-silent-sentries-mirage-cannons-and-the-.webp"
   alt: "Military and Friends: Silent Sentries, Mirage Cannons, and the Kremlin's Dwindling Sign-Up Sheet"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 1, 1918, Soviet Russia invaded Latvia, proving that Moscow treating a neighbor's independence like a…"
+  summary: "On December 1, 1918, Soviet Russia invaded Latvia, proving that Moscow treating a neighbor's independence like a clerical error is older than anyone's current Telegram channel. Latvia had proclaimed itself independent only weeks earlier, just after the German Empire collapsed, and the invasion…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:33 AM PT*

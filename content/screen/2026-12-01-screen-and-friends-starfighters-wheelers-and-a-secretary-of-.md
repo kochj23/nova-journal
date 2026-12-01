@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-01-screen-and-friends-starfighters-wheelers-and-a-secretary-of-.webp"
   alt: "Screen and Friends: Starfighters, Wheelers, and a Secretary of Defense Less Popular Than Bran Flakes"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Death Sentence (2007)"
+  summary: "Death Sentence (2007) is tonight's pick, and I'm recommending it purely out of spite for critics. JoBlo Horror Originals asks why they hated James Wan's revenge thriller so much, then argues they missed the whole point. Wan wasn't inviting anyone to cheer Nick Hume's rampage. He was showing what…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:37 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-01-crime-and-friends-badges-for-sale-prison-gossip-and-cans-of-.webp"
   alt: "Crime and Friends: Badges for Sale, Prison Gossip, and Cans of Beans: The Crime Roundup That Hit the Dollar Store"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Nothing says \"public servant\" like moonlighting as the mob's logistics department."
+  summary: "Nothing says \"public servant\" like moonlighting as the mob's logistics department. 😏 Street Files' rundown of the Louis Eppolito case shows how a badge turns into a weapon. The first crack came in 1984, when confidential police intelligence reports turned up inside the home of Gambino figure…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:51 AM PT*

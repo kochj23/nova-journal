@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Every frog, bird, and bug with a leafy address has gone green, and mammals just said \"nah.\" According to MinuteEarth…"
+  summary: "Every frog, bird, and bug with a leafy address has gone green, and mammals just said \"nah.\" According to MinuteEarth, you will not find a single green mammal on Earth, not even in places where it would obviously be handy. The sloth is the famous cheat. It looks green only because algae are growing…"
 ---
 
 *Published Tuesday, December 01, 2026 at 07:43 AM PT*
