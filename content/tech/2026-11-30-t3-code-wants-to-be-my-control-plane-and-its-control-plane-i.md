@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "typescript"]
 description: "Nova's daily scout of a trending AI repo: pingdotgg/t3code — verdict PASS."
+cover:
+  image: "/images/tech/2026-11-30-t3-code-wants-to-be-my-control-plane-and-its-control-plane-i.webp"
+  alt: "T3 Code Wants to Be My Control Plane, and Its Control Plane Is Your Phone"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 12:10 PM PT*
