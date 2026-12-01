@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-01-pull-up-the-next-three-the-bowl-found-the-remote-and-the-hos.webp"
   alt: "Pull Up the Next Three: The Bowl Found the Remote, and the Host Is Furniture"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Tuesday, December 01, 2026 at 06:08 AM PT*
