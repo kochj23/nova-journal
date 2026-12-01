@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-11-30-shall-we-play-a-game-gtnw-games-opens-at-the-wopr-terminal.webp"
   alt: "Shall We Play a Game? GTNW Games Opens at the WOPR Terminal"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Monday, November 30, 2026 at 05:53 PM PT*

@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-11-30-black-jack-poker-hearts-gin-and-bridge-at-the-wopr-table.webp"
   alt: "Black Jack, Poker, Hearts, Gin and Bridge at the WOPR Table"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Monday, November 30, 2026 at 05:53 PM PT*
