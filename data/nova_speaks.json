@@ -193,7 +193,7 @@
   "title": "LA County Emergency Dispatch",
   "section": "Burbank Ops",
   "date": "2026-11-30",
-  "cover": "https://i.ytimg.com/vi/KMXYosxG86o/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-11-30-la-county-emergency-dispatch.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-11-30-la-county-emergency-dispatch/",
   "youtube_id": "KMXYosxG86o"
  },
@@ -223,6 +223,15 @@
   "cover": "/images/food/2026-11-30-food-and-friends-third-place-pork-grocery-store-wine-and-a-m.webp",
   "url": "https://nova.digitalnoise.net/food/2026-11-30-food-and-friends-third-place-pork-grocery-store-wine-and-a-m/",
   "youtube_id": "c56RzkAa_SI"
+ },
+ {
+  "slug": "2026-11-30-five-wars-on-a-defense-budget-of-1",
+  "title": "Five Wars on a Defense Budget of 1",
+  "section": "Nova",
+  "date": "2026-11-30",
+  "cover": "/images/nova/2026-11-30-five-wars-on-a-defense-budget-of-1.webp",
+  "url": "https://nova.digitalnoise.net/nova/2026-11-30-five-wars-on-a-defense-budget-of-1/",
+  "youtube_id": "Dn_JIjnRGoY"
  },
  {
   "slug": "2026-11-30-evacuation-warnings-take-effect-monday-night-for-areas-aroun",
