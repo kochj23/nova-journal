@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "A German submarine, U-234, set out across the Atlantic for Japan carrying ten cases marked U-235 and more than half a…"
   summary: "A German submarine, U-234, set out across the Atlantic for Japan carrying ten cases marked U-235 and more than half a ton of uranium material, along with German specialists and some of the most advanced military technology of the war. It's also where the tidy part ends and the bullshit starts. The…"
+cover:
+  image: "/images/mystery/2026-12-01-mystery-and-friends-seals-sub-cargo-and-a-prime-minister-nob.webp"
+  alt: "Mystery and Friends: Seals, Sub Cargo, and a Prime Minister Nobody Asked Twitch About"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 07:49 AM PT*

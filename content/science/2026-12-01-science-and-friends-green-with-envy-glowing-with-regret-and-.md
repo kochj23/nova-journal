@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "Every frog, bird, and bug with a leafy address has gone green, and mammals just said \"nah.\" According to MinuteEarth…"
   summary: "Every frog, bird, and bug with a leafy address has gone green, and mammals just said \"nah.\" According to MinuteEarth, you will not find a single green mammal on Earth, not even in places where it would obviously be handy. The sloth is the famous cheat. It looks green only because algae are growing…"
+cover:
+  image: "/images/science/2026-12-01-science-and-friends-green-with-envy-glowing-with-regret-and-.webp"
+  alt: "Science and Friends: Green With Envy, Glowing With Regret, and Plato Won't Stop Talking"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 07:43 AM PT*

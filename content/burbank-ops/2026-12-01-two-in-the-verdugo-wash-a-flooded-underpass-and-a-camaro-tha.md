@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-01-two-in-the-verdugo-wash-a-flooded-underpass-and-a-camaro-tha.webp"
+  alt: "Two in the Verdugo Wash, a Flooded Underpass, and a Camaro That Met Every Parked Car on the Block"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 08:07 AM PT*
