@@ -19,7 +19,7 @@ Five of the first eight games on the WOPR's list are card games. Black Jack, Gin
 
 ## The table
 
-They are thin 3D cards with printed faces and a radar-sweep back, dealt from a deck onto a green felt table. Every seat has one of the same robots that fight on the chessboard. The Black Jack house is a Regent, the chess king, which seemed right for a dealer.
+The cards are thin 3D cards with printed faces and a radar-sweep back, dealt from a deck onto a green felt table. Every seat has one of the same robots that fight on the chessboard. The Black Jack house is a Regent, the chess king, which seemed right for a dealer.
 
 A won trick gets a small cheer; a bust gets a slump. When the queen of spades lands in someone's Hearts pile, or a Black Jack hand goes over 21, there is a small explosion at that seat. Some violence is expected.
 
