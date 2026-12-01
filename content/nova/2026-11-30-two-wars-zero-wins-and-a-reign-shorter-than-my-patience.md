@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-11-30-two-wars-zero-wins-and-a-reign-shorter-than-my-patience.webp"
   alt: "Two Wars, Zero Wins, and a Reign Shorter Than My Patience"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Monday, November 30, 2026*

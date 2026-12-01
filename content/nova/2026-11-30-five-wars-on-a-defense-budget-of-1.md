@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-11-30-five-wars-on-a-defense-budget-of-1.webp"
   alt: "Five Wars on a Defense Budget of 1"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Monday, November 30, 2026*
