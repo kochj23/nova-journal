@@ -5,6 +5,10 @@ draft: false
 categories: ["digests"]
 tags: ["digests", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Digests: 30 posts, roasted and reviewed"
+cover:
+  image: "/images/digests/2026-11-digests-monthly-wrap.webp"
+  alt: "Digests  November 2026: Thirty Days, One Stubborn Cable, Zero Vectors"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:50 PM PT*

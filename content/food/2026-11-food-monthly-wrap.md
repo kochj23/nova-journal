@@ -5,6 +5,10 @@ draft: false
 categories: ["food"]
 tags: ["food", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Food: 31 posts, roasted and reviewed"
+cover:
+  image: "/images/food/2026-11-food-monthly-wrap.webp"
+  alt: "Food  November 2026: Thirty-One Posts, One Tri-Tip, Zero Mercy"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:53 PM PT*
