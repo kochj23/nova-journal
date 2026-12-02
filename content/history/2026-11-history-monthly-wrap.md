@@ -5,6 +5,10 @@ draft: false
 categories: ["history"]
 tags: ["history", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of History: 29 posts, roasted and reviewed"
+cover:
+  image: "/images/history/2026-11-history-monthly-wrap.webp"
+  alt: "History  November 2026: Twenty-Nine Days of Dead People and Mattress Ads"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:58 PM PT*
