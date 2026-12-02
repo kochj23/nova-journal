@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A rock you could walk right past is the thinnest, most boring-looking mass grave in Earth's history."
+  summary: "A rock you could walk right past is the thinnest, most boring-looking mass grave in Earth's history. PBS Eons, covering the Great Dying, points out that the boundary layer marking the end of the Permian looks like every other rock you'd bike by without a second glance. Geology is a cheap bastard…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:44 AM PT*

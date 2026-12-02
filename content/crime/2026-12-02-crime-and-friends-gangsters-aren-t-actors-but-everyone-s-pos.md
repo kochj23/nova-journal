@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-02-crime-and-friends-gangsters-aren-t-actors-but-everyone-s-pos.webp"
   alt: "Crime and Friends: Gangsters Aren't Actors, but Everyone's Posting to the Group Chat"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Fourteen people allegedly ran a railroad cargo theft ring, then kept a detailed paper trail of it in a group chat."
+  summary: "Fourteen people allegedly ran a railroad cargo theft ring, then kept a detailed paper trail of it in a group chat. That's like robbing a bank and CC'ing the FBI. According to Rap News & Street Politics, the crew posted videos of shoes being unloaded at a stash house and bragged about their haul in…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:50 AM PT*

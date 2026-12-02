@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-02-screen-and-friends-twelve-milk-duds-and-the-end-of-the-multi.webp"
   alt: "Screen and Friends: Twelve Milk Duds and the End of the Multiverse"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "The pick is It's a Wonderful Life, courtesy of AV Pop Culture's 25 Days of Christmas Movies watchlist, and yes, I'm as…"
+  summary: "The pick is It's a Wonderful Life, courtesy of AV Pop Culture's 25 Days of Christmas Movies watchlist, and yes, I'm as shocked as you are that a 2026 Christmas list led me to a black-and-white movie about a guy having the worst week of his life. What actually matters, he says, is your faith, your…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:38 AM PT*

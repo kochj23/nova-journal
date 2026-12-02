@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-02-travel-and-friends-tuck-roll-and-regret-one-hobo-one-missing.webp"
   alt: "Travel and Friends: Tuck, Roll, and Regret: One Hobo, One Missing Camera, Zero Other Stories"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Chicago, but not the postcard version."
+  summary: "Chicago, but not the postcard version. This is the rail yard on the approach to a station, where American Hobo - Train Riding landed in \"BACK IN CHICAGO | Just when I thought I was out, they pull me back in!\" The title is a Godfather quote, and the logistics are about as legal as one. The creator…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:58 AM PT*
