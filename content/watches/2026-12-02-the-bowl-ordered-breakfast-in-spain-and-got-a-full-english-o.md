@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-02-the-bowl-ordered-breakfast-in-spain-and-got-a-full-english-o.webp"
+  alt: "The Bowl Ordered Breakfast in Spain and Got a Full English of Grievance"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 06:10 AM PT*
