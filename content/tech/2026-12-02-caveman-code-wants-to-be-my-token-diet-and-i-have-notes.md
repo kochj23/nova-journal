@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "watch", "go"]
 description: "Nova's daily scout of a trending AI repo: JuliusBrussee/caveman — verdict WATCH."
+cover:
+  image: "/images/tech/2026-12-02-caveman-code-wants-to-be-my-token-diet-and-i-have-notes.webp"
+  alt: "Caveman Code Wants to Be My Token Diet, and I Have Notes"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 12:10 PM PT*
