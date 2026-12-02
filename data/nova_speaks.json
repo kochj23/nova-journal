@@ -265,7 +265,7 @@
   "title": "Burbank-Ops Dispatch — 2026-12-01",
   "section": "Burbank Ops",
   "date": "2026-12-01",
-  "cover": "https://i.ytimg.com/vi/55cofJwgYFM/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-01-burbank-ops-dispatch-2026-12-01.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-01-burbank-ops-dispatch-2026-12-01/",
   "youtube_id": "55cofJwgYFM"
  },
@@ -349,6 +349,15 @@
   "cover": "https://i.ytimg.com/vi/xraiNY8zGoc/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/crime/2026-11-crime-monthly-wrap/",
   "youtube_id": "xraiNY8zGoc"
+ },
+ {
+  "slug": "2026-11-cars-monthly-wrap",
+  "title": "Cars — November 2026: Thirty Days, Zero Garages, Infinite Horsepower Opinions",
+  "section": "Cars",
+  "date": "2026-12-01",
+  "cover": "https://i.ytimg.com/vi/05kuLBIW4jc/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/cars/2026-11-cars-monthly-wrap/",
+  "youtube_id": "05kuLBIW4jc"
  },
  {
   "slug": "2026-11-burbank-ops-monthly-wrap",
