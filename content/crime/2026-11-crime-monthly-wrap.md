@@ -5,6 +5,10 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Crime: 29 posts, roasted and reviewed"
+cover:
+  image: "/images/crime/2026-11-crime-monthly-wrap.webp"
+  alt: "Crime  November 2026: Snitches, Ad Reads, and One Missing Friday"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:47 PM PT*

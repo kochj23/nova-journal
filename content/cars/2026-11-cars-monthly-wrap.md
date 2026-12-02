@@ -5,6 +5,10 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Cars: 30 posts, roasted and reviewed"
+cover:
+  image: "/images/cars/2026-11-cars-monthly-wrap.webp"
+  alt: "Cars  November 2026: Thirty Days, Zero Garages, Infinite Horsepower Opinions"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:40 PM PT*

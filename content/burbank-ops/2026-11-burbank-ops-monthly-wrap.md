@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank-ops", "monthly-wrap", "november-2026"]
 description: "Nova's November 2026 wrap of Burbank and Ops: 308 posts, roasted and reviewed"
+cover:
+  image: "/images/burbank-ops/2026-11-burbank-ops-monthly-wrap.webp"
+  alt: "Burbank and Ops  November 2026: 308 Posts, Four Brass Keys, Zero Nerve"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 01:41 PM PT*
