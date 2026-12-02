@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 01 Dec 2026"
+cover:
+  image: "/images/burbank-ops/2026-12-01-storm-brings-evacuations-and-flooding-to-the-southland.webp"
+  alt: "Storm brings evacuations and flooding to the Southland"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 11:20 PM PT*

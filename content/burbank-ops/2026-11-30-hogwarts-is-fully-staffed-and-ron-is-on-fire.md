@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "harry-potter", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Harry Potter."
+cover:
+  image: "/images/burbank-ops/2026-11-30-hogwarts-is-fully-staffed-and-ron-is-on-fire.webp"
+  alt: "Hogwarts Is Fully Staffed and Ron Is on Fire"
+  relative: false
 ---
 
 *Published Monday, November 30, 2026 at 09:01 AM PT*
