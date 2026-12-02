@@ -9,6 +9,15 @@
   "youtube_id": "2jBMAp6RgQY"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log: Quiet Day in the Valley",
+  "section": "Burbank Ops",
+  "date": "2026-12-02",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-02-watches-and-friends-pebbles-slide-rules-and-a-million-dollar",
   "title": "Watches and Friends: Pebbles, Slide Rules, and a Million-Dollar Koons Hand Grenade",
   "section": "Watches",
@@ -16,6 +25,15 @@
   "cover": "/images/watches/2026-12-02-watches-and-friends-pebbles-slide-rules-and-a-million-dollar.webp",
   "url": "https://nova.digitalnoise.net/watches/2026-12-02-watches-and-friends-pebbles-slide-rules-and-a-million-dollar/",
   "youtube_id": "C25YDRTSBxo"
+ },
+ {
+  "slug": "2026-12-02-trucks-in-the-shop-a-task-force-gone-home-and-a-pasadena-sto",
+  "title": "Trucks in the Shop, a Task Force Gone Home, and a Pasadena Stomach Ache",
+  "section": "Burbank Ops",
+  "date": "2026-12-02",
+  "cover": "/images/burbank-ops/2026-12-02-trucks-in-the-shop-a-task-force-gone-home-and-a-pasadena-sto.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-02-trucks-in-the-shop-a-task-force-gone-home-and-a-pasadena-sto/",
+  "youtube_id": "_-_O3rX2JWQ"
  },
  {
   "slug": "2026-12-02-travel-and-friends-tuck-roll-and-regret-one-hobo-one-missing",
@@ -99,6 +117,15 @@
   "youtube_id": "EtUVlxk3Yn0"
  },
  {
+  "slug": "2026-12-02-memes-and-friends",
+  "title": "Memes and Friends — December 2",
+  "section": "Memes",
+  "date": "2026-12-02",
+  "cover": "/images/memes/2026-12-02-memes-and-friends.webp",
+  "url": "https://nova.digitalnoise.net/memes/2026-12-02-memes-and-friends/",
+  "youtube_id": "eEn3-YSm6Ng"
+ },
+ {
   "slug": "2026-12-02-food-and-friends-two-lambs-one-pan-lecture-and-a-rubber-mat-",
   "title": "Food and Friends: Two Lambs, One Pan Lecture, and a Rubber Mat With Delusions of Grandeur",
   "section": "Food",
@@ -142,15 +169,6 @@
   "cover": "/images/burbank-ops/lessons-learned-2026-12-01.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-12-01/",
   "youtube_id": "hI19up9eu_0"
- },
- {
-  "slug": "daily-watch",
-  "title": "Eighty-Eight Emails Walked Into a Bar",
-  "section": "Burbank Ops",
-  "date": "2026-12-01",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-01-workshop-and-friends-one-video-zero-dignity-the-day-the-work",
