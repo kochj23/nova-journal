@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "Nothing says \"stable family business\" like a coup carried out entirely by paperwork."
+  summary: "Nothing says \"stable family business\" like a coup carried out entirely by paperwork. On December 2, 1848, at Olmütz, Franz Joseph became Emperor of Austria after his uncle Ferdinand abdicated and his father, Archduke Franz Karl, renounced his own claim to the throne. It was also the first time he…"
 ---
 
 *Published Wednesday, December 02, 2026 at 08:17 AM PT*

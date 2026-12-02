@@ -10,6 +10,7 @@ cover:
   image: "/images/belief/2026-12-02-belief-and-friends-mahdis-hoaxes-and-the-bible-s-terrible-di.webp"
   alt: "Belief and Friends: Mahdis, Hoaxes, and the Bible's Terrible Dinner Party Manners"
   relative: false
+series: ["Belief and Friends"]
 ---
 
 *Published Wednesday, December 02, 2026 at 08:21 AM PT*
