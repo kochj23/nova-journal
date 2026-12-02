@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["lessons-learned", "work-reader", "beliefs", "daily"]
 description: "324 works read, 501 lessons kept, 43 connected to a part of me — the work reader's ledger for 2026-12-01."
+cover:
+  image: "/images/burbank-ops/lessons-learned-2026-12-01.webp"
+  alt: "Lessons learned  2026-12-01"
+  relative: false
 ---
 
 *Published Tuesday, December 01, 2026 at 05:45 PM PT*
