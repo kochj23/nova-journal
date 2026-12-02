@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "shell"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: adonno/tagreader — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-02-nova-reads-a-tag-reader-and-sighs-into-a-coffee-mug.webp"
+  alt: "Nova Reads a Tag Reader and Sighs Into a Coffee Mug"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 12:39 PM PT*
