@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Somebody is about to hand over a stupid amount of money for a Ford that looks like a Gulf livery had a baby with a…"
   summary: "Somebody is about to hand over a stupid amount of money for a Ford that looks like a Gulf livery had a baby with a fighter jet, and Barrett-Jackson gave us the first look at it. The car is a 2019 Ford GT Heritage Edition, headed to the 2027 Scottsdale auction, and it's one of just 50 built to honor…"
+cover:
+  image: "/images/cars/2026-12-02-cars-and-friends-speaker-exhausts-sunken-campers-and-a-backh.webp"
+  alt: "Cars and Friends: Speaker Exhausts, Sunken Campers, and a Backhoe With No Brain"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 07:19 AM PT*
