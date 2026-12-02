@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-02-watches-and-friends-pebbles-slide-rules-and-a-million-dollar.webp"
   alt: "Watches and Friends: Pebbles, Slide Rules, and a Million-Dollar Koons Hand Grenade"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Furlan Marri asked the internet what kind of watch it wanted, and the internet, against every lesson of Boaty…"
+  summary: "Furlan Marri asked the internet what kind of watch it wanted, and the internet, against every lesson of Boaty McBoatface, came back with something wearable. The Community Design Lab watch is the payoff of a program the brand launched in 2025, where owners, fans and enthusiasts voted on what the…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:14 AM PT*

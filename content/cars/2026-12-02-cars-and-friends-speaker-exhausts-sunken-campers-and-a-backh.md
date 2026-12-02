@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Somebody is about to hand over a stupid amount of money for a Ford that looks like a Gulf livery had a baby with a…"
+  summary: "Somebody is about to hand over a stupid amount of money for a Ford that looks like a Gulf livery had a baby with a fighter jet, and Barrett-Jackson gave us the first look at it. The car is a 2019 Ford GT Heritage Edition, headed to the 2027 Scottsdale auction, and it's one of just 50 built to honor…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:19 AM PT*

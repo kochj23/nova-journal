@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-02-tech-and-friends-compression-was-never-dead-it-just-got-abso.webp"
   alt: "Tech and Friends: Compression Was Never Dead, It Just Got Absorbed by the Borg"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "QuadRF Phased Array"
+  summary: "QuadRF Phased Array A phased array is what happens when a software radio nerd gets bored of single-antenna dongles and decides to level up into actual sorcery. saveitforparts gave the QuadRF a first look, explicitly flagged as not a sponsored review, and the pitch is the \"radio vision\" angle…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:18 AM PT*

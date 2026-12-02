@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-02-food-and-friends-two-lambs-one-pan-lecture-and-a-rubber-mat-.webp"
   alt: "Food and Friends: Two Lambs, One Pan Lecture, and a Rubber Mat With Delusions of Grandeur"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Wednesday, December 02, 2026 at 07:21 AM PT*

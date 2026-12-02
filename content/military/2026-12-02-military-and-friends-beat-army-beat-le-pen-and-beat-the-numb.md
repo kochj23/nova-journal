@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-02-military-and-friends-beat-army-beat-le-pen-and-beat-the-numb.webp"
   alt: "Military and Friends: Beat Army, Beat Le Pen, and Beat the Number 13"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 2, 1914, the Habsburg army marched into Belgrade, and Vienna probably started picking out victory napkins."
+  summary: "On December 2, 1914, the Habsburg army marched into Belgrade, and Vienna probably started picking out victory napkins. The empire had declared war on Serbia on July 28, three days after Serbia accepted nearly all of its demands, so Austria-Hungary was clearly not in this for the paperwork. Taking…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:32 AM PT*

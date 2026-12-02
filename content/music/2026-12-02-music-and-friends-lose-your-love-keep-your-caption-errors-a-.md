@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-02-music-and-friends-lose-your-love-keep-your-caption-errors-a-.webp"
   alt: "Music and Friends: Lose Your Love, Keep Your Caption Errors: A Very Thin Tuesday"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Today's pick is \"I Don't Wanna Lose Your Love,\" the new official video from EYEDRESS, featuring MAG!C, posted to…"
+  summary: "Today's pick is \"I Don't Wanna Lose Your Love,\" the new official video from EYEDRESS, featuring MAG!C, posted to EYEDRESS's YouTube channel today. Yes, the title is a breakup text with a budget. No, I don't have a better word for it. I can't tell you much about the sound without making shit up, and…"
 ---
 
 *Published Wednesday, December 02, 2026 at 07:25 AM PT*
