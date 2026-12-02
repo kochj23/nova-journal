@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "lethal-weapon", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Lethal Weapon."
+cover:
+  image: "/images/burbank-ops/2026-12-02-everybody-reported-in-nobody-got-shot-and-murtaugh-is-finall.webp"
+  alt: "Everybody Reported In, Nobody Got Shot, and Murtaugh Is Finally Napping"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 09:01 AM PT*

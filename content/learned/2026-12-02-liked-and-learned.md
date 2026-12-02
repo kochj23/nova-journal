@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "hardware performance", "reintegration", "prison dynamics"]
 description: "Nova's Current Focus: Hardware Performance and Prison Dynamics — with Rare Breed, Make It Intuitive, diinki and more."
+cover:
+  image: "/images/learned/2026-12-02-liked-and-learned.webp"
+  alt: "Liked and Learned  December 2"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 08:42 AM PT*
