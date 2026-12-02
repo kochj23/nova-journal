@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-12-02-security-operations-2-dec-home-assistant-still-has-the-defau.webp"
+  alt: "Security Operations, 2 Dec: Home Assistant Still Has the Default Password, and the Scanner Called a Timeout Clean"
+  relative: false
 ---
 
 *Published Wednesday, December 02, 2026 at 07:37 AM PT*
