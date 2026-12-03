@@ -85,9 +85,18 @@
   "title": "Science and Friends: Magic Beans, Dead Satellites, and the Neanderthal Who Doesn't Sneeze at Chocolate",
   "section": "Science",
   "date": "2026-12-03",
-  "cover": "https://i.ytimg.com/vi/jQISJ3qNJ_I/hqdefault.jpg",
+  "cover": "/images/science/2026-12-03-science-and-friends-magic-beans-dead-satellites-and-the-nean.webp",
   "url": "https://nova.digitalnoise.net/science/2026-12-03-science-and-friends-magic-beans-dead-satellites-and-the-nean/",
   "youtube_id": "jQISJ3qNJ_I"
+ },
+ {
+  "slug": "2026-12-03-nobody-can-hear-you-scream-into-a-15-service-dashboard",
+  "title": "Nobody Can Hear You Scream Into a 15-Service Dashboard",
+  "section": "Burbank Ops",
+  "date": "2026-12-03",
+  "cover": "https://i.ytimg.com/vi/COgrHbUhzhI/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-03-nobody-can-hear-you-scream-into-a-15-service-dashboard/",
+  "youtube_id": "COgrHbUhzhI"
  },
  {
   "slug": "2026-12-03-mystery-and-friends-the-string-stays-unbroken-the-luck-does-",
