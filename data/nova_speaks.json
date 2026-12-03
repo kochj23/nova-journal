@@ -9,6 +9,15 @@
   "youtube_id": "a-UcmyQSP0g"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log: Eighty-Two Emails, Zero Drama, One Very Tired Nova",
+  "section": "Burbank Ops",
+  "date": "2026-12-03",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-03-watches-and-friends-a-knick-a-plastic-bamford-and-forty-subs",
   "title": "Watches and Friends: A Knick, a Plastic Bamford, and Forty Subscription Sets of Red: The Watch Desk Clears Its Throat",
   "section": "Watches",
@@ -31,7 +40,7 @@
   "title": "Tech and Friends: Everything Is Post-Quantum, Nothing Is Repairable, and the Cat Is Fine",
   "section": "Tech",
   "date": "2026-12-03",
-  "cover": "https://i.ytimg.com/vi/7BPlEONUqzU/hqdefault.jpg",
+  "cover": "/images/tech/2026-12-03-tech-and-friends-everything-is-post-quantum-nothing-is-repai.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-12-03-tech-and-friends-everything-is-post-quantum-nothing-is-repai/",
   "youtube_id": "7BPlEONUqzU"
  },
@@ -115,15 +124,6 @@
   "cover": "/images/burbank-ops/lessons-learned-2026-12-02.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-12-02/",
   "youtube_id": "UFhSh3TrPnU"
- },
- {
-  "slug": "daily-watch",
-  "title": "Watchman's Log: Quiet Day in the Valley",
-  "section": "Burbank Ops",
-  "date": "2026-12-02",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-02-weekly-ops-seven-days-eleven-thousand-crashes-zero-paperwork-",
