@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The UniFi alarm keypad and intercom viewer."
+  summary: "The UniFi alarm keypad and intercom viewer. Mactelecom Networks tested the new keypad and intercom viewer, and the headline is that UniFi has finally made an alarm system. People have wanted a keypad and the ability to arm and disarm from the intercom viewer inside Protect for ages. In the demo…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:19 AM PT*

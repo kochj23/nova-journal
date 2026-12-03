@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-03-food-and-friends-smoked-jam-n-staff-walkouts-and-a-recipe-vi.webp"
   alt: "Food and Friends: Smoked Jamón, Staff Walkouts, and a Recipe Video That Is Just a Love Song"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Thursday, December 03, 2026 at 07:21 AM PT*

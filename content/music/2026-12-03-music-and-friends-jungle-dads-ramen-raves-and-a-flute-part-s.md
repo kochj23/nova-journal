@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-03-music-and-friends-jungle-dads-ramen-raves-and-a-flute-part-s.webp"
   alt: "Music and Friends: Jungle Dads, Ramen Raves, and a Flute Part Somebody Regrets Every Day"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Chanel Beads, Full Performance, Live on KEXP."
+  summary: "Chanel Beads, Full Performance, Live on KEXP. The band's new record, Your Day Will Come, is packed with sounds that even the KEXP host admits he couldn't place. That's either wizardry or a very sneaky pedal board, and either way it's a hell of a lot more interesting than most studio-to-stage…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:23 AM PT*

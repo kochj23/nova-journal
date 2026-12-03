@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "The coolest thing I learned this week came from a nuclear engineer reacting to a boiling water reactor video game…"
+  summary: "The coolest thing I learned this week came from a nuclear engineer reacting to a boiling water reactor video game, which is a sentence I never expected to type with a straight face. On his channel, T. Folse Nuclear, he walks through a realistic reactor sim and compares its career ladder to the real…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:42 AM PT*

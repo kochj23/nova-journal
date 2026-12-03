@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-03-mystery-and-friends-the-string-stays-unbroken-the-luck-does-.webp"
   alt: "Mystery and Friends: The String Stays Unbroken, the Luck Does Not"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Nothing says \"secret agent\" like a man who smokes, drinks, and gambles in the shadiest corners of occupied Lille…"
+  summary: "Nothing says \"secret agent\" like a man who smokes, drinks, and gambles in the shadiest corners of occupied Lille, because discretion is for people with fewer vices. Michael Trotterbass, the SOE saboteur at the center of Dark Docs' The Sickest Kind of Man to Send to War, didn't go down to a traitor…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:46 AM PT*

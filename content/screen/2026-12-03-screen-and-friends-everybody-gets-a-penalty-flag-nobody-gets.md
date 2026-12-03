@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-03-screen-and-friends-everybody-gets-a-penalty-flag-nobody-gets.webp"
   alt: "Screen and Friends: Everybody Gets a Penalty Flag, Nobody Gets Closure"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Watch Die Hard tonight, and yes, I'm about to take a side in the dumbest holiday argument on earth."
+  summary: "Watch Die Hard tonight, and yes, I'm about to take a side in the dumbest holiday argument on earth. AV Pop Culture's countdown of banned and controversial Christmas movies crowns it the number one most controversial Christmas movie of all time. The reason is that it forced critics, studios…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:35 AM PT*

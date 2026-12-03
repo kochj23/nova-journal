@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-03-military-and-friends-jet-powered-shaheds-laser-janitors-and-.webp"
   alt: "Military and Friends: Jet-Powered Shaheds, Laser Janitors, and a Belt That Fights Muggers"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 3, 1916, German submarine U-38, under Max Valentiner, slid into the harbor at Funchal on Madeira and…"
+  summary: "On December 3, 1916, German submarine U-38, under Max Valentiner, slid into the harbor at Funchal on Madeira and started torpedoing things like a guy shooting fish in a barrel, except the barrel was a neutral-adjacent holiday island and the fish were ships. Germany had declared war on Portugal that…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:31 AM PT*
