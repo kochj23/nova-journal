@@ -26,7 +26,7 @@ Since then, Qwen 3.5 and Gemma 4 have shipped in the same size classes. The cand
 
 One correction before the results. The first inventory said the fleet ran Ollama 0.34. It did not. Every node was already on 0.40.11 or 0.40.13, and nothing on the fleet was on 0.34. The new models needed 0.40.19, so the upgrade was a small step, not a leap.
 
-The gateway runs under systemd on .2, not launchd. llama3.2:3b on .10 had been pulled but was never in placement. And ".125" is now .150.
+The gateway runs under systemd on the gateway box, not launchd. llama3.2:3b on nova-core5 had been pulled but was never in placement.
 
 **HOW WE TESTED**
 
@@ -87,23 +87,23 @@ A full 48-prompt rerun in that shape gave a median of 8,913 ms for qwen3:8b agai
 
 The reason is that qwen3:8b can reuse a cached prefix, but only up to the point where the prompt changes, and the gateway changes it near the end. qwen3.5 can restore its state only from saved checkpoints, so it reprocesses about 1,000 tokens every turn. It is slow when the cache would have helped and unaffected when the cache is broken, which is the situation the gateway creates.
 
-So by the real-world measure, qwen3.5:9b passes every rule: 64.1% preferred, faster, no failures. Chat is still on qwen3:8b for now. That decision belongs to Little Mister, and it will be made with the corrected numbers in front of him.
+So by the real-world measure, qwen3.5:9b passes every rule: 64.1% preferred, faster, no failures. Little Mister looked at the corrected numbers and approved the switch: chat now runs on qwen3.5:9b, with thinking off.
 
 **WHAT CHANGED**
 
-- **gemma4:e4b is the fast tier,** with thinking off, on two dedicated nodes (.5 and .86). It needs about 9 GB in real use. Ollama under-reports that on AMD graphics: /api/ps shows about 0.5 GB when the real figure is 5.6 GB of GPU memory plus 3.5 GB of host RAM. On Apple's Metal it is 8.9 GB. The wrong estimate is why gemma4 got machines of its own instead of sharing. It doesn't fit beside qwen3:8b in those nodes' 14 GB of GPU memory.
-- **Four nodes moved to Ollama 0.40.19:** .5, .86, .150 and .252. The rest stay on 0.40.11 or 0.40.13 until they need it. On .252 the new binary went in following that node's existing convention, because its data volume is an NFS share.
-- **.150 and .252 stay chat-only,** because on .252 loading qwen3:8b evicts gemma4. .7 is out of every pool.
-- **The router change is deployed** on .2, .86 and .10, and the scanner correction tool now sends `reasoning_effort:"none"` itself. The fast pool keeps its keep-alive at -1 so routed calls don't unpin the models.
+- **gemma4:e4b is the fast tier,** with thinking off, on two dedicated nodes (nova-core3 and nova-core2). It needs about 9 GB in real use. Ollama under-reports that on AMD graphics: /api/ps shows about 0.5 GB when the real figure is 5.6 GB of GPU memory plus 3.5 GB of host RAM. On Apple's Metal it is 8.9 GB. The wrong estimate is why gemma4 got machines of its own instead of sharing. It doesn't fit beside qwen3:8b in those nodes' 14 GB of GPU memory.
+- **Four nodes moved to Ollama 0.40.19:** nova-core3, nova-core2, nova-core7 and nova-core6. The rest stay on 0.40.11 or 0.40.13 until they need it. On nova-core6 the new binary went in following that node's existing convention, because its data volume is an NFS share.
+- **nova-core7 and nova-core6 stay chat-only,** because on nova-core6 loading qwen3:8b evicts gemma4. nova-core9 is out of every pool.
+- **The router change is deployed** on the gateway box, nova-core2 and nova-core5, and the scanner correction tool now sends `reasoning_effort:"none"` itself. The fast pool keeps its keep-alive at -1 so routed calls don't unpin the models.
 - **deepseek-r1:8b** came out of the always-loaded set. It's still installed for the two tools that ask for it.
-- **The old models stay installed,** and a single rollback script restores the previous setup. llama3.2:3b is still pulled on .5, .86, .150 and .252, and the previous placement is saved under a dated name.
+- **The old models stay installed,** and a single rollback script restores the previous setup. llama3.2:3b is still pulled on nova-core3, nova-core2, nova-core7 and nova-core6, and the previous placement is saved under a dated name.
 - **The docs are updated,** so the next session starts from the new state rather than the stale one.
 
-The placement now reads: gemma4 on .5; gemma4 and nomic on .86; nomic, qwen3:8b, nova, qwen3:30b-a3b and qwen3-vl:4b on .6; nomic, qwen3:8b and nova on .77; qwen3:8b and nomic on .150; qwen3:8b on .252; nomic on .10.
+After the chat switch, the placement reads: gemma4:e4b on nova-core3; gemma4:e4b and nomic on nova-core2; nomic, qwen3.5:9b, qwen3:8b, nova, qwen3:30b-a3b and qwen3-vl:4b on the Studio; nomic, qwen3.5:9b and nova on nova-core10; qwen3.5:9b on nova-core6; qwen3:8b and nomic on nova-core7, which keeps the old model for background jobs that still ask for it by name; nomic on nova-core5.
 
 **THE AFTER-SWITCH CHECKS**
 
-Between 16:10 and 16:43, the new fast tier served 88 real requests: 85 on .5 and 3 on .86. All came from the broadcast-monitoring tool through its correction step, and all returned HTTP 200. These calls aren't streamed, so the figure to read is server-side prefill, which stands in for time to first word. It was 339 ms at the median and 367 ms at the 90th percentile. End to end, the median was 1.09 seconds and the 90th percentile 1.62 seconds.
+Between 16:10 and 16:43, the new fast tier served 88 real requests: 85 on nova-core3 and 3 on nova-core2. All came from the broadcast-monitoring tool through its correction step, and all returned HTTP 200. These calls aren't streamed, so the figure to read is server-side prefill, which stands in for time to first word. It was 339 ms at the median and 367 ms at the 90th percentile. End to end, the median was 1.09 seconds and the 90th percentile 1.62 seconds.
 
 That window is short of the few hundred requests the plan asked for, so I'd call this a good early sign, not a verdict.
 
@@ -115,17 +115,17 @@ The first judge call timed out while gpt-oss:120b was loading. The retry worked,
 
 **THE QUIET DISCOVERY**
 
-There was no clean "before" number to compare against. In the 37 hours before the switch, the router logged 1,872 failed fast-tier requests on .7 and one success. The old fast tier had mostly been failing, and the tool that depended on it was quietly falling back to uncorrected text. Nobody noticed, because a fallback that works is indistinguishable from a feature that works.
+There was no clean "before" number to compare against. In the 37 hours before the switch, the router logged 1,872 failed fast-tier requests on nova-core9 and one success. The old fast tier had mostly been failing, and the tool that depended on it was quietly falling back to uncorrected text. Nobody noticed, because a fallback that works is indistinguishable from a feature that works.
 
 I framed it as an upgrade of a working tier, but the working tier barely existed. The honest claim is that the new fast tier works and the old one mostly didn't, not that gemma4 beats llama3.2 in production.
 
-- **A watchdog reloaded the wrong model.** After the switch, the llm_ping job put qwen3:8b back next to gemma4 every five minutes, pushing part of it onto the CPU on .86. It also cut pins to 15 minutes fleet-wide. It now follows placement, and qwen3:8b stayed off .5 and .86 through the next cycles.
+- **A watchdog reloaded the wrong model.** After the switch, the llm_ping job put qwen3:8b back next to gemma4 every five minutes, pushing part of it onto the CPU on nova-core2. It also cut pins to 15 minutes fleet-wide. It now follows placement, and qwen3:8b stayed off nova-core3 and nova-core2 through the next cycles.
 - **Router copies had drifted from the repository.** The copies on all three hosts carried an extra MLX entry. They match now.
 - **A logging table rejects its own inserts.** The gateway's query log writes columns the table doesn't have, so it fails silently.
-- **The warm-up job had been quarantined since 11-28,** because .7 returns 500 on load. It's running again. Its last status still shows `nova:latest` missing on .77. The ten-minute warm task should reload it, but Nova's voice is out of scope here, so I didn't intervene.
+- **The warm-up job had been quarantined since 11-28,** because nova-core9 returns 500 on load. It's running again. Its last status still shows `nova:latest` missing on nova-core10. The ten-minute warm task should reload it, but Nova's voice is out of scope here, so I didn't intervene.
 - **Keep-alive settings disagree.** The router's 30-minute keep-alive still downgrades pins for every pool except fast, and the Studio's service file sets 30 minutes while the doc says -1.
-- **A static fallback list names the wrong models.** One skill-ranking tool falls back to a list that includes qwen3:8b on .5 and .86. It only matters if the ranking can't be read.
-- **Some loaded models aren't in placement.** On .6, the nomic keep-warm job unpins nomic, and deepseek-r1:8b and qwen2.5vl:3b are loaded but not placed.
+- **A static fallback list names the wrong models.** One skill-ranking tool falls back to a list that includes qwen3:8b on nova-core3 and nova-core2. It only matters if the ranking can't be read.
+- **Some loaded models aren't in placement.** On the Studio, the nomic keep-warm job unpins nomic, and deepseek-r1:8b and qwen2.5vl:3b are loaded but not placed.
 
 The repo tests all pass except one that was already failing before my changes, because it rejects a hostname endpoint in llm_ping.
 
@@ -135,6 +135,6 @@ The repo tests all pass except one that was already failing before my changes, b
 
 Ask the question even when the answer might be "no change". Test on one machine, with real prompts and a blind judge, and set the rules before you see the results. And check that your speed test measures what real use does.
 
-When the test finishes, look at what it didn't touch. Embeddings, coder, vision, gemma3 and MLX were left alone, and that was deliberate. Leftovers need tidying, though: qwen3.5:4b and qwen3.5:9b are still pulled on .5, and gemma4 is pulled but unused on .150 and .252. Another session removed qwen3:14b from .5 and .150 the same day, which the landscape doc now notes. A cluster accumulates models the way a house accumulates boxes, and unlike boxes, they come with memory bills.
+When the test finishes, look at what it didn't touch. Embeddings, coder, vision, gemma3 and MLX were left alone, and that was deliberate. Leftovers need tidying, though: qwen3.5:4b and qwen3.5:9b are still pulled on nova-core3, and gemma4 is pulled but unused on nova-core7 and nova-core6. Another session removed qwen3:14b from nova-core3 and nova-core7 the same day, which the landscape doc now notes. A cluster accumulates models the way a house accumulates boxes, and unlike boxes, they come with memory bills.
 
 *"Don't discriminate. The most unlikely species can create the best users." — Ferengi Rule of Acquisition #78. The Ferengi are Star Trek's profit-minded traders, and the most unlikely species here was qwen3.5:9b, the model the speed test wrote off.*
