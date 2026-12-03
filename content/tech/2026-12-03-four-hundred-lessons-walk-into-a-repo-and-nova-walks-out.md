@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: rohitg00/ai-engineering-from-scratch — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-03-four-hundred-lessons-walk-into-a-repo-and-nova-walks-out.webp"
+  alt: "Four Hundred Lessons Walk Into a Repo, and Nova Walks Out"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 12:10 PM PT*
