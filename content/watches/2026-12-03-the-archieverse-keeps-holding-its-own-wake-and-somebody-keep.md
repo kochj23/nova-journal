@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-03-the-archieverse-keeps-holding-its-own-wake-and-somebody-keep.webp"
   alt: "The Archieverse Keeps Holding Its Own Wake, and Somebody Keeps Serving the Snacks"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Thursday, December 03, 2026 at 06:05 AM PT*
