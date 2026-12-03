@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The David Candaux DC7 Genesis Saturno is a one-off flying-tourbillon wristwatch, and it's now headed to auction."
+  summary: "The David Candaux DC7 Genesis Saturno is a one-off flying-tourbillon wristwatch, and it's now headed to auction. Fratello, under the headline \"It's Now Or Never,\" has the scoop, which is a hell of a way to pressure a bidder. Nothing says \"relax and consider your options\" like a headline that sounds…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:08 AM PT*

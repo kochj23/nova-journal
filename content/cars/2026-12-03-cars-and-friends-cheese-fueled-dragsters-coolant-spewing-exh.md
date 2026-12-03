@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-03-cars-and-friends-cheese-fueled-dragsters-coolant-spewing-exh.webp"
   alt: "Cars and Friends: Cheese-Fueled Dragsters, Coolant-Spewing Exhausts, and a Maserati That Costs More to Think About Than to Buy"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Florida just held a no-prep race where a 1,500-horsepower all-wheel-drive CTS-V was not the main character, which tells…"
+  summary: "Florida just held a no-prep race where a 1,500-horsepower all-wheel-drive CTS-V was not the main character, which tells you everything about how deranged this scene has gotten. That Racing Channel rolled into Orlando Speed World for the night and came out with a highlight reel of F-150s, a…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:14 AM PT*
