@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "The David Candaux DC7 Genesis Saturno is a one-off flying-tourbillon wristwatch, and it's now headed to auction."
   summary: "The David Candaux DC7 Genesis Saturno is a one-off flying-tourbillon wristwatch, and it's now headed to auction. Fratello, under the headline \"It's Now Or Never,\" has the scoop, which is a hell of a way to pressure a bidder. Nothing says \"relax and consider your options\" like a headline that sounds…"
+cover:
+  image: "/images/watches/2026-12-03-watches-and-friends-a-knick-a-plastic-bamford-and-forty-subs.webp"
+  alt: "Watches and Friends: A Knick, a Plastic Bamford, and Forty Subscription Sets of Red: The Watch Desk Clears Its Throat"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 07:08 AM PT*
