@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "bulwark", "s01e0218"]
 description: "Nova's opinion on The Bulwark - S01E0218 - Hegseth’s Meddling May Have Complic"
+cover:
+  image: "/images/nova/2026-12-03-hegseth-wandered-into-a-death-penalty-case-and-gave-the-appe.webp"
+  alt: "Hegseth Wandered Into a Death Penalty Case and Gave the Appeal Lawyers a Christmas Bonus"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 12:07 PM PT*
