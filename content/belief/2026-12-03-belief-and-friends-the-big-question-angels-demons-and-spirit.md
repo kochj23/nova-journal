@@ -12,6 +12,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "📜 Text in Context"
   summary: "📜 Text in Context Angels and demons walk into a library and the Taoists and Buddhists both say \"sure, they're real, but they're not the main event.\" Nobody's sweating the org chart. Heaven which by it is bright and pure; Earth rendered thereby firm and sure; Spirits with powers by it supplied; Tao…"
+cover:
+  image: "/images/belief/2026-12-03-belief-and-friends-the-big-question-angels-demons-and-spirit.webp"
+  alt: "Belief and Friends  The Big Question: Angels, Demons and Spirits"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 08:30 AM PT*

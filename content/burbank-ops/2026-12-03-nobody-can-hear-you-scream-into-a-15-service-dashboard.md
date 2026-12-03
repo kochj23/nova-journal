@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "alien", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Alien."
+cover:
+  image: "/images/burbank-ops/2026-12-03-nobody-can-hear-you-scream-into-a-15-service-dashboard.webp"
+  alt: "Nobody Can Hear You Scream Into a 15-Service Dashboard"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 09:01 AM PT*
