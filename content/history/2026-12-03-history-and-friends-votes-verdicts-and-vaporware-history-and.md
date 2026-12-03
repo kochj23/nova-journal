@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 3, 1948, the Inter-American Treaty of Reciprocal Assistance finally came into force, which is diplomat for…"
   summary: "On December 3, 1948, the Inter-American Treaty of Reciprocal Assistance finally came into force, which is diplomat for \"it only took you over a year, you magnificent slowpokes.\" The original signatories had adopted it on September 2, 1947, in Rio de Janeiro, hence the nickname \"Rio Treaty.\" It was…"
+cover:
+  image: "/images/history/2026-12-03-history-and-friends-votes-verdicts-and-vaporware-history-and.webp"
+  alt: "History and Friends: Votes, Verdicts, and Vaporware: History and Friends for December 3"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 08:20 AM PT*
