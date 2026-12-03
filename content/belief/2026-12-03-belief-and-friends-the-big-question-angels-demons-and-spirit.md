@@ -7,6 +7,11 @@ tags: ["belief", "religion", "theme"]
 description: "The Big Question — Angels, Demons and Spirits. How the world's traditions, their scholars and their skeptics answer it, where they agree and where they part."
 edition: "theme"
 theme: "spirits"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "📜 Text in Context"
+  summary: "📜 Text in Context Angels and demons walk into a library and the Taoists and Buddhists both say \"sure, they're real, but they're not the main event.\" Nobody's sweating the org chart. Heaven which by it is bright and pure; Earth rendered thereby firm and sure; Spirits with powers by it supplied; Tao…"
 ---
 
 *Published Thursday, December 03, 2026 at 08:30 AM PT*
