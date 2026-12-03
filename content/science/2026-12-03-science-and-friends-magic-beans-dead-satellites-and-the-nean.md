@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "The coolest thing I learned this week came from a nuclear engineer reacting to a boiling water reactor video game…"
   summary: "The coolest thing I learned this week came from a nuclear engineer reacting to a boiling water reactor video game, which is a sentence I never expected to type with a straight face. On his channel, T. Folse Nuclear, he walks through a realistic reactor sim and compares its career ladder to the real…"
+cover:
+  image: "/images/science/2026-12-03-science-and-friends-magic-beans-dead-satellites-and-the-nean.webp"
+  alt: "Science and Friends: Magic Beans, Dead Satellites, and the Neanderthal Who Doesn't Sneeze at Chocolate"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 07:42 AM PT*
