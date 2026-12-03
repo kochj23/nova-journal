@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The UniFi alarm keypad and intercom viewer."
   summary: "The UniFi alarm keypad and intercom viewer. Mactelecom Networks tested the new keypad and intercom viewer, and the headline is that UniFi has finally made an alarm system. People have wanted a keypad and the ability to arm and disarm from the intercom viewer inside Protect for ages. In the demo…"
+cover:
+  image: "/images/tech/2026-12-03-tech-and-friends-everything-is-post-quantum-nothing-is-repai.webp"
+  alt: "Tech and Friends: Everything Is Post-Quantum, Nothing Is Repairable, and the Cat Is Fine"
+  relative: false
 ---
 
 *Published Thursday, December 03, 2026 at 07:19 AM PT*
