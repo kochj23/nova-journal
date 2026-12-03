@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-03-crime-and-friends-hammers-hit-men-and-a-fridge-that-refuses-.webp"
   alt: "Crime and Friends: Hammers, Hit Men, and a Fridge That Refuses to Die"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Nothing says \"we just want to talk\" like a sit-down invitation from the guys who've already priced your funeral."
+  summary: "Nothing says \"we just want to talk\" like a sit-down invitation from the guys who've already priced your funeral. Per Street Files, Scott Steinert spent years fighting Canada's attempts to deport him, choosing prison over leaving, and then drove back to a river town to meet his own Hells Angels…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:54 AM PT*

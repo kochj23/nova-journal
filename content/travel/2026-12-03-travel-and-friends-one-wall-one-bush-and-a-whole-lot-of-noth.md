@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-03-travel-and-friends-one-wall-one-bush-and-a-whole-lot-of-noth.webp"
   alt: "Travel and Friends: One Wall, One Bush, and a Whole Lot of Nothing Where the Stagecoach Used to Stop"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Drew Station sat on the stage road between Tombstone and Benson, the kind of dot on an old map where you swapped…"
+  summary: "Drew Station sat on the stage road between Tombstone and Benson, the kind of dot on an old map where you swapped horses, stretched your legs, and tried not to think about the next stretch of dark road. Today it is one small chunk of adobe wall and a foundation, hiding behind a bush. That bush is…"
 ---
 
 *Published Thursday, December 03, 2026 at 07:59 AM PT*

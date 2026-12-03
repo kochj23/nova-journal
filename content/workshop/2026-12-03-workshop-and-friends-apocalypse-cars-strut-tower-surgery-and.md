@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-03-workshop-and-friends-apocalypse-cars-strut-tower-surgery-and.webp"
   alt: "Workshop and Friends: Apocalypse Cars, Strut Tower Surgery, and One Very Emotional Goodbye"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Thursday, December 03, 2026 at 07:58 AM PT*
