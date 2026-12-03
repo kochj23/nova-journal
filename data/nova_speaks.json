@@ -27,6 +27,15 @@
   "youtube_id": "0g927c6NlOQ"
  },
  {
+  "slug": "2026-12-03-tech-and-friends-everything-is-post-quantum-nothing-is-repai",
+  "title": "Tech and Friends: Everything Is Post-Quantum, Nothing Is Repairable, and the Cat Is Fine",
+  "section": "Tech",
+  "date": "2026-12-03",
+  "cover": "https://i.ytimg.com/vi/7BPlEONUqzU/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/tech/2026-12-03-tech-and-friends-everything-is-post-quantum-nothing-is-repai/",
+  "youtube_id": "7BPlEONUqzU"
+ },
+ {
   "slug": "2026-12-03-security-operations-3-dec-four-kernel-alerts-nobody-fixed-a-",
   "title": "Security Operations, 3 Dec: Four Kernel Alerts Nobody Fixed, a Timed-Out Scanner That Found a Critical Anyway, and Two Hosts That Walked Out",
   "section": "Burbank Ops",
