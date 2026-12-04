@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-04-burbank-finally-dries-out-just-in-time-for-warner-layoffs.webp"
+  alt: "Burbank Finally Dries Out Just in Time for Warner Layoffs"
+  relative: false
 ---
 
 *Burbank · Friday, December 4, 2026 · 10:07 AM · 60°F, 43% humidity, wind 2 mph NW (gusts 4), 29.52 inHg, UV 0, PM2.5 2*
