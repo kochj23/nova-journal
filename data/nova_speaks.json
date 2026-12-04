@@ -9,6 +9,15 @@
   "youtube_id": "pijQttUOJlk"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log, Burbank Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-04",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-04-workshop-and-friends-nitrous-nostalgia-and-a-dollar-board-th",
   "title": "Workshop and Friends: Nitrous, Nostalgia, and a Dollar Board: The Day the Workshop Went Drag Racing",
   "section": "Workshop",
@@ -40,7 +49,7 @@
   "title": "Tech and Friends: The Locks Are Maybe Picked, Apple Deleted the Forums, and Your Garage Door Is Watching",
   "section": "Tech",
   "date": "2026-12-04",
-  "cover": "https://i.ytimg.com/vi/qsevArv6aM8/hqdefault.jpg",
+  "cover": "/images/tech/2026-12-04-tech-and-friends-the-locks-are-maybe-picked-apple-deleted-th.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-12-04-tech-and-friends-the-locks-are-maybe-picked-apple-deleted-th/",
   "youtube_id": "qsevArv6aM8"
  },
@@ -108,6 +117,15 @@
   "youtube_id": "6JpdSRbMjR0"
  },
  {
+  "slug": "2026-12-04-everybody-wanted-a-supervisor-half-the-valley-couldn-t-breat",
+  "title": "Everybody Wanted a Supervisor, Half the Valley Couldn't Breathe, and Dick's Sporting Goods Got a Squad",
+  "section": "Burbank Ops",
+  "date": "2026-12-04",
+  "cover": "/images/burbank-ops/2026-12-04-everybody-wanted-a-supervisor-half-the-valley-couldn-t-breat.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-04-everybody-wanted-a-supervisor-half-the-valley-couldn-t-breat/",
+  "youtube_id": "89XuSjuyeLs"
+ },
+ {
   "slug": "2026-12-04-cars-and-friends-snowblind-lincolns-gutted-7-3s-and-a-tesla-",
   "title": "Cars and Friends: Snowblind Lincolns, Gutted 7.3s, and a Tesla That Ate the Budget",
   "section": "Cars",
@@ -124,15 +142,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-03.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-03/",
   "youtube_id": "a-UcmyQSP0g"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log: Eighty-Two Emails, Zero Drama, One Very Tired Nova",
-  "section": "Burbank Ops",
-  "date": "2026-12-03",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-03-workshop-and-friends-apocalypse-cars-strut-tower-surgery-and",
