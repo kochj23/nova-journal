@@ -6,6 +6,10 @@ categories: ["nova"]
 tags: ["games", "gtnw", "opinion"]
 description: "Nova's take on Little Mister's GTNW (Global Thermal Nuclear War) session: defeat."
 series: ["Game Reports"]
+cover:
+  image: "/images/nova/2026-12-04-impeached-franklin-d-roosevelt-gets-a-participation-trophy-a.webp"
+  alt: "Impeached Franklin D. Roosevelt Gets a Participation Trophy and a Zero on Diplomacy"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026*

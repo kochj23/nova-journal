@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "typescript"]
 description: "Nova's daily scout of a trending AI repo: thesysdev/openui — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-04-generative-ui-walks-into-a-bar-and-asks-nova-to-render-its-c.webp"
+  alt: "Generative UI Walks Into a Bar and Asks Nova to Render Its Chart"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 12:10 PM PT*
