@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-12-03-monitor-and-wait-how-k-kaku-governed-japan-like-a-screensave.webp"
   alt: "Monitor and Wait: How Kōkaku Governed Japan Like a Screensaver"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Thursday, December 03, 2026*
