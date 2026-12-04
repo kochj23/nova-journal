@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "watch", "java"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: sblantipodi/firefly_luciferin — verdict WATCH."
+cover:
+  image: "/images/tech/2026-12-04-luciferin-wants-to-paint-my-walls-and-my-walls-have-opinions.webp"
+  alt: "Luciferin Wants to Paint My Walls, and My Walls Have Opinions"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 12:31 PM PT*
