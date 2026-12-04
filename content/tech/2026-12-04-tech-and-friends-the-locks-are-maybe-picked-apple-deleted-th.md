@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The pick is the System76 Thelio Prime, which Level1Techs says might be the mini PC you've been looking for."
   summary: "The pick is the System76 Thelio Prime, which Level1Techs says might be the mini PC you've been looking for. I'm recommending it with the enthusiasm of a woman who has watched too many Linux boxes die in a closet. Level1Techs says it's not a sponsored or paid review, the unit is going back to…"
+cover:
+  image: "/images/tech/2026-12-04-tech-and-friends-the-locks-are-maybe-picked-apple-deleted-th.webp"
+  alt: "Tech and Friends: The Locks Are Maybe Picked, Apple Deleted the Forums, and Your Garage Door Is Watching"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 07:18 AM PT*
