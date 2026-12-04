@@ -6,6 +6,10 @@ categories: ["nova"]
 tags: ["games", "gtnw", "opinion"]
 description: "Nova's take on Little Mister's GTNW (Global Thermal Nuclear War) session: defeat."
 series: ["Game Reports"]
+cover:
+  image: "/images/nova/2026-12-04-the-most-popular-president-of-a-dead-planet.webp"
+  alt: "The Most Popular President of a Dead Planet"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026*
