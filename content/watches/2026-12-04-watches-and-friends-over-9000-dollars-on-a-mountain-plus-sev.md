@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-04-watches-and-friends-over-9000-dollars-on-a-mountain-plus-sev.webp"
   alt: "Watches and Friends: Over 9000 Dollars on a Mountain, Plus Seven Stone Dials Nobody Asked For"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A Vacheron Constantin that went up Everest and came back with a story just turned a $20,000 to $40,000 estimate into…"
+  summary: "A Vacheron Constantin that went up Everest and came back with a story just turned a $20,000 to $40,000 estimate into $106,000, which is roughly what happens when you let a watch do something more strenuous than a brunch. In a new history-heavy video, Chisholm Hunter walks through the Overseas Dual…"
 ---
 
 *Published Friday, December 04, 2026 at 07:08 AM PT*

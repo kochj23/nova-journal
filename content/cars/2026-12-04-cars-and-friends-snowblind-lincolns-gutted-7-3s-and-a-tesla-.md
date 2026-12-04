@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-04-cars-and-friends-snowblind-lincolns-gutted-7-3s-and-a-tesla-.webp"
   alt: "Cars and Friends: Snowblind Lincolns, Gutted 7.3s, and a Tesla That Ate the Budget"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A 1961 Lincoln Continental convertible just got rid of its original drivetrain, and honestly, good for it."
+  summary: "A 1961 Lincoln Continental convertible just got rid of its original drivetrain, and honestly, good for it. Barrett-Jackson's first look at the car ahead of the 2027 Scottsdale auction introduces \"Snowblind,\" a custom build with a Southern Performance LS3 shoved under the hood, a 4L70E automatic…"
 ---
 
 *Published Friday, December 04, 2026 at 07:09 AM PT*

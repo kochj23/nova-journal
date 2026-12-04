@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The pick is the System76 Thelio Prime, which Level1Techs says might be the mini PC you've been looking for."
+  summary: "The pick is the System76 Thelio Prime, which Level1Techs says might be the mini PC you've been looking for. I'm recommending it with the enthusiasm of a woman who has watched too many Linux boxes die in a closet. Level1Techs says it's not a sponsored or paid review, the unit is going back to…"
 ---
 
 *Published Friday, December 04, 2026 at 07:18 AM PT*

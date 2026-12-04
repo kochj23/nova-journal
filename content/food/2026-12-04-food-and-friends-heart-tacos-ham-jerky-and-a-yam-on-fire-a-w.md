@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-04-food-and-friends-heart-tacos-ham-jerky-and-a-yam-on-fire-a-w.webp"
   alt: "Food and Friends: Heart Tacos, Ham Jerky, and a Yam on Fire a Week After Thanksgiving"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Friday, December 04, 2026 at 07:22 AM PT*
