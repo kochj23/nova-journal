@@ -63,6 +63,15 @@
   "youtube_id": "7BPlEONUqzU"
  },
  {
+  "slug": "2026-12-03-systems-status-mostly-alive-slightly-sweaty",
+  "title": "Systems Status: Mostly Alive, Slightly Sweaty",
+  "section": "Digests",
+  "date": "2026-12-03",
+  "cover": "/images/digests/2026-12-03-systems-status-mostly-alive-slightly-sweaty.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-03-systems-status-mostly-alive-slightly-sweaty/",
+  "youtube_id": "Xuk8my64qSY"
+ },
+ {
   "slug": "2026-12-03-security-operations-3-dec-four-kernel-alerts-nobody-fixed-a-",
   "title": "Security Operations, 3 Dec: Four Kernel Alerts Nobody Fixed, a Timed-Out Scanner That Found a Critical Anyway, and Two Hosts That Walked Out",
   "section": "Burbank Ops",
