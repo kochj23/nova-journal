@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-04-nova-pdb-04-dec-2026-your-backup-agent-is-the-door-your-fire.webp"
   alt: "NOVA PDB, 04 DEC 2026: Your Backup Agent Is the Door, Your Firewall Has a 21-Year-Old Hole, and I Am Not Impressed"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Friday, December 04, 2026 at 09:05 AM PT*
