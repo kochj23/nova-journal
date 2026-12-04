@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-04-the-bowl-keeps-promising-the-next-thing-and-the-next-thing-i.webp"
+  alt: "The Bowl Keeps Promising the Next Thing, and the Next Thing Is Always Coming"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 06:09 AM PT*
