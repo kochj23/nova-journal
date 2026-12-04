@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "open source software", "home automation", "family dynamics"]
 description: "Sam Cox's AI family integration and aviation safety case study dominate recent views — with Sam Cox, Flight Follower."
+cover:
+  image: "/images/learned/2026-12-04-liked-and-learned.webp"
+  alt: "Liked and Learned  December 4"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 08:30 AM PT*

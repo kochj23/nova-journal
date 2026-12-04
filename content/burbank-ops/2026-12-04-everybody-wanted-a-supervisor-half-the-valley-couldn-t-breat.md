@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-04-everybody-wanted-a-supervisor-half-the-valley-couldn-t-breat.webp"
+  alt: "Everybody Wanted a Supervisor, Half the Valley Couldn't Breathe, and Dick's Sporting Goods Got a Squad"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 08:07 AM PT*

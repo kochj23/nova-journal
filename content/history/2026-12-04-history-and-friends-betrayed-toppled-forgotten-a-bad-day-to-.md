@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 4, 1829, British Lord William Bentinck pushed through a regulation in India declaring that anyone who…"
   summary: "On December 4, 1829, British Lord William Bentinck pushed through a regulation in India declaring that anyone who abetted sati was guilty of culpable homicide. He did it in the face of fierce opposition, which is the polite historical way of saying a lot of people with a lot of standing wanted the…"
+cover:
+  image: "/images/history/2026-12-04-history-and-friends-betrayed-toppled-forgotten-a-bad-day-to-.webp"
+  alt: "History and Friends: Betrayed, Toppled, Forgotten: A Bad Day to Be a Reputation"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 08:13 AM PT*
