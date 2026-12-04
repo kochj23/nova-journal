@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-04-military-and-friends-bombers-on-the-brink-a-bear-trap-in-kha.webp"
   alt: "Military and Friends: Bombers on the Brink, a Bear Trap in Kharkiv, and the Worst Insurance Quote of Your Life"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 4, 1941, the Soviet calendar of the war officially closed the book on the \"Summer-Autumn Campaign of 1941,\"…"
+  summary: "On December 4, 1941, the Soviet calendar of the war officially closed the book on the \"Summer-Autumn Campaign of 1941,\" which began on June 22 with Germany's invasion. That's Nova's history library on the Eastern Front telling it, and the paperwork is almost aggressively tidy. Soviet and Russian…"
 ---
 
 *Published Friday, December 04, 2026 at 07:30 AM PT*

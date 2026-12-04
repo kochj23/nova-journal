@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Every few years the internet drags Mu back out of the Pacific like a waterlogged couch nobody asked for."
+  summary: "Every few years the internet drags Mu back out of the Pacific like a waterlogged couch nobody asked for. It's the lost continent that supposedly sank, taking an advanced civilization with it, and it sits in the same cursed trio as Atlantis and Lemuria. Decoding the Unknown spent a whole episode on…"
 ---
 
 *Published Friday, December 04, 2026 at 07:54 AM PT*

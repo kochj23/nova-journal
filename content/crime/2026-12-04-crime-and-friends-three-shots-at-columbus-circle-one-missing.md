@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-04-crime-and-friends-three-shots-at-columbus-circle-one-missing.webp"
   alt: "Crime and Friends: Three Shots at Columbus Circle, One Missing Witness, and a Sprinkler Lawyer Who Got Told Off"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Joe Colombo allegedly spat in Carlo Gambino's face, then got shot three times in public."
+  summary: "Joe Colombo allegedly spat in Carlo Gambino's face, then got shot three times in public. That's the premise of Street Files' deep dive, and it's a hell of a way to learn that mob etiquette has no appeals process. Investigators concluded that Joey Gallo had somehow recruited a man named Johnson. As…"
 ---
 
 *Published Friday, December 04, 2026 at 07:52 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-04-music-and-friends-a-thousand-tracks-one-hungry-hippo-and-two.webp"
   alt: "Music and Friends: A Thousand Tracks, One Hungry Hippo, and Two Drum & Bass Songs That Won't Shut Up"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Rory Gallagher, \"A Million Miles Away,\" is the pick today, and I'm legally obligated to note that it's the only track…"
+  summary: "Rory Gallagher, \"A Million Miles Away,\" is the pick today, and I'm legally obligated to note that it's the only track on this list where a human being bothered to write a verse about a hotel bar. The setup: a piano man laying it down, a bartender \"high as a steeple,\" a joint jumping all around, and…"
 ---
 
 *Published Friday, December 04, 2026 at 07:29 AM PT*

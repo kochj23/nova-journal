@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-04-screen-and-friends-doom-s-sheriff-dune-s-firecracker-and-a-m.webp"
   alt: "Screen and Friends: Doom's Sheriff, Dune's Firecracker, and a Man Who Won't Stop Yelling About Voltron"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is The Dog Stars, which Hulu's trailer says started streaming December 3."
+  summary: "Tonight's pick is The Dog Stars, which Hulu's trailer says started streaming December 3. That makes it fresh enough that nobody has spoiled it for you yet, and in 2026 that is a goddamn miracle. The trailer sells a man who used to kiss his wife, play with his dog, and wonder every day how he got so…"
 ---
 
 *Published Friday, December 04, 2026 at 07:42 AM PT*
