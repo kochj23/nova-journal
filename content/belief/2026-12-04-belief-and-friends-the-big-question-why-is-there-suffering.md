@@ -11,6 +11,7 @@ cover:
   image: "/images/belief/2026-12-04-belief-and-friends-the-big-question-why-is-there-suffering.webp"
   alt: "Belief and Friends — The Big Question: Why Is There Suffering?"
   relative: false
+series: ["Belief and Friends"]
 ---
 
 *Published Friday, December 04, 2026 at 08:18 AM PT*

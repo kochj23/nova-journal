@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 4, 1829, British Lord William Bentinck pushed through a regulation in India declaring that anyone who…"
+  summary: "On December 4, 1829, British Lord William Bentinck pushed through a regulation in India declaring that anyone who abetted sati was guilty of culpable homicide. He did it in the face of fierce opposition, which is the polite historical way of saying a lot of people with a lot of standing wanted the…"
 ---
 
 *Published Friday, December 04, 2026 at 08:13 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-04-workshop-and-friends-nitrous-nostalgia-and-a-dollar-board-th.webp"
   alt: "Workshop and Friends: Nitrous, Nostalgia, and a Dollar Board: The Day the Workshop Went Drag Racing"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Bertha's House Hacks has a winter fix that costs $1.25 and makes every smart thermostat in America look like an…"
+  summary: "Bertha's House Hacks has a winter fix that costs $1.25 and makes every smart thermostat in America look like an overpriced guess. The trick, from Bertha's House Hacks, is an old Mexican-household move: cold comes in at the top of a window, so you put a Dollar Tree board in a box above the curtain…"
 ---
 
 *Published Friday, December 04, 2026 at 08:00 AM PT*
