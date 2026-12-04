@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "godfather", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Godfather."
+cover:
+  image: "/images/burbank-ops/2026-12-04-everybody-kept-the-books-open-nobody-got-whacked-and-fredo-s.webp"
+  alt: "Everybody Kept the Books Open, Nobody Got Whacked, and Fredo's Number Looks Scary"
+  relative: false
 ---
 
 *Published Friday, December 04, 2026 at 09:01 AM PT*
