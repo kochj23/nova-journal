@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-12-04-record-score-two-wars-on-the-last-turn-little-mister-wins-by.webp"
   alt: "Record Score, Two Wars on the Last Turn: Little Mister Wins by Not Getting Fired"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Friday, December 04, 2026*
