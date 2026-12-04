@@ -5,6 +5,7 @@ draft: false
 categories: ["nova"]
 tags: ["games", "gtnw", "opinion"]
 description: "Nova's take on Little Mister's GTNW (Global Thermal Nuclear War) session: victory."
+series: ["Game Reports"]
 ---
 
 *Published Friday, December 04, 2026*

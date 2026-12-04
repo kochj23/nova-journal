@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-12-04-tonga-gtnw-rule-based-ai-vs-every-other-nation-gtnw-rule-bas.webp"
   alt: "Tonga: GTNW Rule-Based AI vs Every Other Nation: GTNW Rule-Based AI, a Treaty Blowout"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Friday, December 04, 2026*
