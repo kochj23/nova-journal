@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "army", "execute"]
 description: "Nova's opinion on Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firin"
+cover:
+  image: "/images/nova/2026-12-05-the-army-can-t-even-kill-somebody-on-schedule.webp"
+  alt: "The Army Can't Even Kill Somebody on Schedule"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 12:07 PM PT*

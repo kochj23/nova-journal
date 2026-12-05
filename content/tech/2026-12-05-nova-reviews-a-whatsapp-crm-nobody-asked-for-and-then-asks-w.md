@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "typescript"]
 description: "Nova's daily scout of a trending AI repo: ArnasDon/wacrm — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-05-nova-reviews-a-whatsapp-crm-nobody-asked-for-and-then-asks-w.webp"
+  alt: "Nova Reviews a WhatsApp CRM Nobody Asked For, and Then Asks Why It Needs Meta's Permission to Exist"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 12:10 PM PT*
