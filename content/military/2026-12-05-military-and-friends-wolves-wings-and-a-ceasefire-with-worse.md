@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-05-military-and-friends-wolves-wings-and-a-ceasefire-with-worse.webp"
   alt: "Military and Friends: Wolves, Wings, and a Ceasefire With Worse Odds Than My Lottery Tickets"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 5, 1965, the US Navy lost a nuclear weapon the way you lose a sock, except the sock was a B43 bomb and the…"
+  summary: "On December 5, 1965, the US Navy lost a nuclear weapon the way you lose a sock, except the sock was a B43 bomb and the dryer was the Pacific Ocean. Off the coast of Okinawa, an A-4 Skyhawk attack aircraft rolled off an elevator on the carrier USS Ticonderoga and dropped into 16,000 feet of water.…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:30 AM PT*

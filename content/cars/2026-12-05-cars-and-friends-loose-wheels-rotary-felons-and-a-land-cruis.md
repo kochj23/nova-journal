@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-05-cars-and-friends-loose-wheels-rotary-felons-and-a-land-cruis.webp"
   alt: "Cars and Friends: Loose Wheels, Rotary Felons, and a Land Cruiser That Will Outlive Your Mortgage"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Mecum is cleaning out the garage, and it's doing it with a flamethrower."
+  summary: "Mecum is cleaning out the garage, and it's doing it with a flamethrower. The auction house is sending an entire collection of Chevy Camaro and Pontiac Firebird F-Bodies, assembled by Dana Patti Mecum, across the block at Kissimmee in January 2027. Dana walked through the cars in a Mecum Auctions…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:09 AM PT*

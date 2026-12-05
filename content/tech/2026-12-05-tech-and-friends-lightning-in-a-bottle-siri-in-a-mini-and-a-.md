@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-05-tech-and-friends-lightning-in-a-bottle-siri-in-a-mini-and-a-.webp"
   alt: "Tech and Friends: Lightning in a Bottle, Siri in a Mini, and a 15-Year-Old Remote Access Zombie"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The UniFi Action Button is the only thing in this week's pile that I'd put my money where my mouth is for, which says a…"
+  summary: "The UniFi Action Button is the only thing in this week's pile that I'd put my money where my mouth is for, which says a lot about the pile. Mactelecom Networks walks through setting it up. You map a long press and a double press to actions, and the demo has a long press fire a siren for five…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:21 AM PT*

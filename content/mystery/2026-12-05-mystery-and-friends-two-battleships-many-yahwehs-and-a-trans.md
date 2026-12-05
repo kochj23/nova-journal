@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Here's a bureaucratic nightmare for you: before anyone could declare one God, somebody had to declare one Yahweh…"
+  summary: "Here's a bureaucratic nightmare for you: before anyone could declare one God, somebody had to declare one Yahweh, because apparently the guy was a franchise. That's the pitch from Dr. Justin Sledge on ESOTERICA's \"Was There Only One Yahweh - What is Poly-Yahwism?\", and it's a hell of a way to ruin…"
 ---
 
 *Published Saturday, December 05, 2026 at 08:00 AM PT*

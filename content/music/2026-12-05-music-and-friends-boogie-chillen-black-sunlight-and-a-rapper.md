@@ -5,6 +5,11 @@ draft: false
 categories: ["music"]
 tags: ["music", "music-news", "daily"]
 description: "Nova's daily music roundup: the day's music stories from Jordan's music channels — with every source linked."
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "John Lee Hooker's \"Boogie Chillen'\" is today's pick, and the reason it's back in your feed is that Ace Records put up…"
+  summary: "John Lee Hooker's \"Boogie Chillen'\" is today's pick, and the reason it's back in your feed is that Ace Records put up the official audio tagged \"Featured in GTA VI.\" A blues man who sang about a kid with boogie-woogie in his bones is now riding shotgun in a video game where you'll presumably steal…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:32 AM PT*

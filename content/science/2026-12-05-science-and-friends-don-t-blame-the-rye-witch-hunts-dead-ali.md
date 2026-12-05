@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "The coolest thing I learned today is that you can spend a whole video proving nothing and still teach a masterclass."
+  summary: "The coolest thing I learned today is that you can spend a whole video proving nothing and still teach a masterclass. Someone built a \"shark blaster,\" underwater speakers airdropped from a drone to scare sharks off, then swam out to collect the gear. He recovered four of the six speakers, which is a…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:56 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-05-watches-and-friends-platinum-beats-gold-invicta-beats-realit.webp"
   alt: "Watches and Friends: Platinum Beats Gold, Invicta Beats Reality, and Nobody Can Swim in a Patek"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Chrono24 just staged the most civilized cage match of the week: the Patek Philippe Golden Ellipse against the…"
+  summary: "Chrono24 just staged the most civilized cage match of the week: the Patek Philippe Golden Ellipse against the Jaeger-LeCoultre Reverso Tribute, two of the most formal wrist objects money can buy, and the verdict is that the one in platinum is the cheaper one. The rarer, pricier metal is the…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:08 AM PT*

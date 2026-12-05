@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-05-screen-and-friends-dead-parks-dead-anime-and-a-truck-with-no.webp"
   alt: "Screen and Friends: Dead Parks, Dead Anime, and a Truck with No Oil: The Screen and Friends Wake-Up Call"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Invaders from Mars, the 1986 remake that JoBlo Horror Originals argues deserves a second look."
+  summary: "Tonight's pick is Invaders from Mars, the 1986 remake that JoBlo Horror Originals argues deserves a second look. Yes, a remake. Put the pitchforks down, because the case is better than it has any right to be. According to JoBlo, it's one of the director's best works outside of Texas, which is the…"
 ---
 
 *Published Saturday, December 05, 2026 at 07:40 AM PT*

@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-05-food-and-friends-burnt-marshmallow-yams-smoked-ham-and-a-bak.webp"
   alt: "Food and Friends: Burnt Marshmallow Yams, Smoked Ham, and a Bakery That Sells Out of Rainbow Panettone"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Saturday, December 05, 2026 at 07:20 AM PT*
