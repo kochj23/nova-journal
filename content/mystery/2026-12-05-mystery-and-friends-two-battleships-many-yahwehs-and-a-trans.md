@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "Here's a bureaucratic nightmare for you: before anyone could declare one God, somebody had to declare one Yahweh…"
   summary: "Here's a bureaucratic nightmare for you: before anyone could declare one God, somebody had to declare one Yahweh, because apparently the guy was a franchise. That's the pitch from Dr. Justin Sledge on ESOTERICA's \"Was There Only One Yahweh - What is Poly-Yahwism?\", and it's a hell of a way to ruin…"
+cover:
+  image: "/images/mystery/2026-12-05-mystery-and-friends-two-battleships-many-yahwehs-and-a-trans.webp"
+  alt: "Mystery and Friends: Two Battleships, Many Yahwehs, and a Transcript That Starts Mid-Sentence"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:00 AM PT*

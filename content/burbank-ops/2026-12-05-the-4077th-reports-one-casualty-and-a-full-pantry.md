@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "mash", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as M*A*S*H (1972-83)."
+cover:
+  image: "/images/burbank-ops/2026-12-05-the-4077th-reports-one-casualty-and-a-full-pantry.webp"
+  alt: "The 4077th Reports One Casualty and a Full Pantry"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 09:01 AM PT*
