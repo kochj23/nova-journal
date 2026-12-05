@@ -5,6 +5,10 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+cover:
+  image: "/images/watches/2026-12-05-watches-and-friends-platinum-beats-gold-invicta-beats-realit.webp"
+  alt: "Watches and Friends: Platinum Beats Gold, Invicta Beats Reality, and Nobody Can Swim in a Patek"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 07:08 AM PT*

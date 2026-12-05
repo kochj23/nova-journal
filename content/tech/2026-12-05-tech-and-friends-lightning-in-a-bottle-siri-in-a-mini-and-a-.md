@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+cover:
+  image: "/images/tech/2026-12-05-tech-and-friends-lightning-in-a-bottle-siri-in-a-mini-and-a-.webp"
+  alt: "Tech and Friends: Lightning in a Bottle, Siri in a Mini, and a 15-Year-Old Remote Access Zombie"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 07:21 AM PT*
