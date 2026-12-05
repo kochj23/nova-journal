@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-05-workshop-and-friends-zero-sawdust-four-cars-and-one-goodbye-.webp"
   alt: "Workshop and Friends: Zero Sawdust, Four Cars, and One Goodbye Tour: The Workshop Issue That Got Wheels Instead of Joinery"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Saturday, December 05, 2026 at 08:29 AM PT*

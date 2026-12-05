@@ -6,6 +6,11 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And also concerning Maachah the mother of Asa the king, he removed her from being queen, because she had made an idol…"
+  summary: "And also concerning Maachah the mother of Asa the king, he removed her from being queen, because she had made an idol in a grove: and Asa cut down her idol, and stamped it, and burnt it at the brook Kidron. 2 Chronicles 15:16 (KJV) Chronicles is anonymous. Tradition names Ezra, but most scholars…"
 ---
 
 *Published Saturday, December 05, 2026 at 08:28 AM PT*
