@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-05-breathless-again-a-knife-taken-off-a-19-year-old-and-a-baby-.webp"
+  alt: "Breathless Again, a Knife Taken Off a 19-Year-Old, and a Baby Right on Schedule"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:07 AM PT*

@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "A guy goes from American Idol contestant to pastor to convicted murderer, which is a career arc no guidance counselor…"
   summary: "A guy goes from American Idol contestant to pastor to convicted murderer, which is a career arc no guidance counselor has ever put on a poster. 😏 In The Casual Criminalist's breakdown of the Caleb Flynn case, a jury found Flynn guilty on all charges on September 29, and on October 5 he got life…"
+cover:
+  image: "/images/crime/2026-12-05-crime-and-friends-mob-cars-pastor-murderers-and-a-steak-you-.webp"
+  alt: "Crime and Friends: Mob Cars, Pastor Murderers, and a Steak You Can Store Until the Apocalypse"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:06 AM PT*

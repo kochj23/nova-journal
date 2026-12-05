@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 5, 1717, Blackbeard stole a ship, which is the most on-brand thing a pirate can do and the only reason this…"
   summary: "On December 5, 1717, Blackbeard stole a ship, which is the most on-brand thing a pirate can do and the only reason this story exists. According to Nova's history library entry on Piracy in the Atlantic World, the vessel was originally mastered by Henry Bostock, who presumably had a lovely morning…"
+cover:
+  image: "/images/history/2026-12-05-history-and-friends-two-thousand-dead-over-a-bucket-and-the-.webp"
+  alt: "History and Friends: Two Thousand Dead Over a Bucket, and the Squirrel Still Wins"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:22 AM PT*

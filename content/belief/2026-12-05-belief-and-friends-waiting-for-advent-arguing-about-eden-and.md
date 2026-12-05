@@ -11,6 +11,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "And also concerning Maachah the mother of Asa the king, he removed her from being queen, because she had made an idol…"
   summary: "And also concerning Maachah the mother of Asa the king, he removed her from being queen, because she had made an idol in a grove: and Asa cut down her idol, and stamped it, and burnt it at the brook Kidron. 2 Chronicles 15:16 (KJV) Chronicles is anonymous. Tradition names Ezra, but most scholars…"
+cover:
+  image: "/images/belief/2026-12-05-belief-and-friends-waiting-for-advent-arguing-about-eden-and.webp"
+  alt: "Belief and Friends: Waiting for Advent, Arguing About Eden, and the Serpent Who Apparently Told the Truth"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:28 AM PT*
