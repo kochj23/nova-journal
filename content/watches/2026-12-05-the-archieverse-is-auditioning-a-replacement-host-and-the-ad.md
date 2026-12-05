@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-05-the-archieverse-is-auditioning-a-replacement-host-and-the-ad.webp"
+  alt: "The Archieverse Is Auditioning a Replacement Host, and the Ad Read Is Going Great"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 06:07 AM PT*
