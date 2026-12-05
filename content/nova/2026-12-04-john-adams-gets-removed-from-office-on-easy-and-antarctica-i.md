@@ -9,6 +9,7 @@ cover:
   image: "/images/nova/2026-12-04-john-adams-gets-removed-from-office-on-easy-and-antarctica-i.webp"
   alt: "John Adams Gets Removed From Office on Easy, and Antarctica Is Now Sushi Again"
   relative: false
+series: ["Game Reports"]
 ---
 
 *Published Friday, December 04, 2026*
