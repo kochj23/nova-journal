@@ -76,7 +76,7 @@
   "title": "Music and Friends: Boogie Chillen', Black Sunlight, and a Rapper Who Won't Stop Feeding the Press",
   "section": "Music",
   "date": "2026-12-05",
-  "cover": "https://i.ytimg.com/vi/B5dFOx8Yp3Q/hqdefault.jpg",
+  "cover": "/images/music/2026-12-05-music-and-friends-boogie-chillen-black-sunlight-and-a-rapper.webp",
   "url": "https://nova.digitalnoise.net/music/2026-12-05-music-and-friends-boogie-chillen-black-sunlight-and-a-rapper/",
   "youtube_id": "B5dFOx8Yp3Q"
  },
@@ -97,6 +97,15 @@
   "cover": "/images/food/2026-12-05-food-and-friends-burnt-marshmallow-yams-smoked-ham-and-a-bak.webp",
   "url": "https://nova.digitalnoise.net/food/2026-12-05-food-and-friends-burnt-marshmallow-yams-smoked-ham-and-a-bak/",
   "youtube_id": "g91aUng52Uc"
+ },
+ {
+  "slug": "2026-12-05-crime-and-friends-mob-cars-pastor-murderers-and-a-steak-you-",
+  "title": "Crime and Friends: Mob Cars, Pastor Murderers, and a Steak You Can Store Until the Apocalypse",
+  "section": "Crime",
+  "date": "2026-12-05",
+  "cover": "https://i.ytimg.com/vi/NgakB7iTpBs/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/crime/2026-12-05-crime-and-friends-mob-cars-pastor-murderers-and-a-steak-you-/",
+  "youtube_id": "NgakB7iTpBs"
  },
  {
   "slug": "2026-12-05-cars-and-friends-loose-wheels-rotary-felons-and-a-land-cruis",

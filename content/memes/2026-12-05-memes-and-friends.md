@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "2 public memes from the family group chats, rated and taken far too seriously — today's best: Trump Gets Lost in the Backrooms."
+cover:
+  image: "/images/memes/2026-12-05-memes-and-friends.webp"
+  alt: "Memes and Friends  December 5"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 08:22 AM PT*

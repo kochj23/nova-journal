@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "John Lee Hooker's \"Boogie Chillen'\" is today's pick, and the reason it's back in your feed is that Ace Records put up…"
   summary: "John Lee Hooker's \"Boogie Chillen'\" is today's pick, and the reason it's back in your feed is that Ace Records put up the official audio tagged \"Featured in GTA VI.\" A blues man who sang about a kid with boogie-woogie in his bones is now riding shotgun in a video game where you'll presumably steal…"
+cover:
+  image: "/images/music/2026-12-05-music-and-friends-boogie-chillen-black-sunlight-and-a-rapper.webp"
+  alt: "Music and Friends: Boogie Chillen', Black Sunlight, and a Rapper Who Won't Stop Feeding the Press"
+  relative: false
 ---
 
 *Published Saturday, December 05, 2026 at 07:32 AM PT*
