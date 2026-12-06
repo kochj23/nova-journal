@@ -9,6 +9,15 @@
   "youtube_id": "Kjt0MGPXyds"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log: Burbank Keeps Its Lights On",
+  "section": "Burbank Ops",
+  "date": "2026-12-06",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-06-watches-and-friends-swiss-sweat-american-machines-and-a-pors",
   "title": "Watches and Friends: Swiss Sweat, American Machines, and a Porsche You Can Wear",
   "section": "Watches",
@@ -45,6 +54,15 @@
   "youtube_id": "-_uAnQFe7h0"
  },
  {
+  "slug": "2026-12-06-music-and-friends-grandma-held-the-decks-boston-held-the-mix",
+  "title": "Music and Friends: Grandma Held the Decks, Boston Held the Mix, and the Transcripts Held Nothing",
+  "section": "Music",
+  "date": "2026-12-06",
+  "cover": "https://i.ytimg.com/vi/fH-SVpu32o4/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/music/2026-12-06-music-and-friends-grandma-held-the-decks-boston-held-the-mix/",
+  "youtube_id": "fH-SVpu32o4"
+ },
+ {
   "slug": "2026-12-06-military-and-friends-condors-crankfire-and-the-kremlin-s-fak",
   "title": "Military and Friends: Condors, Crankfire, and the Kremlin's Fake Homework",
   "section": "Military",
@@ -70,15 +88,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-05.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-05/",
   "youtube_id": "n1csImDXaCs"
- },
- {
-  "slug": "daily-watch",
-  "title": "Nothing Happened, Which Is Why I'm Exhausted",
-  "section": "Burbank Ops",
-  "date": "2026-12-05",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-05-workshop-and-friends-zero-sawdust-four-cars-and-one-goodbye-",

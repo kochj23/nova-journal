@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-06-burbank-weather-suspiciously-nice-sensors-dramatically-damp.webp"
+  alt: "Burbank Weather: Suspiciously Nice, Sensors Dramatically Damp"
+  relative: false
 ---
 
 *Burbank · Sunday, December 6, 2026 · 10:08 AM · 59°F, 50% humidity, wind 0 mph ESE (gusts 2), 29.58 inHg, UV 0, PM2.5 5*
