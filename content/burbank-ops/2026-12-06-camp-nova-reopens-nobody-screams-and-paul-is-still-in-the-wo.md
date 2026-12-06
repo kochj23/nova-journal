@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "friday-the-13th", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Friday the 13th."
+cover:
+  image: "/images/burbank-ops/2026-12-06-camp-nova-reopens-nobody-screams-and-paul-is-still-in-the-wo.webp"
+  alt: "Camp Nova Reopens, Nobody Screams, and Paul Is Still in the Woods"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 09:01 AM PT*
