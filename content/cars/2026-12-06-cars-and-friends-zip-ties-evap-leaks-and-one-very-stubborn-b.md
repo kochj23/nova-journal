@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-06-cars-and-friends-zip-ties-evap-leaks-and-one-very-stubborn-b.webp"
   alt: "Cars and Friends: Zip Ties, Evap Leaks, and One Very Stubborn BMW"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Ford has decided the Mustang Mach-E needs a tan line."
+  summary: "Ford has decided the Mustang Mach-E needs a tan line. For 2026, the electric Mustang that nobody asked to be a Mustang gets a California Special, and MotorWeek's latest episode walks through it. Ford has sprinkled special editions into the Mustang lineup forever, so this is tradition, just with the…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:11 AM PT*
