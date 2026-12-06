@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-06-crime-and-friends-blood-oaths-vanishing-messages-and-a-pond-.webp"
   alt: "Crime and Friends: Blood Oaths, Vanishing Messages, and a Pond in Delhi"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Nothing says \"legitimate organization\" like a promotion track that requires a homicide."
+  summary: "Nothing says \"legitimate organization\" like a promotion track that requires a homicide. According to PolicecamStory's walkthrough of the interview footage, a woman named Kiara told a detective about a shadowy outfit she called an underground, more intense version of the cops. She said a man named…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:56 AM PT*

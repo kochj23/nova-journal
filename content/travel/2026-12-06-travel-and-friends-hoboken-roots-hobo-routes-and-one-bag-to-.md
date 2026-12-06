@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-06-travel-and-friends-hoboken-roots-hobo-routes-and-one-bag-to-.webp"
   alt: "Travel and Friends: Hoboken Roots, Hobo Routes, and One Bag to Rule Them All"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Little Italy, Hoboken, New Jersey."
+  summary: "Little Italy, Hoboken, New Jersey. Every other city gets a Little Italy, and Hoboken apparently had to file a formal complaint. According to a local in Peter Santenello's walk through old-school Italian-American New Jersey, people spent years trying to brand this stretch as exactly that, and it…"
 ---
 
 *Published Sunday, December 06, 2026 at 08:07 AM PT*

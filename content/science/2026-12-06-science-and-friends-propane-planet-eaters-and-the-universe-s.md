@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Here's a fun bit of cosmic bullshit: there's a brightness limit to the universe, and the limit is that light gets so…"
+  summary: "Here's a fun bit of cosmic bullshit: there's a brightness limit to the universe, and the limit is that light gets so heavy it eats itself. In a thought experiment about becoming 1% more radioactive every second, the narrator keeps cranking the glow until you outshine every star in the universe put…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:59 AM PT*

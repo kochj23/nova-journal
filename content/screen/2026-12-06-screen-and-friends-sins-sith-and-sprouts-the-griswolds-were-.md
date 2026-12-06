@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-06-screen-and-friends-sins-sith-and-sprouts-the-griswolds-were-.webp"
   alt: "Screen and Friends: Sins, Sith, and Sprouts: The Griswolds Were Right and Everyone Else Is Sweating"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "National Lampoon's Christmas Vacation."
+  summary: "National Lampoon's Christmas Vacation. AV Pop Culture just spent a whole video correcting CinemaSins' Christmas Vacation sin list, and the verdict is that the movie is \"actually flawless.\" Yes, a man made a video defending Clark Griswold's honor. Welcome to December on the internet. The impossible…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:50 AM PT*

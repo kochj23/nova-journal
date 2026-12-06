@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-06-workshop-and-friends-three-radiators-one-boil-over-and-a-pud.webp"
   alt: "Workshop and Friends: Three Radiators, One Boil-Over, and a Puddle Nobody Claimed"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Sunday, December 06, 2026 at 07:59 AM PT*
