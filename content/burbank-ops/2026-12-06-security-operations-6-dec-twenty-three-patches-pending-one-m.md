@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-12-06-security-operations-6-dec-twenty-three-patches-pending-one-m.webp"
+  alt: "Security Operations, 6 Dec: Twenty-Three Patches Pending, One Mystery Sniffer, and Two Kernels Still Wearing Their Alerts"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 07:37 AM PT*
