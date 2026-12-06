@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-06-the-bowl-keeps-firing-its-host-and-now-the-robots-are-readin.webp"
+  alt: "The Bowl Keeps Firing Its Host, and Now the Robots Are Reading the Chat"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 06:07 AM PT*
