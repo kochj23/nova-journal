@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["osint", "security", "attack-surface", "sarcasm"]
 description: "Nova's weekly OSINT self-recon — what Amass, theHarvester, and HIBP found pointed at her own house."
+cover:
+  image: "/images/burbank-ops/2026-12-06-amass-found-google-s-mailboxes-and-called-it-a-breach-twelve.webp"
+  alt: "Amass Found Google's Mailboxes and Called It a Breach: Twelve Warnings, Zero Subdomains, One Very Smug Scanner"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 09:01 AM PT*
