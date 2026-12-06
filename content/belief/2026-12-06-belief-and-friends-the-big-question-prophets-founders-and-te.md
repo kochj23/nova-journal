@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-06-belief-and-friends-the-big-question-prophets-founders-and-te.webp"
   alt: "Belief and Friends — The Big Question: Prophets, Founders and Teachers"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Come now, mendicants, I say to you all: ‘Conditions fall apart."
+  summary: "Come now, mendicants, I say to you all: ‘Conditions fall apart. Persist with diligence.’ The full extinguishment of the Realized One will be soon. Three months from now the Realized One will be fully extinguished.” Digha Nikaya (Long Discourses) — DN16 The Great Discourse on the Buddha’s…"
 ---
 
 *Published Sunday, December 06, 2026 at 08:30 AM PT*

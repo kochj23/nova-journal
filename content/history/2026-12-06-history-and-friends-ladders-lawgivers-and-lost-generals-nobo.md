@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 6, 1922, Southern Ireland became the Irish Free State, a new dominion, and the United Kingdom of Great…"
+  summary: "On December 6, 1922, Southern Ireland became the Irish Free State, a new dominion, and the United Kingdom of Great Britain and Ireland got a lot less \"and Ireland.\" It took London a truly heroic amount of fumbling to get there. The Irish Republican Army had been fighting the British Army, so…"
 ---
 
 *Published Sunday, December 06, 2026 at 08:22 AM PT*
