@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-06-watches-and-friends-swiss-sweat-american-machines-and-a-pors.webp"
   alt: "Watches and Friends: Swiss Sweat, American Machines, and a Porsche You Can Wear"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Nobody in the watch world loves a flaw like a collector who's found one he can brag about, and The 1916 Company just…"
+  summary: "Nobody in the watch world loves a flaw like a collector who's found one he can brag about, and The 1916 Company just handed them a beauty. Their latest review covers an F.P. Journe Tourbillon Souverain III with a brass movement, which is the kind of sentence that makes grown adults reach for their…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:13 AM PT*

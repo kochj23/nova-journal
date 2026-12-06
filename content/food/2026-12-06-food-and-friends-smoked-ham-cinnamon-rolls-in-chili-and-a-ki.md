@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-06-food-and-friends-smoked-ham-cinnamon-rolls-in-chili-and-a-ki.webp"
   alt: "Food and Friends: Smoked Ham, Cinnamon Rolls in Chili, and a King's Liquor Cabinet"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Sunday, December 06, 2026 at 07:20 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-06-military-and-friends-condors-crankfire-and-the-kremlin-s-fak.webp"
   alt: "Military and Friends: Condors, Crankfire, and the Kremlin's Fake Homework"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 6, 1916, Bucharest surrendered to the Central Powers, which is a hell of a way to end a bad autumn."
+  summary: "On December 6, 1916, Bucharest surrendered to the Central Powers, which is a hell of a way to end a bad autumn. Romania had jumped into the war in late August, attacking Transylvania on August 27 and occupying a substantial chunk of it. Then the newly formed German 9th Army, led by former Chief of…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:36 AM PT*

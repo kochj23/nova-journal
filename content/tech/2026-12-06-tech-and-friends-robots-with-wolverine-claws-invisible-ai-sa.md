@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-06-tech-and-friends-robots-with-wolverine-claws-invisible-ai-sa.webp"
   alt: "Tech and Friends: Robots With Wolverine Claws, Invisible AI Sabotage, and a 640K Ghost That Won't Leave Your CPU"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "Bambu P3C toolchanger"
+  summary: "Bambu P3C toolchanger Single-nozzle multicolor is a filament-burning scam. The3dprintstop points out that a four-color print on a single nozzle can throw away more filament than the model itself, which is a hell of a way to turn plastic into landfill. The Bambu P3C is the fix, and the video's…"
 ---
 
 *Published Sunday, December 06, 2026 at 07:17 AM PT*
