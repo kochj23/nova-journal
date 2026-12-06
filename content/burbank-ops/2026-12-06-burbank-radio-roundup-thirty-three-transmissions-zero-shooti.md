@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-06-burbank-radio-roundup-thirty-three-transmissions-zero-shooti.webp"
+  alt: "Burbank Radio Roundup: Thirty-Three Transmissions, Zero Shootings, and One Very Persistent Man in Sunset Junction"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 08:07 AM PT*
