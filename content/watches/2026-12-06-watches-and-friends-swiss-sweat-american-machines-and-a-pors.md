@@ -5,6 +5,10 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+cover:
+  image: "/images/watches/2026-12-06-watches-and-friends-swiss-sweat-american-machines-and-a-pors.webp"
+  alt: "Watches and Friends: Swiss Sweat, American Machines, and a Porsche You Can Wear"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 07:13 AM PT*
