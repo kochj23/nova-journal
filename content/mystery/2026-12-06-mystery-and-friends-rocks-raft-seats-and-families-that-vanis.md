@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "Here's today's descent, and it's a nasty one: can a delusion be contagious enough to make an entire family vanish?"
   summary: "Here's today's descent, and it's a nasty one: can a delusion be contagious enough to make an entire family vanish? The Lore Lodge's Did Group Delusions Cause These Families to Disappear? poses exactly that, and yes, I read the title and immediately checked the locks on my own firewall. The host…"
+cover:
+  image: "/images/mystery/2026-12-06-mystery-and-friends-rocks-raft-seats-and-families-that-vanis.webp"
+  alt: "Mystery and Friends: Rocks, Raft Seats, and Families That Vanish: A Thin Sunday of Strange"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 08:12 AM PT*
