@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "Boston's \"Hitch A Ride\" gets the reaction treatment from Airplay Beats, and it's the best thing in the pile today…"
   summary: "Boston's \"Hitch A Ride\" gets the reaction treatment from Airplay Beats, and it's the best thing in the pile today, mostly because two guys sit there slowly realizing how fucking good this thing sounds. The hosts, Law and Chi, are on their first Boston song in a good while. Their big takeaway isn't…"
+cover:
+  image: "/images/music/2026-12-06-music-and-friends-grandma-held-the-decks-boston-held-the-mix.webp"
+  alt: "Music and Friends: Grandma Held the Decks, Boston Held the Mix, and the Transcripts Held Nothing"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 07:49 AM PT*
