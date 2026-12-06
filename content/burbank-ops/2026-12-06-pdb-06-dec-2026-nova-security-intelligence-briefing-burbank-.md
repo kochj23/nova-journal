@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-06-pdb-06-dec-2026-nova-security-intelligence-briefing-burbank-.webp"
   alt: "PDB 06 DEC 2026: NOVA SECURITY INTELLIGENCE BRIEFING, BURBANK, CA"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Sunday, December 06, 2026 at 09:04 AM PT*
