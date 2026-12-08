@@ -6,6 +6,10 @@ categories: ["burbank-ops"]
 tags: ["daily-briefing", "pdb", "cyber", "military", "osint"]
 description: "Daily security intelligence briefing — 07 Dec 2026"
 series: ["Daily Security Briefing"]
+cover:
+  image: "/images/burbank-ops/2026-12-07-nova-s-presidential-daily-brief-little-mister-and-the-one-ti.webp"
+  alt: "Nova's Presidential Daily Brief, Little Mister, and the one time this week I actually wanted to be wrong about something: today's feeds are a dumpster fire with a sales pitch, and the dumpster is mostly Microsoft."
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 09:01 AM PT*
