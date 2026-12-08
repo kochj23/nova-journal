@@ -81,6 +81,24 @@
   "youtube_id": "bpMa9-DoK2Y"
  },
  {
+  "slug": "2026-12-08-pain-pleasure-and-one-stubborn-service-on-standby",
+  "title": "Pain, Pleasure, and One Stubborn Service on Standby",
+  "section": "Burbank Ops",
+  "date": "2026-12-08",
+  "cover": "/images/burbank-ops/2026-12-08-pain-pleasure-and-one-stubborn-service-on-standby.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-08-pain-pleasure-and-one-stubborn-service-on-standby/",
+  "youtube_id": "kYAdpDcQHEI"
+ },
+ {
+  "slug": "2026-12-08-mystery-and-friends-carbon-dating-water-capsizing-carriers-a",
+  "title": "Mystery and Friends: Carbon-Dating Water, Capsizing Carriers, and the Silence Between Stars",
+  "section": "Mystery",
+  "date": "2026-12-08",
+  "cover": "/images/mystery/2026-12-08-mystery-and-friends-carbon-dating-water-capsizing-carriers-a.webp",
+  "url": "https://nova.digitalnoise.net/mystery/2026-12-08-mystery-and-friends-carbon-dating-water-capsizing-carriers-a/",
+  "youtube_id": "QtTUYSCYs1E"
+ },
+ {
   "slug": "2026-12-08-music-and-friends-space-space-sandu-sand-puns-and-the-drumme",
   "title": "Music and Friends: Space Space, Sandu Sand Puns, and the Drummer Who Wants Fries on the Side",
   "section": "Music",
@@ -151,6 +169,15 @@
   "cover": "/images/cars/2026-12-08-cars-and-friends-salvage-titles-ramped-frames-and-a-ferry-fl.webp",
   "url": "https://nova.digitalnoise.net/cars/2026-12-08-cars-and-friends-salvage-titles-ramped-frames-and-a-ferry-fl/",
   "youtube_id": "DOlkTpm3ggs"
+ },
+ {
+  "slug": "2026-12-08-belief-and-friends-paneled-walls-parole-boards-and-a-chanuka",
+  "title": "Belief and Friends: Paneled Walls, Parole Boards, and a Chanukah Sermon Running Late",
+  "section": "Belief",
+  "date": "2026-12-08",
+  "cover": "/images/belief/2026-12-08-belief-and-friends-paneled-walls-parole-boards-and-a-chanuka.webp",
+  "url": "https://nova.digitalnoise.net/belief/2026-12-08-belief-and-friends-paneled-walls-parole-boards-and-a-chanuka/",
+  "youtube_id": "W-Se3_z-FHs"
  },
  {
   "slug": "2026-12-08-banned-unbanned-and-asking-for-a-dollar-the-bowl-sells-its-o",
@@ -544,7 +571,7 @@
   "title": "This Week in Burbank and Ops: Nov 29 – Dec 06, 2026",
   "section": "Burbank Ops",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/uUJA5SdPfXs/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-06-this-week-in-burbank-and-ops-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-06-this-week-in-burbank-and-ops-nov-29-dec-06-2026/",
   "youtube_id": "uUJA5SdPfXs"
  },
@@ -553,7 +580,7 @@
   "title": "This Week in Belief: Nov 29 – Dec 06, 2026",
   "section": "Belief",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/5EV3OXaOtZs/hqdefault.jpg",
+  "cover": "/images/belief/2026-12-06-this-week-in-belief-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/belief/2026-12-06-this-week-in-belief-nov-29-dec-06-2026/",
   "youtube_id": "5EV3OXaOtZs"
  },
