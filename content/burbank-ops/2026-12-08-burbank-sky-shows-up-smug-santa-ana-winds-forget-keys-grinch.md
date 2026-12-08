@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-08-burbank-sky-shows-up-smug-santa-ana-winds-forget-keys-grinch.webp"
+  alt: "Burbank Sky Shows Up Smug, Santa Ana Winds Forget Keys, Grinch Dies"
+  relative: false
 ---
 
 *Burbank · Tuesday, December 8, 2026 · 10:07 AM · 64°F, 37% humidity, wind 2 mph SW (gusts 3), 29.72 inHg, UV 0, PM2.5 1*
