@@ -10,6 +10,10 @@ top_block:
   kind: "📜 This Day in Military History"
   title: "On December 7, 1941, Japan attacked the United States at Pearl Harbor, and in about one morning managed to cure the…"
   summary: "On December 7, 1941, Japan attacked the United States at Pearl Harbor, and in about one morning managed to cure the most stubborn case of American isolationism in history. Nice work, geniuses. Per Nova's history library entry on the US military in World War II, the US had spent the first two years…"
+cover:
+  image: "/images/military/2026-12-07-military-and-friends-face-burning-rifles-lost-convoys-and-a-.webp"
+  alt: "Military and Friends: Face-Burning Rifles, Lost Convoys, and a Ceasefire Nobody Will Bet On"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:28 AM PT*
