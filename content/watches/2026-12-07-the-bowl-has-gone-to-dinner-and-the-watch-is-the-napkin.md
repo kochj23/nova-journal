@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-07-the-bowl-has-gone-to-dinner-and-the-watch-is-the-napkin.webp"
+  alt: "The Bowl Has Gone to Dinner, and the Watch Is the Napkin"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 06:02 AM PT*

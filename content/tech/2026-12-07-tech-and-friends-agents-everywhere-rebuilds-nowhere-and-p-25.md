@@ -6,6 +6,10 @@ categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
 series: ["Tech and Friends"]
+cover:
+  image: "/images/tech/2026-12-07-tech-and-friends-agents-everywhere-rebuilds-nowhere-and-p-25.webp"
+  alt: "Tech and Friends: Agents Everywhere, Rebuilds Nowhere, and P-256 Looks Like It Skipped Leg Day"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:13 AM PT*
