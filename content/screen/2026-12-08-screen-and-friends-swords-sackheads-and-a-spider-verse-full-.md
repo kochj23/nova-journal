@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-08-screen-and-friends-swords-sackheads-and-a-spider-verse-full-.webp"
   alt: "Screen and Friends: Swords, Sackheads, and a Spider-Verse Full of Bad Choices"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is 2:22, the movie that made the hosts of How Did This Get Made?"
+  summary: "Tonight's pick is 2:22, the movie that made the hosts of How Did This Get Made? hate their own producer. In their live Portland classic, one host says that when the credits rolled he thought, \"fuck you, Paul Scheer,\" and the show bills the film as \"one of the most confounding movies ever.\"…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:35 AM PT*

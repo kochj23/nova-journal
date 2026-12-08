@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-08-travel-and-friends-one-station-zero-trains-and-a-drop-ceilin.webp"
   alt: "Travel and Friends: One Station, Zero Trains, and a Drop Ceiling That Should Be Arrested"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Bowling Green, New York City, where the subway keeps a closed-off station tucked behind a working one, like a…"
+  summary: "Bowling Green, New York City, where the subway keeps a closed-off station tucked behind a working one, like a crawlspace nobody mentioned in the listing. NYC, according to urban explorer LTV Squad, has more abandoned subway stations than anywhere else on the planet, each one shut for its own…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:59 AM PT*

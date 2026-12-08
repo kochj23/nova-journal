@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-08-food-and-friends-peas-by-size-persimmons-under-airlock-and-a.webp"
   alt: "Food and Friends: Peas By Size, Persimmons Under Airlock, and a Ham That Went Through a Smoker"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Tuesday, December 08, 2026 at 07:19 AM PT*

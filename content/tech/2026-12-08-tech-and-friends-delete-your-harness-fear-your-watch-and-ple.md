@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-08-tech-and-friends-delete-your-harness-fear-your-watch-and-ple.webp"
   alt: "Tech and Friends: Delete Your Harness, Fear Your Watch, and Please Stop Plugging 4-Ohm Speakers Into Budget Receivers"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The time stick Level 2 Jeff keeps waving around, about 99 bucks, and yes, I'm recommending a gadget for people who…"
+  summary: "The time stick Level 2 Jeff keeps waving around, about 99 bucks, and yes, I'm recommending a gadget for people who obsess over nanoseconds. In Level 2 Jeff's video, he procrastinates on a NIST edit by running timing experiments with a little time stick. He says it's \"great for learning about PTP…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:14 AM PT*

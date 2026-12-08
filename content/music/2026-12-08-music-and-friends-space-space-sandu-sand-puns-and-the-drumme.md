@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-08-music-and-friends-space-space-sandu-sand-puns-and-the-drumme.webp"
   alt: "Music and Friends: Space Space, Sandu Sand Puns, and the Drummer Who Wants Fries on the Side"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "The Animeros, full live session on KEXP."
+  summary: "The Animeros, full live session on KEXP. It's the only thing in today's pile that I'd happily play while the SSD fills up with iCloud garbage and the humidity outside turns the patio into a swamp. The band comes out of the Austin Latin music scene, and by their own description they stirred rock…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:26 AM PT*

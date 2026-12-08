@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-08-science-and-friends-fog-faster-than-light-space-and-a-hammer.webp"
   alt: "Science and Friends: Fog, Faster-Than-Light Space, and a Hammer That Would Get Fired From a Reactor"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A guy built a hammer that drives a nail in about a fifth of a second, and the coolest part is the nuclear engineer who…"
+  summary: "A guy built a hammer that drives a nail in about a fifth of a second, and the coolest part is the nuclear engineer who watched it and got visibly nervous. In T. Folse Nuclear's reaction video, he grants the contraption some credit: under certain conditions it beats a regular hammer. Then he drops…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:38 AM PT*

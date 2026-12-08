@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-08-mystery-and-friends-carbon-dating-water-capsizing-carriers-a.webp"
   alt: "Mystery and Friends: Carbon-Dating Water, Capsizing Carriers, and the Silence Between Stars"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The universe is roughly 13.8 billion years old and enormous, and we have found exactly zero neighbors."
+  summary: "The universe is roughly 13.8 billion years old and enormous, and we have found exactly zero neighbors. That's the Fermi Paradox, and the scariest proposed answer is the Great Filter: some step between dead chemistry and a galaxy-hopping civilization is so brutal that almost nobody gets through it.…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:50 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-08-crime-and-friends-porsches-anthrax-and-a-lawyer-who-swears-h.webp"
   alt: "Crime and Friends: Porsches, Anthrax, and a Lawyer Who Swears He Isn't Quitting"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Two men stood in a Joliet courtroom in May 2024 and pleaded guilty, and the one guy everybody actually wanted to hear…"
+  summary: "Two men stood in a Joliet courtroom in May 2024 and pleaded guilty, and the one guy everybody actually wanted to hear about wasn't in the room. Per Street Files, the shooter admitted attempted murder and got 10 years. The driver admitted reckless discharge of a firearm and got five. In the public…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:51 AM PT*

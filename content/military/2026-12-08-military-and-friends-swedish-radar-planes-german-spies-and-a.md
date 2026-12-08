@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-08-military-and-friends-swedish-radar-planes-german-spies-and-a.webp"
   alt: "Military and Friends: Swedish Radar Planes, German Spies, and a Stuka That Refuses to Die"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 8, 1941, one day after Japan hit Pearl Harbor, Guam, Wake Island, and the Philippines, Congress declared…"
+  summary: "On December 8, 1941, one day after Japan hit Pearl Harbor, Guam, Wake Island, and the Philippines, Congress declared war on Japan. That's the fastest turnaround on a government decision in recorded history, and it still took less time than your average DMV line. According to Nova's history library…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:29 AM PT*
