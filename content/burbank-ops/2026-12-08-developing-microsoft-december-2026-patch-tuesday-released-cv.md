@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "microsoft-patch-tuesday-december-2026", "security", "bk-29519fbf1c"]
 description: "BREAKING: Microsoft Patch Tuesday — December 2026"
+cover:
+  image: "/images/burbank-ops/2026-12-08-developing-microsoft-december-2026-patch-tuesday-released-cv.webp"
+  alt: "DEVELOPING: Microsoft December 2026 Patch Tuesday released. CVE details unverified; apply updates and check MSRC directly."
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 10:02 AM PT*
