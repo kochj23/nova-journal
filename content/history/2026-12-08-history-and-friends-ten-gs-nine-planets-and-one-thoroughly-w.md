@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 8, 1863, with the Civil War still much on and nobody sure who'd win, Abraham Lincoln issued his Amnesty…"
+  summary: "On December 8, 1863, with the Civil War still much on and nobody sure who'd win, Abraham Lincoln issued his Amnesty Proclamation, which is a hell of a time to start planning for the peace. The deal: Confederates who hadn't held a Confederate civil office and hadn't mistreated Union prisoners could…"
 ---
 
 *Published Tuesday, December 08, 2026 at 08:14 AM PT*

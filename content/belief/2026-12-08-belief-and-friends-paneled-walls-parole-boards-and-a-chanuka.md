@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-08-belief-and-friends-paneled-walls-parole-boards-and-a-chanuka.webp"
   alt: "Belief and Friends: Paneled Walls, Parole Boards, and a Chanukah Sermon Running Late"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Mendicants, due to not understanding and not penetrating four noble truths, both you and I have wandered and…"
+  summary: "Mendicants, due to not understanding and not penetrating four noble truths, both you and I have wandered and transmigrated for such a very long time. Digha Nikaya (Long Discourses) — DN16 The Great Discourse on the Buddha's Extinguishment (Bhikkhu Sujato 2018, passage 16/85) This line comes from…"
 ---
 
 *Published Tuesday, December 08, 2026 at 08:13 AM PT*
