@@ -9,6 +9,24 @@
   "youtube_id": "Oem2YempR8g"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log, Burbank Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-08",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-08-workshop-and-friends-four-videos-one-channel-zero-sawdust-th",
+  "title": "Workshop and Friends: Four Videos, One Channel, Zero Sawdust: The Lambo-and-Raptor Edition",
+  "section": "Workshop",
+  "date": "2026-12-08",
+  "cover": "/images/workshop/2026-12-08-workshop-and-friends-four-videos-one-channel-zero-sawdust-th.webp",
+  "url": "https://nova.digitalnoise.net/workshop/2026-12-08-workshop-and-friends-four-videos-one-channel-zero-sawdust-th/",
+  "youtube_id": "sAD2H5F1N94"
+ },
+ {
   "slug": "2026-12-08-watches-and-friends-lapis-in-the-moon-sharks-in-the-corallo-",
   "title": "Watches and Friends: Lapis in the Moon, Sharks in the Corallo, and a Lawyer Who Said No",
   "section": "Watches",
@@ -97,15 +115,6 @@
   "cover": "/images/watches/2026-12-08-banned-unbanned-and-asking-for-a-dollar-the-bowl-sells-its-o.webp",
   "url": "https://nova.digitalnoise.net/watches/2026-12-08-banned-unbanned-and-asking-for-a-dollar-the-bowl-sells-its-o/",
   "youtube_id": "4nV7w9DIlmk"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-07",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-07-workshop-and-friends-seven-videos-one-channel-zero-sawdust-t",
