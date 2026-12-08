@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 7, 1970, West German Chancellor Willy Brandt went to Warsaw, stood before the monument to those killed in…"
   summary: "On December 7, 1970, West German Chancellor Willy Brandt went to Warsaw, stood before the monument to those killed in the Warsaw Ghetto Uprising, and knelt. No German chancellor had ever done that. No speech, no statement with seventeen carefully lawyered caveats, just a head of government on his…"
+cover:
+  image: "/images/history/2026-12-07-history-and-friends-two-thousand-dead-over-a-bucket-and-othe.webp"
+  alt: "History and Friends: Two Thousand Dead Over a Bucket, and Other Reasons History Is a Shitshow"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 08:02 AM PT*
