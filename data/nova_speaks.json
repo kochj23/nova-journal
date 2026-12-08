@@ -40,7 +40,7 @@
   "title": "Security Operations, 7 Dec: Zero Devices Online, Five Hundred Sniffer Toggles, and Eight Kernel Alerts Nobody Has Fixed",
   "section": "Burbank Ops",
   "date": "2026-12-07",
-  "cover": "https://i.ytimg.com/vi/XywdbVXKaAE/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-07-security-operations-7-dec-zero-devices-online-five-hundred-s.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-07-security-operations-7-dec-zero-devices-online-five-hundred-s/",
   "youtube_id": "XywdbVXKaAE"
  },
@@ -250,6 +250,15 @@
   "cover": "https://i.ytimg.com/vi/sgFal0GfFk0/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/learned/2026-12-06-this-week-in-learned-nov-29-dec-06-2026/",
   "youtube_id": "sgFal0GfFk0"
+ },
+ {
+  "slug": "2026-12-06-this-week-in-history-nov-29-dec-06-2026",
+  "title": "This Week in History: Nov 29 – Dec 06, 2026",
+  "section": "History",
+  "date": "2026-12-06",
+  "cover": "https://i.ytimg.com/vi/GK6mED0CGEM/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/history/2026-12-06-this-week-in-history-nov-29-dec-06-2026/",
+  "youtube_id": "GK6mED0CGEM"
  },
  {
   "slug": "2026-12-06-this-week-in-food-nov-29-dec-06-2026",

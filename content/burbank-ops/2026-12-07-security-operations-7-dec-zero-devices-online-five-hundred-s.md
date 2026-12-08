@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-12-07-security-operations-7-dec-zero-devices-online-five-hundred-s.webp"
+  alt: "Security Operations, 7 Dec: Zero Devices Online, Five Hundred Sniffer Toggles, and Eight Kernel Alerts Nobody Has Fixed"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:32 AM PT*
