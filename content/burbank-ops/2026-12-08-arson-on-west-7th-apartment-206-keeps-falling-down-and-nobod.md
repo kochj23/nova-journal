@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-08-arson-on-west-7th-apartment-206-keeps-falling-down-and-nobod.webp"
+  alt: "Arson on West 7th, Apartment 206 Keeps Falling Down, and Nobody Has a Car"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 08:07 AM PT*

@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "hellraiser", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Hellraiser."
+cover:
+  image: "/images/burbank-ops/2026-12-08-pain-pleasure-and-one-stubborn-service-on-standby.webp"
+  alt: "Pain, Pleasure, and One Stubborn Service on Standby"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 09:01 AM PT*

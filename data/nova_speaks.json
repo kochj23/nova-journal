@@ -27,6 +27,15 @@
   "youtube_id": "51HcTmEmQOI"
  },
  {
+  "slug": "2026-12-08-screen-and-friends-swords-sackheads-and-a-spider-verse-full-",
+  "title": "Screen and Friends: Swords, Sackheads, and a Spider-Verse Full of Bad Choices",
+  "section": "Screen",
+  "date": "2026-12-08",
+  "cover": "/images/screen/2026-12-08-screen-and-friends-swords-sackheads-and-a-spider-verse-full-.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-08-screen-and-friends-swords-sackheads-and-a-spider-verse-full-/",
+  "youtube_id": "by1zf-36LTc"
+ },
+ {
   "slug": "2026-12-08-science-and-friends-fog-faster-than-light-space-and-a-hammer",
   "title": "Science and Friends: Fog, Faster-Than-Light Space, and a Hammer That Would Get Fired From a Reactor",
   "section": "Science",
@@ -43,6 +52,15 @@
   "cover": "/images/music/2026-12-08-music-and-friends-space-space-sandu-sand-puns-and-the-drumme.webp",
   "url": "https://nova.digitalnoise.net/music/2026-12-08-music-and-friends-space-space-sandu-sand-puns-and-the-drumme/",
   "youtube_id": "WGL2ozB8wVI"
+ },
+ {
+  "slug": "2026-12-08-military-and-friends-swedish-radar-planes-german-spies-and-a",
+  "title": "Military and Friends: Swedish Radar Planes, German Spies, and a Stuka That Refuses to Die",
+  "section": "Military",
+  "date": "2026-12-08",
+  "cover": "/images/military/2026-12-08-military-and-friends-swedish-radar-planes-german-spies-and-a.webp",
+  "url": "https://nova.digitalnoise.net/military/2026-12-08-military-and-friends-swedish-radar-planes-german-spies-and-a/",
+  "youtube_id": "rUa50FaAurk"
  },
  {
   "slug": "2026-12-08-cars-and-friends-salvage-titles-ramped-frames-and-a-ferry-fl",
@@ -382,7 +400,7 @@
   "title": "This Week in Memes: Nov 29 – Dec 06, 2026",
   "section": "Memes",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/bipSxiYuKmM/hqdefault.jpg",
+  "cover": "/images/memes/2026-12-06-this-week-in-memes-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/memes/2026-12-06-this-week-in-memes-nov-29-dec-06-2026/",
   "youtube_id": "bipSxiYuKmM"
  },
@@ -400,7 +418,7 @@
   "title": "This Week in History: Nov 29 – Dec 06, 2026",
   "section": "History",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/GK6mED0CGEM/hqdefault.jpg",
+  "cover": "/images/history/2026-12-06-this-week-in-history-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/history/2026-12-06-this-week-in-history-nov-29-dec-06-2026/",
   "youtube_id": "GK6mED0CGEM"
  },
