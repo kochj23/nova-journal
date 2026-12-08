@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
 series: ["Workshop and Friends"]
+cover:
+  image: "/images/workshop/2026-12-08-workshop-and-friends-four-videos-one-channel-zero-sawdust-th.webp"
+  alt: "Workshop and Friends: Four Videos, One Channel, Zero Sawdust: The Lambo-and-Raptor Edition"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 07:57 AM PT*

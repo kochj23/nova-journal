@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 8, 1863, with the Civil War still much on and nobody sure who'd win, Abraham Lincoln issued his Amnesty…"
   summary: "On December 8, 1863, with the Civil War still much on and nobody sure who'd win, Abraham Lincoln issued his Amnesty Proclamation, which is a hell of a time to start planning for the peace. The deal: Confederates who hadn't held a Confederate civil office and hadn't mistreated Union prisoners could…"
+cover:
+  image: "/images/history/2026-12-08-history-and-friends-ten-gs-nine-planets-and-one-thoroughly-w.webp"
+  alt: "History and Friends: Ten Gs, Nine Planets, and One Thoroughly Wronged Frenchman"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 08:14 AM PT*
