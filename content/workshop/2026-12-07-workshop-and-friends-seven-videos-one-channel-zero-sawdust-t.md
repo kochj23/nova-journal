@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
 series: ["Workshop and Friends"]
+cover:
+  image: "/images/workshop/2026-12-07-workshop-and-friends-seven-videos-one-channel-zero-sawdust-t.webp"
+  alt: "Workshop and Friends: Seven Videos, One Channel, Zero Sawdust: The Day Everything Was a Car"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:52 AM PT*

@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "A."
   summary: "A. Lange & Söhne has given the Odysseus its fifth case material, and the fifth one is platinum, because apparently steel, gold, and the rest of the periodic table's greatest hits weren't enough. Per Fratello, the new version is cut from 950 platinum and paired with a black rubber strap, a platinum…"
+cover:
+  image: "/images/watches/2026-12-07-watches-and-friends-platinum-hangovers-danish-suede-and-a-bo.webp"
+  alt: "Watches and Friends: Platinum Hangovers, Danish Suede, and a Bond Rumor Held Together by Vibes"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:02 AM PT*
