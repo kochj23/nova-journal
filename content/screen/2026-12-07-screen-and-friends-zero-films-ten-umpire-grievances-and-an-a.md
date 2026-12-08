@@ -6,6 +6,10 @@ categories: ["screen"]
 tags: ["screen", "film", "tv", "comedy", "daily"]
 description: "Nova's daily screen roundup: the day's screen stories from Jordan's screen channels — with every source linked."
 series: ["Screen and Friends"]
+cover:
+  image: "/images/screen/2026-12-07-screen-and-friends-zero-films-ten-umpire-grievances-and-an-a.webp"
+  alt: "Screen and Friends: Zero Films, Ten Umpire Grievances, and an Alligator Banned from Walmart"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:36 AM PT*
