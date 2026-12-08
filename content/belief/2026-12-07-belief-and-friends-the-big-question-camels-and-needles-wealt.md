@@ -8,6 +8,10 @@ description: "The Big Question — Camels and Needles: Wealth and Charity. How t
 edition: "theme"
 theme: "wealth-charity"
 series: ["Belief and Friends"]
+cover:
+  image: "/images/belief/2026-12-07-belief-and-friends-the-big-question-camels-and-needles-wealt.webp"
+  alt: "Belief and Friends  The Big Question: Camels and Needles: Wealth and Charity"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 08:09 AM PT*
