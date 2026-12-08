@@ -6,6 +6,10 @@ categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
 series: ["Science and Friends"]
+cover:
+  image: "/images/science/2026-12-07-science-and-friends-nothing-escapes-not-even-your-aunt-s-gru.webp"
+  alt: "Science and Friends: Nothing Escapes, Not Even Your Aunt's Grudge Against the Neighbor Who Definitely Hexed Her Cow"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:37 AM PT*
