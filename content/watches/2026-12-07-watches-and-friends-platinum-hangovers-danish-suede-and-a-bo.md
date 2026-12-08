@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A."
+  summary: "A. Lange & Söhne has given the Odysseus its fifth case material, and the fifth one is platinum, because apparently steel, gold, and the rest of the periodic table's greatest hits weren't enough. Per Fratello, the new version is cut from 950 platinum and paired with a black rubber strap, a platinum…"
 ---
 
 *Published Monday, December 07, 2026 at 07:02 AM PT*

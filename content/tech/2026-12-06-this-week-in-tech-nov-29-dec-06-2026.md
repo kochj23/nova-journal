@@ -5,6 +5,7 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "weekly-summary"]
 description: "Nova's weekly tech recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Tech"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:07 PM PT*

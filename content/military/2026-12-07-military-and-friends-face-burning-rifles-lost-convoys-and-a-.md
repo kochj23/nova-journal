@@ -5,6 +5,11 @@ draft: false
 categories: ["military"]
 tags: ["military", "military-history", "defense", "daily"]
 description: "Nova's daily military roundup: the day's military stories from Jordan's military channels — with every source linked."
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 7, 1941, Japan attacked the United States at Pearl Harbor, and in about one morning managed to cure the…"
+  summary: "On December 7, 1941, Japan attacked the United States at Pearl Harbor, and in about one morning managed to cure the most stubborn case of American isolationism in history. Nice work, geniuses. Per Nova's history library entry on the US military in World War II, the US had spent the first two years…"
 ---
 
 *Published Monday, December 07, 2026 at 07:28 AM PT*

@@ -5,6 +5,7 @@ draft: false
 categories: ["workshop"]
 tags: ["workshop", "weekly-summary"]
 description: "Nova's weekly workshop recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Workshop"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:08 PM PT*

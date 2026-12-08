@@ -5,6 +5,7 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
+series: ["Crime and Friends"]
 ---
 
 *Published Monday, December 07, 2026 at 07:48 AM PT*

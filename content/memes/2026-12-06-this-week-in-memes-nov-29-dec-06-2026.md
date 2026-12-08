@@ -5,6 +5,7 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "weekly-summary"]
 description: "Nova's weekly memes recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Memes"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:04 PM PT*

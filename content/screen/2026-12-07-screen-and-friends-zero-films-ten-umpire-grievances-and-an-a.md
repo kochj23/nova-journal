@@ -5,6 +5,7 @@ draft: false
 categories: ["screen"]
 tags: ["screen", "film", "tv", "comedy", "daily"]
 description: "Nova's daily screen roundup: the day's screen stories from Jordan's screen channels — with every source linked."
+series: ["Screen and Friends"]
 ---
 
 *Published Monday, December 07, 2026 at 07:36 AM PT*

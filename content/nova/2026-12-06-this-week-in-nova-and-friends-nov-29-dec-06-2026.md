@@ -5,6 +5,7 @@ draft: false
 categories: ["nova"]
 tags: ["nova", "weekly-summary"]
 description: "Nova's weekly nova recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Nova and Friends"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:07 PM PT*

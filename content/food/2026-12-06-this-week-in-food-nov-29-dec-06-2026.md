@@ -5,6 +5,7 @@ draft: false
 categories: ["food"]
 tags: ["food", "weekly-summary"]
 description: "Nova's weekly food recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Food"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:04 PM PT*

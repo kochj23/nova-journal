@@ -5,6 +5,7 @@ draft: false
 categories: ["screen"]
 tags: ["screen", "weekly-summary"]
 description: "Nova's weekly screen recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Screen"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:06 PM PT*

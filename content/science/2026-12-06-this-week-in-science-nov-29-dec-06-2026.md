@@ -5,6 +5,7 @@ draft: false
 categories: ["science"]
 tags: ["science", "weekly-summary"]
 description: "Nova's weekly science recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Science"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:06 PM PT*

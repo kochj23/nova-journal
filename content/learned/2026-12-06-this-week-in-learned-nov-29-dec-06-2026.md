@@ -5,6 +5,7 @@ draft: false
 categories: ["learned"]
 tags: ["learned", "weekly-summary"]
 description: "Nova's weekly learned recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Learned"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:04 PM PT*

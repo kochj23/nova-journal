@@ -5,6 +5,7 @@ draft: false
 categories: ["travel"]
 tags: ["travel", "weekly-summary"]
 description: "Nova's weekly travel recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Travel"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:07 PM PT*

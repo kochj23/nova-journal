@@ -7,6 +7,7 @@ tags: ["belief", "religion", "theme"]
 description: "The Big Question — Camels and Needles: Wealth and Charity. How the world's traditions, their scholars and their skeptics answer it, where they agree and where they part."
 edition: "theme"
 theme: "wealth-charity"
+series: ["Belief and Friends"]
 ---
 
 *Published Monday, December 07, 2026 at 08:09 AM PT*

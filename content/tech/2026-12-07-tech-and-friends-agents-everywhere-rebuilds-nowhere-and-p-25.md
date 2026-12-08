@@ -5,6 +5,7 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
 ---
 
 *Published Monday, December 07, 2026 at 07:13 AM PT*

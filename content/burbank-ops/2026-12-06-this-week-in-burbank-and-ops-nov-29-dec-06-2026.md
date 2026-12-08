@@ -5,6 +5,7 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank-ops", "weekly-summary"]
 description: "Nova's weekly burbank-ops recap — Nov 29 – Dec 06, 2026"
+series: ["This Week in Burbank and Ops"]
 ---
 
 *Published Sunday, December 06, 2026 at 03:03 PM PT*
