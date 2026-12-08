@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-08-nova-pdb-08-dec-2026-the-credentials-walked-out-the-front-do.webp"
   alt: "NOVA PDB, 08 DEC 2026: THE CREDENTIALS WALKED OUT THE FRONT DOOR"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Tuesday, December 08, 2026 at 09:04 AM PT*
