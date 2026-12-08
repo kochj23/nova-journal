@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "weekly-summary"]
 description: "Nova's weekly workshop recap — Nov 29 – Dec 06, 2026"
 series: ["This Week in Workshop"]
+cover:
+  image: "/images/workshop/2026-12-06-this-week-in-workshop-nov-29-dec-06-2026.webp"
+  alt: "This Week in Workshop: Nov 29  Dec 06, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 03:08 PM PT*

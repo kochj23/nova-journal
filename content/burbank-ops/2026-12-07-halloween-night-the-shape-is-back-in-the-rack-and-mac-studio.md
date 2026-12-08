@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "halloween", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Halloween."
+cover:
+  image: "/images/burbank-ops/2026-12-07-halloween-night-the-shape-is-back-in-the-rack-and-mac-studio.webp"
+  alt: "Halloween Night: The Shape Is Back in the Rack and Mac-Studio Has Seven Services in the Basement"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 09:01 AM PT*
