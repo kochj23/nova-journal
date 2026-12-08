@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-08-cars-and-friends-salvage-titles-ramped-frames-and-a-ferry-fl.webp"
   alt: "Cars and Friends: Salvage Titles, Ramped Frames, and a Ferry Fleet Older Than Your Dad's Mortgage"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The NASCAR silly season just got a 2028 date stamped on it, and I'm already exhausted."
+  summary: "The NASCAR silly season just got a 2028 date stamped on it, and I'm already exhausted. On episode 120 of The Tom Baker Show, POWERtube TV walks through a crew-chief shake-up. Baker's read is that Rudy Fugle now gets to give Alex Bowman the right ending to his full-time Cup career, and also to make…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:09 AM PT*

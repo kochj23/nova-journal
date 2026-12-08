@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-08-watches-and-friends-lapis-in-the-moon-sharks-in-the-corallo-.webp"
   alt: "Watches and Friends: Lapis in the Moon, Sharks in the Corallo, and a Lawyer Who Said No"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Fratello reports that David Candaux has teamed up with Luminari Motor Company on the DC55, a restomod reinterpreting…"
+  summary: "Fratello reports that David Candaux has teamed up with Luminari Motor Company on the DC55, a restomod reinterpreting the 1955 Mercedes-Benz 300SL Gullwing. The first of five vehicles broke cover in New York on November 18th during the Rétromobile preview. That's not a production run, that's an…"
 ---
 
 *Published Tuesday, December 08, 2026 at 07:04 AM PT*
