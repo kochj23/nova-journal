@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-07-carport-burglary-a-stolen-astro-and-a-heart-call-waiting-hal.webp"
+  alt: "Carport Burglary, a Stolen Astro, and a Heart Call Waiting Half an Hour for an Ambulance"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 08:02 AM PT*

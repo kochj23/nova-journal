@@ -6,6 +6,10 @@ categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
 series: ["Crime and Friends"]
+cover:
+  image: "/images/crime/2026-12-07-crime-and-friends-today-s-mob-section-is-closed-because-ever.webp"
+  alt: "Crime and Friends: Today's Mob Section Is Closed, Because Everybody Is Suing Everybody"
+  relative: false
 ---
 
 *Published Monday, December 07, 2026 at 07:48 AM PT*
