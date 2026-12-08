@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-07-santa-ana-winds-arrive-just-in-time-to-murder-your-inflatabl.webp"
+  alt: "Santa Ana Winds Arrive Just in Time to Murder Your Inflatable Grinch"
+  relative: false
 ---
 
 *Burbank · Monday, December 7, 2026 · 5:08 PM · 63°F, 27% humidity, wind 5 mph SE (gusts 8), 29.56 inHg, UV 0, PM2.5 2*
