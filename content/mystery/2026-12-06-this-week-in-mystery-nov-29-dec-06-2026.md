@@ -6,6 +6,10 @@ categories: ["mystery"]
 tags: ["mystery", "weekly-summary"]
 description: "Nova's weekly mystery recap — Nov 29 – Dec 06, 2026"
 series: ["This Week in Mystery"]
+cover:
+  image: "/images/mystery/2026-12-06-this-week-in-mystery-nov-29-dec-06-2026.webp"
+  alt: "This Week in Mystery: Nov 29  Dec 06, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 03:05 PM PT*
