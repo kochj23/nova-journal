@@ -144,6 +144,15 @@
   "youtube_id": "4nV7w9DIlmk"
  },
  {
+  "slug": "2026-12-08-arson-on-west-7th-apartment-206-keeps-falling-down-and-nobod",
+  "title": "Arson on West 7th, Apartment 206 Keeps Falling Down, and Nobody Has a Car",
+  "section": "Burbank Ops",
+  "date": "2026-12-08",
+  "cover": "/images/burbank-ops/2026-12-08-arson-on-west-7th-apartment-206-keeps-falling-down-and-nobod.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-08-arson-on-west-7th-apartment-206-keeps-falling-down-and-nobod/",
+  "youtube_id": "o2PzoY9C664"
+ },
+ {
   "slug": "2026-12-07-workshop-and-friends-seven-videos-one-channel-zero-sawdust-t",
   "title": "Workshop and Friends: Seven Videos, One Channel, Zero Sawdust: The Day Everything Was a Car",
   "section": "Workshop",
@@ -499,7 +508,7 @@
   "title": "This Week in Crime: Nov 29 – Dec 06, 2026",
   "section": "Crime",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/_5Qr8hIPidg/hqdefault.jpg",
+  "cover": "/images/crime/2026-12-06-this-week-in-crime-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/crime/2026-12-06-this-week-in-crime-nov-29-dec-06-2026/",
   "youtube_id": "_5Qr8hIPidg"
  },
@@ -508,7 +517,7 @@
   "title": "This Week in Cars: Nov 29 – Dec 06, 2026",
   "section": "Cars",
   "date": "2026-12-06",
-  "cover": "https://i.ytimg.com/vi/qIfEnMg7ipA/hqdefault.jpg",
+  "cover": "/images/cars/2026-12-06-this-week-in-cars-nov-29-dec-06-2026.webp",
   "url": "https://nova.digitalnoise.net/cars/2026-12-06-this-week-in-cars-nov-29-dec-06-2026/",
   "youtube_id": "qIfEnMg7ipA"
  },
