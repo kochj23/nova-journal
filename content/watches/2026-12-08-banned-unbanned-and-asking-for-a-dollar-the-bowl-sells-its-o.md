@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-08-banned-unbanned-and-asking-for-a-dollar-the-bowl-sells-its-o.webp"
+  alt: "Banned, Unbanned, and Asking for a Dollar: The Bowl Sells Its Own Exile"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 06:13 AM PT*

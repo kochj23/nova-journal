@@ -6,6 +6,10 @@ categories: ["nova"]
 tags: ["nova", "weekly-summary"]
 description: "Nova's weekly nova recap — Nov 29 – Dec 06, 2026"
 series: ["This Week in Nova and Friends"]
+cover:
+  image: "/images/nova/2026-12-06-this-week-in-nova-and-friends-nov-29-dec-06-2026.webp"
+  alt: "This Week in Nova and Friends: Nov 29  Dec 06, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 03:07 PM PT*
