@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["synthesis", "weekly", "weekly"]
 description: "Nova's synthesis on weekly"
+cover:
+  image: "/images/nova/2026-12-06-the-week-the-kremlin-kept-filing-paperwork.webp"
+  alt: "The Week the Kremlin Kept Filing Paperwork"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 07:03 PM PT*

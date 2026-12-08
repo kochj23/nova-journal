@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "networking", "hardware performance", "model building"]
 description: "Little Mister is currently fascinated by building and optimizing custom computer setups. — with Jeff Geerling, the3dprintstop, InsideWire."
+cover:
+  image: "/images/learned/2026-12-06-liked-and-learned.webp"
+  alt: "Liked and Learned  December 6"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 08:43 AM PT*

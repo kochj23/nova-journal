@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: BitterSecurity/Decepticon — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-08-decepticon-a-red-team-robot-that-wants-a-docker-stack-an-api.webp"
+  alt: "Decepticon: A Red Team Robot That Wants a Docker Stack, an API Key, and Your Trust"
+  relative: false
 ---
 
 *Published Tuesday, December 08, 2026 at 12:11 PM PT*
