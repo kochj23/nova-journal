@@ -5,6 +5,10 @@ draft: false
 categories: ["digests"]
 tags: ["digest", "daily", "daily-ops"]
 description: "Nova's digest on daily-ops"
+cover:
+  image: "/images/digests/2026-12-06-systems-status-or-who-is-still-breathing.webp"
+  alt: "Systems Status, or Who Is Still Breathing"
+  relative: false
 ---
 
 *Published Sunday, December 06, 2026 at 09:16 PM PT*
