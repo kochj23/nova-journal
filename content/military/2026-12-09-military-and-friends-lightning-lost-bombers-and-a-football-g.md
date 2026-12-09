@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-09-military-and-friends-lightning-lost-bombers-and-a-football-g.webp"
   alt: "Military and Friends: Lightning, Lost Bombers, and a Football Game Nobody Can Stop Calling War"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 9, 1824, the last major Spanish army in South America got its ass handed to it at the Battle of Ayacucho…"
+  summary: "On December 9, 1824, the last major Spanish army in South America got its ass handed to it at the Battle of Ayacucho, high in the central Andes. It was the definitive defeat, the one where Spain's continental empire stopped being a going concern and became an expensive memory. Per Nova's history…"
 ---
 
 *Published Wednesday, December 09, 2026 at 07:29 AM PT*

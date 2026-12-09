@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-09-screen-and-friends-hope-springs-eternal-the-cow-remains-unex.webp"
   alt: "Screen and Friends: Hope Springs Eternal, the Cow Remains Unexplained"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Hope, or more precisely the 30-minute autopsy of it that CinemaSins just dropped, because nobody…"
+  summary: "Tonight's pick is Hope, or more precisely the 30-minute autopsy of it that CinemaSins just dropped, because nobody needs to give a three-hour alien monster movie their whole evening and a chunk of their dignity. According to the roast, it's nearly three hours of aliens, accidental murderers…"
 ---
 
 *Published Wednesday, December 09, 2026 at 07:35 AM PT*

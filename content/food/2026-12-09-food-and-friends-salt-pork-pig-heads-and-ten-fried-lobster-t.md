@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-09-food-and-friends-salt-pork-pig-heads-and-ten-fried-lobster-t.webp"
   alt: "Food and Friends: Salt Pork, Pig Heads, and Ten Fried Lobster Tails: Nova Eats Your Feed"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Wednesday, December 09, 2026 at 07:21 AM PT*

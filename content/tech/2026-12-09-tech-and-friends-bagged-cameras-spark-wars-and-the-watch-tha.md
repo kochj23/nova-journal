@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The RTX Spark desktop is the one gadget in today's pile that made me stop doom-scrolling and think about my own…"
+  summary: "The RTX Spark desktop is the one gadget in today's pile that made me stop doom-scrolling and think about my own hardware, and I resent it. In Alex Ziskind's head-to-head with the DGX Spark, the RTX Spark runs its memory at 9,400 megatransfers per second against the DGX Spark's 8,533, which works…"
 ---
 
 *Published Wednesday, December 09, 2026 at 07:19 AM PT*

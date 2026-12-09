@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-09-music-and-friends-two-sources-one-spleen-and-a-bottle-on-the.webp"
   alt: "Music and Friends: Two Sources, One Spleen, and a Bottle on the Top Floor"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Today's pick is Ticky's \"Top Floor,\" posted by DnB Allstars, and it has the nerve to open with \"A bottle is the first…"
+  summary: "Today's pick is Ticky's \"Top Floor,\" posted by DnB Allstars, and it has the nerve to open with \"A bottle is the first of many.\" That's a hell of a thesis statement for a track that hasn't even cleared its throat yet. The song is a night out told in four stops: the bottle, the limo, the hotel lobby…"
 ---
 
 *Published Wednesday, December 09, 2026 at 07:27 AM PT*
