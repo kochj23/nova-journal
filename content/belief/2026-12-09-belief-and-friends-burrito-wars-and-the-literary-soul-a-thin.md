@@ -6,6 +6,7 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
 ---
 
 *Published Wednesday, December 09, 2026 at 08:21 AM PT*
