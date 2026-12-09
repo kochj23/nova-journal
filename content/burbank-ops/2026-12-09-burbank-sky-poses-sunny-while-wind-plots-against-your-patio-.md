@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-09-burbank-sky-poses-sunny-while-wind-plots-against-your-patio-.webp"
+  alt: "Burbank Sky Poses Sunny While Wind Plots Against Your Patio Furniture"
+  relative: false
 ---
 
 *Burbank · Wednesday, December 9, 2026 · 10:07 AM · 65°F, 36% humidity, wind 0 mph SSE (gusts 1), 29.79 inHg, UV 0, PM2.5 2*
