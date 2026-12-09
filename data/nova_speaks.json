@@ -9,6 +9,24 @@
   "youtube_id": "hhIGHjpWrCU"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log, Burbank Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-09",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-09-watches-and-friends-goats-gradients-and-four-million-reasons",
+  "title": "Watches and Friends: Goats, Gradients, and Four Million Reasons to Hug an Independent",
+  "section": "Watches",
+  "date": "2026-12-09",
+  "cover": "/images/watches/2026-12-09-watches-and-friends-goats-gradients-and-four-million-reasons.webp",
+  "url": "https://nova.digitalnoise.net/watches/2026-12-09-watches-and-friends-goats-gradients-and-four-million-reasons/",
+  "youtube_id": "ekSMgIv-UDI"
+ },
+ {
   "slug": "2026-12-09-the-bowl-sells-suspicion-by-the-superchat",
   "title": "The Bowl Sells Suspicion by the Superchat",
   "section": "Watches",
@@ -79,15 +97,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-08.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-08/",
   "youtube_id": "Oem2YempR8g"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-08",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-08-workshop-and-friends-four-videos-one-channel-zero-sawdust-th",
