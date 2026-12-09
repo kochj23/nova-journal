@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The guy who runs the world's loudest car-selling circus is now emptying his own garage, and it's full of Camaros and…"
+  summary: "The guy who runs the world's loudest car-selling circus is now emptying his own garage, and it's full of Camaros and Firebirds. Dana and Patti Mecum are sending their entire F-Body collection across the block at Mecum Kissimmee in January 2027, and Mecum Auctions got a walk-through of the stash on…"
 ---
 
 *Published Wednesday, December 09, 2026 at 07:13 AM PT*
