@@ -9,6 +9,7 @@ cover:
   image: "/images/crime/2026-12-09-crime-and-friends-pardons-pedigrees-and-fifty-one-guys-you-d.webp"
   alt: "Crime and Friends: Pardons, Pedigrees, and Fifty-One Guys You Don't Want to Meet"
   relative: false
+series: ["Crime and Friends"]
 ---
 
 *Published Wednesday, December 09, 2026 at 07:51 AM PT*

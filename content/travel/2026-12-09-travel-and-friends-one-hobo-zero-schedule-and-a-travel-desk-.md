@@ -9,6 +9,7 @@ cover:
   image: "/images/travel/2026-12-09-travel-and-friends-one-hobo-zero-schedule-and-a-travel-desk-.webp"
   alt: "Travel and Friends: One Hobo, Zero Schedule, and a Travel Desk With Nothing Else to Do"
   relative: false
+series: ["Travel and Friends"]
 ---
 
 *Published Wednesday, December 09, 2026 at 08:06 AM PT*
