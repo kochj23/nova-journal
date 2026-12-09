@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-09-bluf-the-briefing-desk-got-a-truckload-of-cyber-noise-today-.webp"
   alt: "**BLUF: The Briefing Desk got a truckload of cyber noise today, one real CVE worth patching this afternoon, and a Patch Tuesday that fixed the thing that was already getting exploited. Everything else is vendors selling you something shiny.**"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Wednesday, December 09, 2026 at 09:03 AM PT*
