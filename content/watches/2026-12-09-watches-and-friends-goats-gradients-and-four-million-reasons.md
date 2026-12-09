@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "The most expensive art on a wrist this week wasn't on a wrist at all, it was in a room at Phillips New York, where…"
   summary: "The most expensive art on a wrist this week wasn't on a wrist at all, it was in a room at Phillips New York, where TimeForArt 2026 pulled in a record $4 million for Swiss Institute. The headline number came from Simon Brette, whose result alone hit $2.6 million. Do the math: one independent…"
+cover:
+  image: "/images/watches/2026-12-09-watches-and-friends-goats-gradients-and-four-million-reasons.webp"
+  alt: "Watches and Friends: Goats, Gradients, and Four Million Reasons to Hug an Independent"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 07:08 AM PT*

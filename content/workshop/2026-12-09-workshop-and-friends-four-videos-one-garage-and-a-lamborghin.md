@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
 series: ["Workshop and Friends"]
+cover:
+  image: "/images/workshop/2026-12-09-workshop-and-friends-four-videos-one-garage-and-a-lamborghin.webp"
+  alt: "Workshop and Friends: Four Videos, One Garage, and a Lamborghini That Shows Up in Every Color Except the Right One"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 08:03 AM PT*
