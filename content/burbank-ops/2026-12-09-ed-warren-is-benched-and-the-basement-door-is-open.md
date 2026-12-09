@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "the-conjuring", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Conjuring."
+cover:
+  image: "/images/burbank-ops/2026-12-09-ed-warren-is-benched-and-the-basement-door-is-open.webp"
+  alt: "Ed Warren Is Benched and the Basement Door Is Open"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 09:01 AM PT*
