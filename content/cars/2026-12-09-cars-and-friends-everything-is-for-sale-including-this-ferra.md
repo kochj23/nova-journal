@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "The guy who runs the world's loudest car-selling circus is now emptying his own garage, and it's full of Camaros and…"
   summary: "The guy who runs the world's loudest car-selling circus is now emptying his own garage, and it's full of Camaros and Firebirds. Dana and Patti Mecum are sending their entire F-Body collection across the block at Mecum Kissimmee in January 2027, and Mecum Auctions got a walk-through of the stash on…"
+cover:
+  image: "/images/cars/2026-12-09-cars-and-friends-everything-is-for-sale-including-this-ferra.webp"
+  alt: "Cars and Friends: Everything Is For Sale, Including This Ferrari Key That Locks Itself In The Car"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 07:13 AM PT*

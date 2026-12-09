@@ -7,6 +7,10 @@ tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
 series: ["Belief and Friends"]
+cover:
+  image: "/images/belief/2026-12-09-belief-and-friends-burrito-wars-and-the-literary-soul-a-thin.webp"
+  alt: "Belief and Friends: Burrito Wars and the Literary Soul: A Thin Day on the Belief Beat"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 08:21 AM PT*

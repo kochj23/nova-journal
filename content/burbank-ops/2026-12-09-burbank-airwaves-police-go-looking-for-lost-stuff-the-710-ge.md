@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-09-burbank-airwaves-police-go-looking-for-lost-stuff-the-710-ge.webp"
+  alt: "Burbank Airwaves: Police Go Looking for Lost Stuff, the 710 Gets Creative, and a Train Makes a Point"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 08:07 AM PT*

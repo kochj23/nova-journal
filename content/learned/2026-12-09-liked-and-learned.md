@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "3d printing", "organizing tech", "desktop accessories"]
 description: "3D printing is the focus right now. — with Main Cave, The Franchise Club, Strange Parts."
+cover:
+  image: "/images/learned/2026-12-09-liked-and-learned.webp"
+  alt: "Liked and Learned  December 9"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 08:37 AM PT*

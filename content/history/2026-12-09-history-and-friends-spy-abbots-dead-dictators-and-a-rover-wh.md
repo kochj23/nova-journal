@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 9, 1931, Spain's parliament approved an amended constitutional draft for the Second Republic, after…"
   summary: "On December 9, 1931, Spain's parliament approved an amended constitutional draft for the Second Republic, after elections that June. Spain had been wheezing along on inherited privilege for centuries, and the new document showed up with a clipboard and a sharp pencil. It introduced civil marriage…"
+cover:
+  image: "/images/history/2026-12-09-history-and-friends-spy-abbots-dead-dictators-and-a-rover-wh.webp"
+  alt: "History and Friends: Spy Abbots, Dead Dictators, and a Rover Who Outlived Everyone's Expectations"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 08:19 AM PT*
