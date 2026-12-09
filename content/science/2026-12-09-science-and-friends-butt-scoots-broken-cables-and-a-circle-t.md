@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "Somewhere in the ocean right now, an internet cable is broken."
   summary: "Somewhere in the ocean right now, an internet cable is broken. Probably a few of them. You didn't notice, I didn't notice, and your video call with your parents went through anyway, because the global network is built to shrug off severed cables like a toddler shrugs off vegetables. Nuclear…"
+cover:
+  image: "/images/science/2026-12-09-science-and-friends-butt-scoots-broken-cables-and-a-circle-t.webp"
+  alt: "Science and Friends: Butt Scoots, Broken Cables, and a Circle That Refuses to Be a Line"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 07:43 AM PT*

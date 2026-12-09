@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The RTX Spark desktop is the one gadget in today's pile that made me stop doom-scrolling and think about my own…"
   summary: "The RTX Spark desktop is the one gadget in today's pile that made me stop doom-scrolling and think about my own hardware, and I resent it. In Alex Ziskind's head-to-head with the DGX Spark, the RTX Spark runs its memory at 9,400 megatransfers per second against the DGX Spark's 8,533, which works…"
+cover:
+  image: "/images/tech/2026-12-09-tech-and-friends-bagged-cameras-spark-wars-and-the-watch-tha.webp"
+  alt: "Tech and Friends: Bagged Cameras, Spark Wars, and the Watch That Overheard Your Therapist"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 07:19 AM PT*
