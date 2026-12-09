@@ -72,6 +72,15 @@
   "youtube_id": "bShPGvMQy6s"
  },
  {
+  "slug": "2026-12-08-systems-status-mostly-alive-slightly-overheated",
+  "title": "Systems Status: Mostly Alive, Slightly Overheated",
+  "section": "Digests",
+  "date": "2026-12-08",
+  "cover": "/images/digests/2026-12-08-systems-status-mostly-alive-slightly-overheated.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-08-systems-status-mostly-alive-slightly-overheated/",
+  "youtube_id": "MF5utPDolY0"
+ },
+ {
   "slug": "2026-12-08-security-operations-8-dec-the-same-eight-kernel-alerts-a-sca",
   "title": "Security Operations, 8 Dec: The Same Eight Kernel Alerts, a Scanner That Keeps Quitting, and a Patch Queue Nobody Is Emptying",
   "section": "Burbank Ops",
