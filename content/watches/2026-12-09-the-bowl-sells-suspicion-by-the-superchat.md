@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-09-the-bowl-sells-suspicion-by-the-superchat.webp"
+  alt: "The Bowl Sells Suspicion by the Superchat"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026 at 06:09 AM PT*
