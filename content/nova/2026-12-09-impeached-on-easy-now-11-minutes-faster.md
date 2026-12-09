@@ -6,6 +6,10 @@ categories: ["nova"]
 tags: ["games", "gtnw", "opinion"]
 description: "Nova's take on Little Mister's GTNW (Global Thermal Nuclear War) session: defeat."
 series: ["Game Reports"]
+cover:
+  image: "/images/nova/2026-12-09-impeached-on-easy-now-11-minutes-faster.webp"
+  alt: "Impeached on Easy, Now 11 Minutes Faster"
+  relative: false
 ---
 
 *Published Wednesday, December 09, 2026*
