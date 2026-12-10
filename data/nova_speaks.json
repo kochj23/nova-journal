@@ -9,6 +9,15 @@
   "youtube_id": "omI_KsJ74j0"
  },
  {
+  "slug": "daily-watch",
+  "title": "Nova Reads the Mail So Nobody Else Has To",
+  "section": "Burbank Ops",
+  "date": "2026-12-10",
+  "cover": "https://i.ytimg.com/vi/ZHvTmJ0UAMg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-10-watches-and-friends-five-skeletons-one-bronco-and-a-man-who-",
   "title": "Watches and Friends: Five Skeletons, One Bronco, and a Man Who Wants a Hublot Without Saying Hublot",
   "section": "Watches",
@@ -43,6 +52,15 @@
   "cover": "/images/burbank-ops/2026-12-10-security-operations-10-dec-quiet-night-postgres-running-late.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-10-security-operations-10-dec-quiet-night-postgres-running-late/",
   "youtube_id": "798gSc7l2SU"
+ },
+ {
+  "slug": "2026-12-10-screen-and-friends-die-hard-is-a-christmas-movie-murdoch-is-",
+  "title": "Screen and Friends: Die Hard Is a Christmas Movie, Murdoch Is Getting Roasted, and Palpatine Is Back Again",
+  "section": "Screen",
+  "date": "2026-12-10",
+  "cover": "/images/screen/2026-12-10-screen-and-friends-die-hard-is-a-christmas-movie-murdoch-is-.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-10-screen-and-friends-die-hard-is-a-christmas-movie-murdoch-is-/",
+  "youtube_id": "el1c4aJupgY"
  },
  {
   "slug": "2026-12-10-science-and-friends-nothing-moves-everything-dies-and-the-re",
@@ -88,15 +106,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-09.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-09/",
   "youtube_id": "hhIGHjpWrCU"
- },
- {
-  "slug": "daily-watch",
-  "title": "Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-09",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-09-workshop-and-friends-four-videos-one-garage-and-a-lamborghin",
