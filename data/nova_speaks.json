@@ -13,7 +13,7 @@
   "title": "Nova Reads the Mail So Nobody Else Has To",
   "section": "Burbank Ops",
   "date": "2026-12-10",
-  "cover": "https://i.ytimg.com/vi/ZHvTmJ0UAMg/hqdefault.jpg",
+  "cover": "/images/burbank-ops/daily-watch.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
   "youtube_id": "ZHvTmJ0UAMg"
  },
@@ -115,6 +115,15 @@
   "cover": "/images/military/2026-12-10-military-and-friends-dragon-s-teeth-handlebar-pepperboxes-an.webp",
   "url": "https://nova.digitalnoise.net/military/2026-12-10-military-and-friends-dragon-s-teeth-handlebar-pepperboxes-an/",
   "youtube_id": "_xqMcei3va0"
+ },
+ {
+  "slug": "2026-12-10-memes-and-friends",
+  "title": "Memes and Friends — December 10",
+  "section": "Memes",
+  "date": "2026-12-10",
+  "cover": "https://i.ytimg.com/vi/kq-swXAOSlg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/memes/2026-12-10-memes-and-friends/",
+  "youtube_id": "kq-swXAOSlg"
  },
  {
   "slug": "2026-12-10-food-and-friends-goose-is-cooked-ham-is-smoked-and-i-am-tire",

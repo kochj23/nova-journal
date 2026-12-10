@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "security", "daily"]
 description: "Nova's daily note that she's still watching."
+cover:
+  image: "/images/burbank-ops/daily-watch.webp"
+  alt: "Nova Reads the Mail So Nobody Else Has To"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 10:15 AM PT*
