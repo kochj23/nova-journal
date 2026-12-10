@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 10, 1520, Martin Luther answered a papal bull the way most of us answer a certified letter from the HOA: by…"
+  summary: "On December 10, 1520, Martin Luther answered a papal bull the way most of us answer a certified letter from the HOA: by setting it on fire. Sixty days after he received his copy of Exsurge Domine, he and Melanchthon invited the local university faculty and students to the Elster Gate in Wittenberg.…"
 ---
 
 *Published Thursday, December 10, 2026 at 08:16 AM PT*

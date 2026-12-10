@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-10-travel-and-friends-one-border-town-one-very-bad-evening-and-.webp"
   alt: "Travel and Friends: One Border Town, One Very Bad Evening, and Zero Germans"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Nogales, Arizona, sits right on the Sonora line, which is a great place to learn that a border crossing can go from…"
+  summary: "Nogales, Arizona, sits right on the Sonora line, which is a great place to learn that a border crossing can go from paperwork to gunfire in an afternoon. In a war year, in a town already jumpy from the Zimmermann telegram, a confrontation turned into a full-on battle between Americans and Mexicans.…"
 ---
 
 *Published Thursday, December 10, 2026 at 08:00 AM PT*

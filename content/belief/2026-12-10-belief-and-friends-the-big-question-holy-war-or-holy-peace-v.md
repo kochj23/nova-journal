@@ -7,6 +7,11 @@ tags: ["belief", "religion", "theme"]
 description: "The Big Question — Holy War or Holy Peace? Violence and Just War. How the world's traditions, their scholars and their skeptics answer it, where they agree and where they part."
 edition: "theme"
 theme: "violence"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon…"
+  summary: "And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon Pharaoh, and upon all his host, upon his chariots, and upon his horsemen. And the Egyptians shall know that I am the LORD, when I have gotten me honour upon Pharaoh, upon his…"
 ---
 
 *Published Thursday, December 10, 2026 at 08:24 AM PT*

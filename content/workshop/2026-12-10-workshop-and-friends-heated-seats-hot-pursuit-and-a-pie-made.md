@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-10-workshop-and-friends-heated-seats-hot-pursuit-and-a-pie-made.webp"
   alt: "Workshop and Friends: Heated Seats, Hot Pursuit, and a Pie Made of Regret"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Thursday, December 10, 2026 at 07:58 AM PT*
