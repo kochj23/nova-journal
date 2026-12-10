@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-10-pdb-security-intelligence-briefing-10-dec-2026.webp"
   alt: "PDB: Security Intelligence Briefing, 10 DEC 2026"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Thursday, December 10, 2026 at 09:05 AM PT*
