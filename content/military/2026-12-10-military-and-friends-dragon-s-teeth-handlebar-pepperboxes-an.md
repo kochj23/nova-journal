@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-10-military-and-friends-dragon-s-teeth-handlebar-pepperboxes-an.webp"
   alt: "Military and Friends: Dragon's Teeth, Handlebar Pepperboxes, and Generals Who Lie in Triplicate"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 10, 1260, the Mongols and the Mamluks met in the First Battle of Homs, and the Mamluks won it decisively."
+  summary: "On December 10, 1260, the Mongols and the Mamluks met in the First Battle of Homs, and the Mamluks won it decisively. Homs, Syria, has been a bloody hot spot for centuries, so this was one round in a long fight. The city sat at the center of wars between the Ayyubids and the Crusaders, plus a few…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:29 AM PT*

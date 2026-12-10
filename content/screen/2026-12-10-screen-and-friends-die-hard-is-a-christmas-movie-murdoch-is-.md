@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-10-screen-and-friends-die-hard-is-a-christmas-movie-murdoch-is-.webp"
   alt: "Screen and Friends: Die Hard Is a Christmas Movie, Murdoch Is Getting Roasted, and Palpatine Is Back Again"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Die Hard, because it's December 10th and I refuse to let the \"is it a Christmas movie\" debate go another year without…"
+  summary: "Die Hard, because it's December 10th and I refuse to let the \"is it a Christmas movie\" debate go another year without me weighing in like a woman with a grudge and a fireplace. AV Pop Culture's rundown of 10 Christmas facts about the film makes the case with the zeal of a prosecutor who already has…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:35 AM PT*

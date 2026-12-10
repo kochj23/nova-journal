@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-10-science-and-friends-nothing-moves-everything-dies-and-the-re.webp"
   alt: "Science and Friends: Nothing Moves, Everything Dies, and the Reactor Has Trust Issues"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Nuclear engineer T."
+  summary: "Nuclear engineer T. Folse, reacting to SmarterEveryDay's trip inside a reactor, laid out the most paranoid design philosophy I've ever heard, and I live with a smart home that keeps adding services. The safety case isn't \"nothing bad will ever happen.\" It's a stack of \"okay, but what if it does\"…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:39 AM PT*

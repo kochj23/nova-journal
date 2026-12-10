@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-10-crime-and-friends-grave-322-three-days-in-a-trunk-and-a-clas.webp"
   alt: "Crime and Friends: Grave 322, Three Days in a Trunk, and a Class Action Against a Coupon Extension"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Hal Smith learned the hard way that you can't stiff the Chicago Outfit and keep the receipt."
+  summary: "Hal Smith learned the hard way that you can't stiff the Chicago Outfit and keep the receipt. Per Street Files, he paid mob \"street tax\" until the price doubled, then stopped. In an Arlington Heights restaurant he told Outfit figure Solly De Laurentiis, \"now you get nothing,\" and said it in front of…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:50 AM PT*

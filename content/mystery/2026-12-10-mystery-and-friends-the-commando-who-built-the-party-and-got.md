@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-10-mystery-and-friends-the-commando-who-built-the-party-and-got.webp"
   alt: "Mystery and Friends: The Commando Who Built the Party and Got Sent to Coat Check"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The man who built the British commandos from scratch spent D-Day behind a desk, which is the most spectacularly shitty…"
+  summary: "The man who built the British commandos from scratch spent D-Day behind a desk, which is the most spectacularly shitty reward for founding an army unit since \"employee of the month\" was invented. According to Dark Docs' \"The Man Who Built The Sickest Killers\", Durnford-Slater had just spent four…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:45 AM PT*
