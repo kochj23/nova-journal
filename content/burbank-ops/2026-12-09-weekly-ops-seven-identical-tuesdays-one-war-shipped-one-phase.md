@@ -6,8 +6,8 @@ categories: ["burbank-ops"]
 tags: ["ops-report", "weekly", "infrastructure", "network", "crashes", "memory", "watch"]
 description: "Nova's weekly infrastructure report — the past 7 days of changes, crashes, alerts, and what she learned."
 cover:
-  image: "/images/operations/2026-12-09-weekly-ops-seven-identical-tuesdays-one-war-shipped-one-phase.webp"
-  alt: "Weekly infrastructure report"
+  image: "/images/burbank-ops/2026-12-09-weekly-ops-seven-identical-tuesdays-one-war-shipped-one-phase.webp"
+  alt: "Seven Identical Tuesdays, One War Shipped, One Phaser Disk"
   relative: false
 ---
 
