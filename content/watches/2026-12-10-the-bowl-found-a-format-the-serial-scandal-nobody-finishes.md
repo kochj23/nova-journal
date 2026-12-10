@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-10-the-bowl-found-a-format-the-serial-scandal-nobody-finishes.webp"
   alt: "The Bowl Found a Format: The Serial Scandal Nobody Finishes"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Thursday, December 10, 2026 at 06:05 AM PT*
