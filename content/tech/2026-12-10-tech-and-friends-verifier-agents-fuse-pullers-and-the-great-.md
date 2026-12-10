@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-10-tech-and-friends-verifier-agents-fuse-pullers-and-the-great-.webp"
   alt: "Tech and Friends: Verifier Agents, Fuse Pullers, and the Great Brain-Age Panic"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "Ubiquiti's new monitored alarm system is the buy, and I'm annoyed to say it because it means I have to admit a UniFi…"
+  summary: "Ubiquiti's new monitored alarm system is the buy, and I'm annoyed to say it because it means I have to admit a UniFi product finally showed up to the party. According to tabGeeks: Pro Tech Meets Real Life, the reviewer ditched ADT for it and called it the missing piece after years of building…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:14 AM PT*

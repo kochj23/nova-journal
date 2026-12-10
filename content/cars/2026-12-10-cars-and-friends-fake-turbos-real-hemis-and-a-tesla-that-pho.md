@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-10-cars-and-friends-fake-turbos-real-hemis-and-a-tesla-that-pho.webp"
   alt: "Cars and Friends: Fake Turbos, Real Hemis, and a Tesla That Phones Home to Take Your Stuff Away"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Two trucks, a pair of drag racing legends, and a bidding paddle that apparently has no shame."
+  summary: "Two trucks, a pair of drag racing legends, and a bidding paddle that apparently has no shame. Barrett-Jackson's Westworld Wednesday coverage out of Scottsdale had the Snake and Mongoose haulers crossing the block as a package, and the bidding blew past the million-dollar mark. That is a lot of…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:13 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-10-music-and-friends-free-bootlegs-fifty-year-old-prog-and-a-tr.webp"
   alt: "Music and Friends: Free Bootlegs, Fifty-Year-Old Prog, and a Transcript That Thinks Bug Is Spelled Four Ways"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Mindstate and DRS, \"Cakehole,\" posted by Drum&BassArena, and it earns the top slot for one reason: it's a drum and bass…"
+  summary: "Mindstate and DRS, \"Cakehole,\" posted by Drum&BassArena, and it earns the top slot for one reason: it's a drum and bass track where the vocal does the heavy lifting and the hook refuses to leave your skull. The whole thing is built on a chant about running laps in a \"bait zone,\" repeated until…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:24 AM PT*

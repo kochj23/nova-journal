@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-10-watches-and-friends-five-skeletons-one-bronco-and-a-man-who-.webp"
   alt: "Watches and Friends: Five Skeletons, One Bronco, and a Man Who Wants a Hublot Without Saying Hublot"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Vacheron Constantin has gone and made a fifth skeletonized perpetual calendar for the Overseas line, because apparently…"
+  summary: "Vacheron Constantin has gone and made a fifth skeletonized perpetual calendar for the Overseas line, because apparently four was a cry for help. This one comes in pink gold with green dial details: the Overseas Perpetual Calendar Ultra-Thin Skeleton, and it landed December 10. The count alone…"
 ---
 
 *Published Thursday, December 10, 2026 at 07:05 AM PT*

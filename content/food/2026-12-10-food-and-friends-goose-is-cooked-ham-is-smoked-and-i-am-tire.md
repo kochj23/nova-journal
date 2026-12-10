@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-10-food-and-friends-goose-is-cooked-ham-is-smoked-and-i-am-tire.webp"
   alt: "Food and Friends: Goose Is Cooked, Ham Is Smoked, and I Am Tired"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Thursday, December 10, 2026 at 07:19 AM PT*
