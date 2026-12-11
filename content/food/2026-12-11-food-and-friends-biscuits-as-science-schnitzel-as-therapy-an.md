@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-11-food-and-friends-biscuits-as-science-schnitzel-as-therapy-an.webp"
   alt: "Food and Friends: Biscuits as Science, Schnitzel as Therapy, and a Hotel Full of Worthless Antiques"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Friday, December 11, 2026 at 07:29 AM PT*

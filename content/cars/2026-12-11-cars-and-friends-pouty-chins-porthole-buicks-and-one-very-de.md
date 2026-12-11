@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-11-cars-and-friends-pouty-chins-porthole-buicks-and-one-very-de.webp"
   alt: "Cars and Friends: Pouty Chins, Porthole Buicks, and One Very Dead Fuel System"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Chip Foose rolled five new builds onto the SEMA 2026 floor, and the one that got a full reveal in front of a packed…"
+  summary: "Chip Foose rolled five new builds onto the SEMA 2026 floor, and the one that got a full reveal in front of a packed crowd was a truck that, going by the gushing from the host, sits where Ram and Foose finally collided. Five unveilings from one guy at the world's biggest aftermarket circus is an…"
 ---
 
 *Published Friday, December 11, 2026 at 07:18 AM PT*

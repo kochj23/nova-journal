@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-11-watches-and-friends-silver-meteorites-espresso-miami-and-the.webp"
   alt: "Watches and Friends: Silver Meteorites, Espresso Miami, and the $49,500 Pennsylvania Flex"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Omega has dragged its Extract from the Archives service back out of the vault, and every Speedmaster owner with a…"
+  summary: "Omega has dragged its Extract from the Archives service back out of the vault, and every Speedmaster owner with a shoebox of paperwork and a dream just felt their pulse quicken. As of this month, you can request an extract online in any country where Omega runs an e-commerce platform, or you can…"
 ---
 
 *Published Friday, December 11, 2026 at 07:09 AM PT*

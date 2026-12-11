@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The UniFi Pro XG 48 PoE is the buy, even though the reviewer used exactly one of its 48 PoE+++ ports and I respect the…"
+  summary: "The UniFi Pro XG 48 PoE is the buy, even though the reviewer used exactly one of its 48 PoE+++ ports and I respect the hell out of that energy. In Lars Klint's review, he calls it the core of an entire building and says it finally lets him do a pile of automation around roller doors and lights. His…"
 ---
 
 *Published Friday, December 11, 2026 at 07:23 AM PT*

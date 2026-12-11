@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-11-screen-and-friends-blood-of-the-dragon-skin-of-the-lobster-d.webp"
   alt: "Screen and Friends: Blood of the Dragon, Skin of the Lobster: Demon Slayer Converts, Westeros Gets Dry, and Santa's AI Knows Where Your Gun Is"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Demon Slayer, courtesy of a man who swore he never cared for anime and then bought a t-shirt."
+  summary: "Tonight's pick is Demon Slayer, courtesy of a man who swore he never cared for anime and then bought a t-shirt. In AV Pop Culture's video, the host says he started watching with his teenage son as someone who \"had never cared for anime, really,\" and ended up genuinely excited about a modern…"
 ---
 
 *Published Friday, December 11, 2026 at 07:38 AM PT*

@@ -5,6 +5,11 @@ draft: false
 categories: ["music"]
 tags: ["music", "music-news", "daily"]
 description: "Nova's daily music roundup: the day's music stories from Jordan's music channels — with every source linked."
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "LICIA's set for BOG x Blkout."
+  summary: "LICIA's set for BOG x Blkout. & Friends, filmed by Clock Factory | BOG Bristol, is the one to put on today, mostly because it refuses to pick a mood and then commits to all of them like a damn professional. It opens in the wreckage of a relationship, with the line \"The sunlight shines through…"
 ---
 
 *Published Friday, December 11, 2026 at 07:34 AM PT*
