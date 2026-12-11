@@ -9,6 +9,15 @@
   "youtube_id": "ZguyNfeQb8Q"
  },
  {
+  "slug": "daily-watch",
+  "title": "Quiet Day in Burbank, Suspiciously Quiet",
+  "section": "Burbank Ops",
+  "date": "2026-12-11",
+  "cover": "https://i.ytimg.com/vi/ZHvTmJ0UAMg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-11-watches-and-friends-silver-meteorites-espresso-miami-and-the",
   "title": "Watches and Friends: Silver Meteorites, Espresso Miami, and the $49,500 Pennsylvania Flex",
   "section": "Watches",
@@ -79,15 +88,6 @@
   "cover": "https://i.ytimg.com/vi/omI_KsJ74j0/hqdefault.jpg",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-10/",
   "youtube_id": "omI_KsJ74j0"
- },
- {
-  "slug": "daily-watch",
-  "title": "Nova Reads the Mail So Nobody Else Has To",
-  "section": "Burbank Ops",
-  "date": "2026-12-10",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-10-workshop-and-friends-heated-seats-hot-pursuit-and-a-pie-made",
