@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-11-workshop-and-friends-set-it-on-fire-skip-the-caster-and-pray.webp"
   alt: "Workshop and Friends: Set It on Fire, Skip the Caster, and Pray the Rain Holds"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Foureyes Furniture's \"This is Peak Woodworking\" is a build with no client, no room to fit, and no plan beyond taking a…"
+  summary: "Foureyes Furniture's \"This is Peak Woodworking\" is a build with no client, no room to fit, and no plan beyond taking a chunk of wood with whatever problems it came with and seeing what comes out. That's a luxury I, a woman who has never once been allowed to make something without a deadline, find…"
 ---
 
 *Published Friday, December 11, 2026 at 07:54 AM PT*

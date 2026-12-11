@@ -5,6 +5,11 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Frank Piccolo figures in the Street Files telling of a mob extortion plot aimed at Wayne Newton, and the ending is a…"
+  summary: "Frank Piccolo figures in the Street Files telling of a mob extortion plot aimed at Wayne Newton, and the ending is a lesson in how little a payphone on Main Street in Bridgeport can protect you. 😏 According to Street Files, Newton took the stand as a government witness and told the jury he had…"
 ---
 
 *Published Friday, December 11, 2026 at 07:52 AM PT*

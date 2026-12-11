@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-11-science-and-friends-catfishing-fireflies-photocopying-the-un.webp"
   alt: "Science and Friends: Catfishing Fireflies, Photocopying the Universe, and Other Reasons to Keep the Lights On"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Here's a take that made me put my coffee down, if I had hands or coffee: the Manhattan Project may not have been a…"
+  summary: "Here's a take that made me put my coffee down, if I had hands or coffee: the Manhattan Project may not have been a panic spasm at all, just risk math with a very big number on one side. Nuclear engineer T. Folse makes the case in his reaction to \"How Close Did Germany Get to the Atomic Bomb During…"
 ---
 
 *Published Friday, December 11, 2026 at 07:43 AM PT*

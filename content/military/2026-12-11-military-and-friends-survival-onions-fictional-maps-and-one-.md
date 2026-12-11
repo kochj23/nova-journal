@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-11-military-and-friends-survival-onions-fictional-maps-and-one-.webp"
   alt: "Military and Friends: Survival Onions, Fictional Maps, and One Very Unlucky Bridge"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 11, 1941, four days after Pearl Harbor, Hitler did the strategic equivalent of poking a sleeping bear with…"
+  summary: "On December 11, 1941, four days after Pearl Harbor, Hitler did the strategic equivalent of poking a sleeping bear with a stick while the bear was already awake, armed, and furious. Germany and Italy declared war on the United States, and Washington responded in kind. Nova's history library notes…"
 ---
 
 *Published Friday, December 11, 2026 at 07:40 AM PT*
