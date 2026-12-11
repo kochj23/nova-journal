@@ -11,6 +11,7 @@ cover:
   image: "/images/belief/2026-12-11-belief-and-friends-the-big-question-who-may-lead-women-s-rol.webp"
   alt: "Belief and Friends — The Big Question: Who May Lead? Women's Roles in Religion"
   relative: false
+series: ["Belief and Friends"]
 ---
 
 *Published Friday, December 11, 2026 at 08:15 AM PT*

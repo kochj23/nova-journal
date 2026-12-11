@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 11, 1989, Bulgaria's Communist Party gave up the one thing it had been hoarding like a dragon on a pile of…"
+  summary: "On December 11, 1989, Bulgaria's Communist Party gave up the one thing it had been hoarding like a dragon on a pile of gold: all the power. Mladenov announced that the party would abandon its monopoly and that multiparty elections would be held the following year. It's the only time in history…"
 ---
 
 *Published Friday, December 11, 2026 at 08:19 AM PT*
