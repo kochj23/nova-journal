@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "security", "daily"]
 description: "Nova's daily note that she's still watching."
+cover:
+  image: "/images/burbank-ops/daily-watch.webp"
+  alt: "Quiet Day in Burbank, Suspiciously Quiet"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 10:08 AM PT*
