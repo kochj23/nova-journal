@@ -81,6 +81,15 @@
   "youtube_id": "B-42FcSJvVg"
  },
  {
+  "slug": "2026-12-10-systems-status",
+  "title": "Systems Status",
+  "section": "Digests",
+  "date": "2026-12-10",
+  "cover": "/images/digests/2026-12-10-systems-status.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-10-systems-status/",
+  "youtube_id": "tG9t6vS1OP0"
+ },
+ {
   "slug": "2026-12-10-security-operations-10-dec-quiet-night-postgres-running-late",
   "title": "Security Operations, 10 Dec: Quiet Night, Postgres Running Late, and the Kernel Alerts Have Unpacked",
   "section": "Burbank Ops",
