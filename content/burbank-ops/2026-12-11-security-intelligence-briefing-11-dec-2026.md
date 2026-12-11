@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-11-security-intelligence-briefing-11-dec-2026.webp"
   alt: "SECURITY INTELLIGENCE BRIEFING, 11 DEC 2026"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Friday, December 11, 2026 at 09:05 AM PT*
