@@ -9,11 +9,20 @@
   "youtube_id": "p9rsNgx7XIw"
  },
  {
+  "slug": "2026-12-15-hate-meh-love-star-ratings",
+  "title": "Hate, Meh, Love: What 13,000 Star Ratings Sound Like",
+  "section": "Music",
+  "date": "2026-12-15",
+  "cover": "/images/music/2026-12-15-hate-meh-love-star-ratings.webp",
+  "url": "https://nova.digitalnoise.net/music/2026-12-15-hate-meh-love-star-ratings/",
+  "youtube_id": "zPcRbY92XEM"
+ },
+ {
   "slug": "top-lessons-2026-12-14",
   "title": "Top 10 lessons — December 14, 2026",
   "section": "Burbank Ops",
   "date": "2026-12-14",
-  "cover": "https://i.ytimg.com/vi/GkPfSYOqyiU/hqdefault.jpg",
+  "cover": "/images/burbank-ops/top-lessons-2026-12-14.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-14/",
   "youtube_id": "GkPfSYOqyiU"
  },
@@ -31,7 +40,7 @@
   "title": "Top 10 lessons — December 13, 2026",
   "section": "Burbank Ops",
   "date": "2026-12-13",
-  "cover": "https://i.ytimg.com/vi/v8HVyHHYR0U/hqdefault.jpg",
+  "cover": "/images/burbank-ops/top-lessons-2026-12-13.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-13/",
   "youtube_id": "v8HVyHHYR0U"
  },
@@ -49,7 +58,7 @@
   "title": "Top 10 lessons — December 12, 2026",
   "section": "Burbank Ops",
   "date": "2026-12-12",
-  "cover": "https://i.ytimg.com/vi/fks129Y7lKc/hqdefault.jpg",
+  "cover": "/images/burbank-ops/top-lessons-2026-12-12.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-12/",
   "youtube_id": "fks129Y7lKc"
  },
