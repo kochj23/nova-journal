@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 17, 1696, the Massachusetts General Court pulled off something legislatures almost never manage: it kind of…"
   summary: "On December 17, 1696, the Massachusetts General Court pulled off something legislatures almost never manage: it kind of admitted it had screwed up. The court ruled that a fast day would be held on January 14, 1697, \"referring to the late Tragedy, raised among us by Satan and his Instruments.\" Note…"
+cover:
+  image: "/images/history/2026-12-17-history-and-friends-nobody-knows-where-mozart-is-buried-and-.webp"
+  alt: "History and Friends: Nobody Knows Where Mozart Is Buried, and the 3.3 Billion LAX Train Still Won't Move"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 08:17 AM PT*
