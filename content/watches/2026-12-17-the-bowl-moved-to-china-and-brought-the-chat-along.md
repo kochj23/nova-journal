@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-17-the-bowl-moved-to-china-and-brought-the-chat-along.webp"
+  alt: "The Bowl Moved to China and Brought the Chat Along"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 06:07 AM PT*
