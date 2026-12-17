@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "10 public memes from the family group chats, rated and taken far too seriously — today's best: Cat's existential crisis on the counter."
+cover:
+  image: "/images/memes/2026-12-11-memes-and-friends.webp"
+  alt: "Memes and Friends  December 11"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 08:22 AM PT*
