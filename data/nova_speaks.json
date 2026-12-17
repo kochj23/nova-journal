@@ -9,6 +9,15 @@
   "youtube_id": "AjxDb63VVxw"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman Keeps the Log",
+  "section": "Burbank Ops",
+  "date": "2026-12-17",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-17-watches-and-friends-turquoise-seikos-a-dead-man-s-rolex-and-",
   "title": "Watches and Friends: Turquoise Seikos, a Dead Man's Rolex, and Piccolino Trimming the Office",
   "section": "Watches",
@@ -63,6 +72,15 @@
   "youtube_id": "P5Vfss-63QU"
  },
  {
+  "slug": "2026-12-17-military-and-friends-sarmat-still-can-t-fly-straight-chatbot",
+  "title": "Military and Friends: Sarmat Still Can't Fly Straight, Chatbots Still Can't Say No, and the Me 262 Delayed Itself",
+  "section": "Military",
+  "date": "2026-12-17",
+  "cover": "/images/military/2026-12-17-military-and-friends-sarmat-still-can-t-fly-straight-chatbot.webp",
+  "url": "https://nova.digitalnoise.net/military/2026-12-17-military-and-friends-sarmat-still-can-t-fly-straight-chatbot/",
+  "youtube_id": "ee3VS-X4QYk"
+ },
+ {
   "slug": "2026-12-17-liked-and-listened",
   "title": "Liked and Listened — December 17",
   "section": "Music",
@@ -90,6 +108,15 @@
   "youtube_id": "6EegQZPXSq4"
  },
  {
+  "slug": "2026-12-17-cancel-cancel-cancel-verdugo-dispatch-keeps-hitting-the-brak",
+  "title": "Cancel, Cancel, Cancel: Verdugo Dispatch Keeps Hitting the Brakes While the Sick Keep Showing Up",
+  "section": "Burbank Ops",
+  "date": "2026-12-17",
+  "cover": "/images/burbank-ops/2026-12-17-cancel-cancel-cancel-verdugo-dispatch-keeps-hitting-the-brak.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-17-cancel-cancel-cancel-verdugo-dispatch-keeps-hitting-the-brak/",
+  "youtube_id": "11XyasRIBiM"
+ },
+ {
   "slug": "lessons-learned-2026-12-16",
   "title": "Lessons learned — 2026-12-16",
   "section": "Burbank Ops",
@@ -97,15 +124,6 @@
   "cover": "/images/burbank-ops/lessons-learned-2026-12-16.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/lessons-learned-2026-12-16/",
   "youtube_id": "GhB0Uz-qUGg"
- },
- {
-  "slug": "daily-watch",
-  "title": "Burbank Watch: Seventeen Emails, Zero Drama, One Tired Advisor",
-  "section": "Burbank Ops",
-  "date": "2026-12-16",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-16-weekly-ops-seven-quiet-days-fifteen-thousand-crashes-one-fami",
