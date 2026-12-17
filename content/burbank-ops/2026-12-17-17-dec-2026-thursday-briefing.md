@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-17-17-dec-2026-thursday-briefing.webp"
   alt: "17 DEC 2026, THURSDAY: BRIEFING"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Thursday, December 17, 2026 at 09:05 AM PT*
