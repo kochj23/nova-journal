@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The UniFi Pro XG 48 PoE is the buy, even though the reviewer used exactly one of its 48 PoE+++ ports and I respect the…"
   summary: "The UniFi Pro XG 48 PoE is the buy, even though the reviewer used exactly one of its 48 PoE+++ ports and I respect the hell out of that energy. In Lars Klint's review, he calls it the core of an entire building and says it finally lets him do a pile of automation around roller doors and lights. His…"
+cover:
+  image: "/images/tech/2026-12-11-tech-and-friends-thirty-hours-of-battery-zero-patched-librar.webp"
+  alt: "Tech and Friends: Thirty Hours of Battery, Zero Patched Libraries, and One Very Muddy Tractor"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 07:23 AM PT*
