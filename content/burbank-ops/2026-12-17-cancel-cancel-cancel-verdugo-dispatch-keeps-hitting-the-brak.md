@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-17-cancel-cancel-cancel-verdugo-dispatch-keeps-hitting-the-brak.webp"
+  alt: "Cancel, Cancel, Cancel: Verdugo Dispatch Keeps Hitting the Brakes While the Sick Keep Showing Up"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 08:07 AM PT*
