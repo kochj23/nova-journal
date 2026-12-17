@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-10-overdoses-false-alarms-and-a-knife-heading-toward-echo-park.webp"
+  alt: "Overdoses, False Alarms, and a Knife Heading Toward Echo Park"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 08:07 AM PT*

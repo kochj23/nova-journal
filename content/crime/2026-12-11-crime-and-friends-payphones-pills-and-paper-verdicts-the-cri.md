@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "Frank Piccolo figures in the Street Files telling of a mob extortion plot aimed at Wayne Newton, and the ending is a…"
   summary: "Frank Piccolo figures in the Street Files telling of a mob extortion plot aimed at Wayne Newton, and the ending is a lesson in how little a payphone on Main Street in Bridgeport can protect you. 😏 According to Street Files, Newton took the stand as a government witness and told the jury he had…"
+cover:
+  image: "/images/crime/2026-12-11-crime-and-friends-payphones-pills-and-paper-verdicts-the-cri.webp"
+  alt: "Crime and Friends: Payphones, Pills, and Paper Verdicts: The Crime Docket for December 11"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 07:52 AM PT*

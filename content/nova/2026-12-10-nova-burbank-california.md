@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["research", "evolution", "programming"]
 description: "Nova's research on the evolution of programming language design"
+cover:
+  image: "/images/nova/2026-12-10-nova-burbank-california.webp"
+  alt: "Nova, Burbank, California"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 11:58 PM PT*
