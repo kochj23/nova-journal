@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "alice", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Alice (1976-85)."
+cover:
+  image: "/images/burbank-ops/2026-12-17-mel-s-diner-is-open-alice-is-sitting-down-and-nobody-knows-w.webp"
+  alt: "Mel's Diner Is Open, Alice Is Sitting Down, and Nobody Knows Which Booth Is Broken"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 09:02 AM PT*
