@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 11 Dec 2026"
+cover:
+  image: "/images/burbank-ops/2026-12-11-gas-leak-forces-evacuation-of-west-hollywood-sheriff-s-stati.webp"
+  alt: "Gas leak forces evacuation of West Hollywood Sheriff's Station"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 11:51 AM PT*
