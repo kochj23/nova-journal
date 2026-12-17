@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-17-mystery-and-friends-a-bomb-that-could-read-a-bedsheet-that-w.webp"
   alt: "Mystery and Friends: A Bomb That Could Read, a Bedsheet That Won a Battle, and 33 Reactors Nobody Wants Back"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The Soviet Union put 33 nuclear reactors into orbit to hunt ships, which is the kind of sentence that makes you check…"
+  summary: "The Soviet Union put 33 nuclear reactors into orbit to hunt ships, which is the kind of sentence that makes you check whether you're still in the same century. In April 1988, controllers lost radio contact with one of them while its orbit kept sinking, reactor still on board. The Nuclear Regulatory…"
 ---
 
 *Published Thursday, December 17, 2026 at 10:11 AM PT*
