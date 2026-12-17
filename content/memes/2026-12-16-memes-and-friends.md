@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "5 public memes from the family group chats, rated and taken far too seriously — today's best: Titanic: Clam Chowder Conspiracy."
+cover:
+  image: "/images/memes/2026-12-16-memes-and-friends.webp"
+  alt: "Memes and Friends  December 16"
+  relative: false
 ---
 
 *Published Wednesday, December 16, 2026 at 01:27 PM PT*
