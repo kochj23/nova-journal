@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-17-workshop-and-friends-hotwired-corvettes-hotel-room-burritos-.webp"
   alt: "Workshop and Friends: Hotwired Corvettes, Hotel Room Burritos, and One Very Heavy Car on a Ceiling"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Thursday, December 17, 2026 at 07:56 AM PT*

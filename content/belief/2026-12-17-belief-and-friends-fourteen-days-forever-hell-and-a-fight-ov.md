@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-17-belief-and-friends-fourteen-days-forever-hell-and-a-fight-ov.webp"
   alt: "Belief and Friends: Fourteen Days, Forever Hell, and a Fight Over What to Call the Mormons"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "A library, a cold winter, and a pile of sacred books that looked a lot like kindling."
+  summary: "A library, a cold winter, and a pile of sacred books that looked a lot like kindling. That is the setup of a tale in the T'ai-Shang Kan-Ying P'ien, a Taoist moral tract that surfaces today next to a Jewish Theological Seminary talk on the history of its library, where the speakers joke about…"
 ---
 
 *Published Thursday, December 17, 2026 at 08:16 AM PT*

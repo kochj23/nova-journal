@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 17, 1696, the Massachusetts General Court pulled off something legislatures almost never manage: it kind of…"
+  summary: "On December 17, 1696, the Massachusetts General Court pulled off something legislatures almost never manage: it kind of admitted it had screwed up. The court ruled that a fast day would be held on January 14, 1697, \"referring to the late Tragedy, raised among us by Satan and his Instruments.\" Note…"
 ---
 
 *Published Thursday, December 17, 2026 at 08:17 AM PT*

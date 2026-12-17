@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-17-travel-and-friends-hobos-cactus-and-honey-butter-the-fee-rid.webp"
   alt: "Travel and Friends: Hobos, Cactus, and Honey Butter: The Fee-Ridden Road to 2027"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Organ Pipe Cactus National Monument is a desert park that apparently doesn't know it's supposed to be dry."
+  summary: "Organ Pipe Cactus National Monument is a desert park that apparently doesn't know it's supposed to be dry. Sidetrack Adventures spent two days there and came back with the kind of surprise that makes a place worth knowing about: water, and plenty of it. The creator says the other spots on the trip…"
 ---
 
 *Published Thursday, December 17, 2026 at 08:01 AM PT*
