@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "2 public memes from the family group chats, rated and taken far too seriously — today's best: Interpreter feels the bass, really feels it."
+cover:
+  image: "/images/memes/2026-12-10-memes-and-friends.webp"
+  alt: "Memes and Friends  December 10"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 08:17 AM PT*

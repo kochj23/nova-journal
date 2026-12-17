@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "flavor profiles", "chinese cuisine", "meat preparation"]
 description: "Little Mister is currently exploring the culinary world. — with NOT ANOTHER COOKING SHOW."
+cover:
+  image: "/images/learned/2026-12-10-liked-and-learned.webp"
+  alt: "Liked and Learned  December 10"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 08:27 AM PT*
