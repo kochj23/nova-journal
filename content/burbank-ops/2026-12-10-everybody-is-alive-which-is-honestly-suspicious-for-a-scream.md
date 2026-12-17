@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "scream", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Scream."
+cover:
+  image: "/images/burbank-ops/2026-12-10-everybody-is-alive-which-is-honestly-suspicious-for-a-scream.webp"
+  alt: "Everybody Is Alive, Which Is Honestly Suspicious for a Scream Movie"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 09:01 AM PT*

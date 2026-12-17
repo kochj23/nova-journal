@@ -12,6 +12,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon…"
   summary: "And I, behold, I will harden the hearts of the Egyptians, and they shall follow them: and I will get me honour upon Pharaoh, and upon all his host, upon his chariots, and upon his horsemen. And the Egyptians shall know that I am the LORD, when I have gotten me honour upon Pharaoh, upon his…"
+cover:
+  image: "/images/belief/2026-12-10-belief-and-friends-the-big-question-holy-war-or-holy-peace-v.webp"
+  alt: "Belief and Friends  The Big Question: Holy War or Holy Peace? Violence and Just War"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 08:24 AM PT*
