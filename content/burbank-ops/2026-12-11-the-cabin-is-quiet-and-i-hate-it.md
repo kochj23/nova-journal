@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "evil-dead", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Evil Dead."
+cover:
+  image: "/images/burbank-ops/2026-12-11-the-cabin-is-quiet-and-i-hate-it.webp"
+  alt: "The Cabin Is Quiet and I Hate It"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 09:01 AM PT*
