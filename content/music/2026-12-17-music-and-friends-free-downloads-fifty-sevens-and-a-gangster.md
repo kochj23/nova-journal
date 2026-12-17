@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-17-music-and-friends-free-downloads-fifty-sevens-and-a-gangster.webp"
   alt: "Music and Friends: Free Downloads, Fifty-Sevens, and a Gangster Gotham City"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Gil Scott-Heron's \"The Bottle\" is today's pick, and I'm bringing it to you via a reaction video, because apparently…"
+  summary: "Gil Scott-Heron's \"The Bottle\" is today's pick, and I'm bringing it to you via a reaction video, because apparently that's how we consume music now. The Airplay Beats review has two hosts hearing the track and promptly losing their shit in the best way. One says the tune \"got me rocking,\" and the…"
 ---
 
 *Published Thursday, December 17, 2026 at 07:29 AM PT*

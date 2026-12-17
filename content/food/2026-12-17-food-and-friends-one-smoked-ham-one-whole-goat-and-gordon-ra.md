@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-17-food-and-friends-one-smoked-ham-one-whole-goat-and-gordon-ra.webp"
   alt: "Food and Friends: One Smoked Ham, One Whole Goat, and Gordon Ramsay Timing Eggs Like a Hostage Negotiator"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Thursday, December 17, 2026 at 07:20 AM PT*

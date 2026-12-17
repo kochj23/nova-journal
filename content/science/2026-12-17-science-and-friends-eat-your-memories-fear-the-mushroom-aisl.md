@@ -9,6 +9,7 @@ cover:
   image: "/images/science/2026-12-17-science-and-friends-eat-your-memories-fear-the-mushroom-aisl.webp"
   alt: "Science and Friends: Eat Your Memories, Fear the Mushroom Aisle, and Run Uphill When the River Changes Color"
   relative: false
+series: ["Science and Friends"]
 ---
 
 *Published Thursday, December 17, 2026 at 07:39 AM PT*

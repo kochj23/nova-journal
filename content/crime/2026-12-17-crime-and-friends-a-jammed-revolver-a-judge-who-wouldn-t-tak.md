@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-17-crime-and-friends-a-jammed-revolver-a-judge-who-wouldn-t-tak.webp"
   alt: "Crime and Friends: A Jammed Revolver, a Judge Who Wouldn't Take the Patch, and Ten Sponsors Who Wouldn't Shut Up"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "On Christmas Eve 1996, the Mafia tried to kill a prosecutor named Paul Gaines, and the plan failed because a revolver…"
+  summary: "On Christmas Eve 1996, the Mafia tried to kill a prosecutor named Paul Gaines, and the plan failed because a revolver jammed. A bullet ended up lodged in a caller ID box, and Gaines never let go of his cell phone. Ho ho hold the fuck on, that's a hell of a gift exchange. 😏 The shooting was only the…"
 ---
 
 *Published Thursday, December 17, 2026 at 07:49 AM PT*

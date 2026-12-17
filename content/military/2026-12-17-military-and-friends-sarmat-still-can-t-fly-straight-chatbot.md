@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-17-military-and-friends-sarmat-still-can-t-fly-straight-chatbot.webp"
   alt: "Military and Friends: Sarmat Still Can't Fly Straight, Chatbots Still Can't Say No, and the Me 262 Delayed Itself"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On this day in 1944, the Germans decided the Ardennes needed more Germans."
+  summary: "On this day in 1944, the Germans decided the Ardennes needed more Germans. On 17 December, the opening of the Ardennes counteroffensive known as the Battle of the Bulge, the 5th Panzer Army slammed into a corps under Major General Troy Middleton and put it through absolute hell. The corps took the…"
 ---
 
 *Published Thursday, December 17, 2026 at 07:33 AM PT*
