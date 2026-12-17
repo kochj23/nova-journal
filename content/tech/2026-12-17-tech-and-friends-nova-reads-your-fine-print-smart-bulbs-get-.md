@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-17-tech-and-friends-nova-reads-your-fine-print-smart-bulbs-get-.webp"
   alt: "Tech and Friends: Nova Reads Your Fine Print: Smart Bulbs Get Pwned, LG Gets Sued by Its Own Reputation, and a Lisa Boots Linux"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "Quansheng UV-K1"
+  summary: "Quansheng UV-K1 The Ham Radio Crash Course video \"Unleash the Quansheng UV-K1 With This Cracked Firmware\" has the pitch in one line: the radio is \"like $40,\" while the Icom 705 and Yaesu FTX are in a whole different tax bracket. Ham Radio Crash Course says that with the custom firmware you can make…"
 ---
 
 *Published Thursday, December 17, 2026 at 07:14 AM PT*

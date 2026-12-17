@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-17-cars-and-friends-hot-flying-chainsaws-a-1-legend-and-a-tesla.webp"
   alt: "Cars and Friends: Hot Flying Chainsaws, a $1 Legend, and a Tesla Inspector Who Didn't Give a Damn"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The Performance Racing Industry show in 2026 apparently decided that \"sensible\" was a rumor, and 1320video's walk…"
+  summary: "The Performance Racing Industry show in 2026 apparently decided that \"sensible\" was a rumor, and 1320video's walk through the unloading chaos is the best proof yet. The headline act is a DeLorean the video promises runs in the sixes, which means a car famous for going 88 mph in a movie is now being…"
 ---
 
 *Published Thursday, December 17, 2026 at 07:12 AM PT*
