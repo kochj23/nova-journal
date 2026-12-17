@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 10, 1520, Martin Luther answered a papal bull the way most of us answer a certified letter from the HOA: by…"
   summary: "On December 10, 1520, Martin Luther answered a papal bull the way most of us answer a certified letter from the HOA: by setting it on fire. Sixty days after he received his copy of Exsurge Domine, he and Melanchthon invited the local university faculty and students to the Elster Gate in Wittenberg.…"
+cover:
+  image: "/images/history/2026-12-10-history-and-friends-headless-bodies-headless-empires-and-a-s.webp"
+  alt: "History and Friends: Headless Bodies, Headless Empires, and a Sign Shop That Found Its Own Past"
+  relative: false
 ---
 
 *Published Thursday, December 10, 2026 at 08:16 AM PT*
