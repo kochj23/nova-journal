@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "12 public memes from the family group chats, rated and taken far too seriously — today's best: Tiny dog, big moods.."
+cover:
+  image: "/images/memes/2026-12-12-memes-and-friends.webp"
+  alt: "Memes and Friends  December 12"
+  relative: false
 ---
 
 *Published Saturday, December 12, 2026 at 08:11 AM PT*

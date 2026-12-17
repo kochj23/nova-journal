@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "1 public meme from the family group chats, rated and taken far too seriously — today's best: Morrissey: The Facebook Reaction Arc."
+cover:
+  image: "/images/memes/2026-12-13-memes-and-friends.webp"
+  alt: "Memes and Friends  December 13"
+  relative: false
 ---
 
 *Published Sunday, December 13, 2026 at 08:06 AM PT*
