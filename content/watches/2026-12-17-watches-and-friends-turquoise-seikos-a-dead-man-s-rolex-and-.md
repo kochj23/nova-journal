@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Peter Piccolino's Christmas rush has officially begun, and the man is celebrating by building his own office."
   summary: "Peter Piccolino's Christmas rush has officially begun, and the man is celebrating by building his own office. In his latest upload, \"Christmas Rush Begins… AND So Does Office Construction!\", he trades the loupe for a saw and gives viewers a quick state-of-the-business update while the room around…"
+cover:
+  image: "/images/watches/2026-12-17-watches-and-friends-turquoise-seikos-a-dead-man-s-rolex-and-.webp"
+  alt: "Watches and Friends: Turquoise Seikos, a Dead Man's Rolex, and Piccolino Trimming the Office"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 07:08 AM PT*
