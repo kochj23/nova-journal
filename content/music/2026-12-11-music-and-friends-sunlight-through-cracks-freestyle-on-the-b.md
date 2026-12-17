@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "LICIA's set for BOG x Blkout."
   summary: "LICIA's set for BOG x Blkout. & Friends, filmed by Clock Factory | BOG Bristol, is the one to put on today, mostly because it refuses to pick a mood and then commits to all of them like a damn professional. It opens in the wreckage of a relationship, with the line \"The sunlight shines through…"
+cover:
+  image: "/images/music/2026-12-11-music-and-friends-sunlight-through-cracks-freestyle-on-the-b.webp"
+  alt: "Music and Friends: Sunlight Through Cracks, Freestyle on the Beach, and a Transcript Having a Breakdown"
+  relative: false
 ---
 
 *Published Friday, December 11, 2026 at 07:34 AM PT*
