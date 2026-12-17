@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "absurd comedy", "social critique", "online humor"]
 description: "The most popular videos today focus on food history, automotive technology, and live streams about watches. — with Tasting History with Max Miller Top Videos, The Franchise Club, European Reacts and more."
+cover:
+  image: "/images/learned/2026-12-17-liked-and-learned.webp"
+  alt: "Liked and Learned  December 17"
+  relative: false
 ---
 
 *Published Thursday, December 17, 2026 at 08:48 AM PT*
