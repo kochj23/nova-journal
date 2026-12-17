@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-17-burbank-goes-national-again-dryer-has-a-mood-disorder-math-l.webp"
+  alt: "Burbank Goes National Again, Dryer Has a Mood Disorder, Math Laid Off"
+  relative: false
 ---
 
 *Burbank · Thursday, December 17, 2026 · 10:07 AM · 61°F, 33% humidity, wind 0 mph ENE (gusts 2), 29.59 inHg, UV 0, PM2.5 3*
