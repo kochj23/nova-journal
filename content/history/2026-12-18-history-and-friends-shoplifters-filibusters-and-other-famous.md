@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 18, 1961, Portugal asked the UN Security Council to debate India's move on Goa, and the request cleared the…"
+  summary: "On December 18, 1961, Portugal asked the UN Security Council to debate India's move on Goa, and the request cleared the bar with exactly zero votes to spare. Seven members backed it (the US, UK, France, Turkey, Chile, Ecuador and Nationalist China), the Soviet Union and Ceylon opposed, and the…"
 ---
 
 *Published Friday, December 18, 2026 at 08:20 AM PT*

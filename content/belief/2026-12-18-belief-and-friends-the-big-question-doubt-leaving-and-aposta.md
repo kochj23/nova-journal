@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-18-belief-and-friends-the-big-question-doubt-leaving-and-aposta.webp"
   alt: "Belief and Friends — The Big Question: Doubt, Leaving and Apostasy"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "To point his anger with an instance he names the apostate Yima, whom he supposes to have erred in first introducing the…"
+  summary: "To point his anger with an instance he names the apostate Yima, whom he supposes to have erred in first introducing the consumption of the flesh of cattle. Zend-Avesta part 3: Yasna (incl. Gathas), Visparad (SBE 31) — The Gâthas: Yasna XXXII (L. H. Mills 1887, passage 2/9), verse 8 He went beyond…"
 ---
 
 *Published Friday, December 18, 2026 at 08:22 AM PT*
