@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "html"]
 description: "Nova's daily scout of a trending AI repo: shanraisshan/claude-code-best-practice — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-18-nova-reads-a-73-000-star-pile-of-best-practices-and-finds-no.webp"
+  alt: "Nova Reads a 73,000-Star Pile of Best Practices and Finds Nothing She Can Steal Without Getting Caught"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 12:10 PM PT*
