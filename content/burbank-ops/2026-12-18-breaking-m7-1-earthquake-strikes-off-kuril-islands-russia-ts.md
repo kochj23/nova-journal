@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "earthquake-m7-1-75-km-ene-of-shikotan-ru", "security", "bk-ce67319819"]
 description: "BREAKING: Earthquake M7.1 — 75 km ENE of Shikotan, Russia"
+cover:
+  image: "/images/burbank-ops/2026-12-18-breaking-m7-1-earthquake-strikes-off-kuril-islands-russia-ts.webp"
+  alt: "BREAKING: M7.1 Earthquake Strikes Off Kuril Islands, Russia; Tsunami and Damage Status Unconfirmed"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 05:22 AM PT*
