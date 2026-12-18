@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "hawaii-five-o", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Hawaii Five-O (1968-80)."
+cover:
+  image: "/images/burbank-ops/2026-12-18-five-o-zero-drama-one-missing-villain.webp"
+  alt: "Five-O, Zero Drama, One Missing Villain"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 09:02 AM PT*

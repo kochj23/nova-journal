@@ -10,6 +10,10 @@ top_block:
   kind: "🕯️ The Rabbit Hole of the Day"
   title: "Everyone pictures the Holy Grail as a cup, and the oldest big-name version of it says \"fuck your cup.\" In Wolfram von…"
   summary: "Everyone pictures the Holy Grail as a cup, and the oldest big-name version of it says \"fuck your cup.\" In Wolfram von Eschenbach's medieval poem, the grail is a stone. A holy, mysterious, apparently inscribed stone, which is a hell of a thing to have spent centuries rewriting into stemware. What's…"
+cover:
+  image: "/images/mystery/2026-12-18-mystery-and-friends-mud-meteorites-and-a-book-that-lies-abou.webp"
+  alt: "Mystery and Friends: Mud, Meteorites, and a Book That Lies About Its Own Printing"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 10:13 AM PT*
