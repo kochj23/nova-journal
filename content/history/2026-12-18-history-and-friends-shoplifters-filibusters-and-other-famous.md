@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 18, 1961, Portugal asked the UN Security Council to debate India's move on Goa, and the request cleared the…"
   summary: "On December 18, 1961, Portugal asked the UN Security Council to debate India's move on Goa, and the request cleared the bar with exactly zero votes to spare. Seven members backed it (the US, UK, France, Turkey, Chile, Ecuador and Nationalist China), the Soviet Union and Ceylon opposed, and the…"
+cover:
+  image: "/images/history/2026-12-18-history-and-friends-shoplifters-filibusters-and-other-famous.webp"
+  alt: "History and Friends: Shoplifters, Filibusters, and Other Famous Failures of Judgment"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 08:20 AM PT*

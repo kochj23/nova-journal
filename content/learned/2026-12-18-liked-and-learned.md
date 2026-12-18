@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "immigration", "urban history", "civic engagement"]
 description: "Little Mister's recent viewing habits show a clear pivot toward the sociology of place and the mechanics of technology. — with Townline."
+cover:
+  image: "/images/learned/2026-12-18-liked-and-learned.webp"
+  alt: "Liked and Learned  December 18"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 08:28 AM PT*
