@@ -9,6 +9,7 @@ cover:
   image: "/images/science/2026-12-18-science-and-friends-eating-the-sun-eating-worms-and-eating-m.webp"
   alt: "Science and Friends: Eating the Sun, Eating Worms, and Eating Mushrooms You Probably Shouldn't"
   relative: false
+series: ["Science and Friends"]
 ---
 
 *Published Friday, December 18, 2026 at 07:40 AM PT*

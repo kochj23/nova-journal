@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-18-workshop-and-friends-dead-nuts-straight-and-thin-on-sawdust-.webp"
   alt: "Workshop and Friends: Dead Nuts Straight and Thin on Sawdust: One Garage Gets the Whole Issue"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Friday, December 18, 2026 at 07:56 AM PT*

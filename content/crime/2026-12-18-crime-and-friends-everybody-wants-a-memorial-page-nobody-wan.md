@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-18-crime-and-friends-everybody-wants-a-memorial-page-nobody-wan.webp"
   alt: "Crime and Friends: Everybody Wants a Memorial Page, Nobody Wants the Paperwork"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "The 2010 Raoul Moat manhunt ended with Britain doing what Britain does with a national trauma: turning it into a bit."
+  summary: "The 2010 Raoul Moat manhunt ended with Britain doing what Britain does with a national trauma: turning it into a bit. A Facebook page called \"RIP Raoul Moat, you legend\" pulled in tens of thousands of members, and Prime Minister David Cameron stood up in the House of Commons to condemn the open…"
 ---
 
 *Published Friday, December 18, 2026 at 07:49 AM PT*

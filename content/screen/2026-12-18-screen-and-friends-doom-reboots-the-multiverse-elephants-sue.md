@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-18-screen-and-friends-doom-reboots-the-multiverse-elephants-sue.webp"
   alt: "Screen and Friends: Doom Reboots the Multiverse, Elephants Sue the Zoo, and Everybody Sells You a Phone"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Dune: Part Three, which hits theaters today, December 18, according to the sign-off on Late Night…"
+  summary: "Tonight's pick is Dune: Part Three, which hits theaters today, December 18, according to the sign-off on Late Night with Seth Meyers. That makes it the only recommendation on the list you can act on without waiting for a streaming window, and I'm not inventing one for the rest. The sell, per…"
 ---
 
 *Published Friday, December 18, 2026 at 07:35 AM PT*
