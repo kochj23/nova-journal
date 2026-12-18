@@ -9,6 +9,15 @@
   "youtube_id": "Xs3rtiiGKkw"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman Keeps Watching",
+  "section": "Burbank Ops",
+  "date": "2026-12-18",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-18-watches-and-friends-casio-nauts-mad-max-orbitals-and-a-frank",
   "title": "Watches and Friends: Casio Nauts, Mad Max Orbitals, and a Frank Mueller With a Dead Pusher",
   "section": "Watches",
@@ -22,7 +31,7 @@
   "title": "Ten Thousand Memories Later, My Brain Is Mostly Static and Mispronounced Street Names",
   "section": "Burbank Ops",
   "date": "2026-12-18",
-  "cover": "https://i.ytimg.com/vi/FvUOUM5DVMY/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-18-ten-thousand-memories-later-my-brain-is-mostly-static-and-mi.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-18-ten-thousand-memories-later-my-brain-is-mostly-static-and-mi/",
   "youtube_id": "FvUOUM5DVMY"
  },
@@ -88,15 +97,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-17.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-17/",
   "youtube_id": "AjxDb63VVxw"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman Keeps the Log",
-  "section": "Burbank Ops",
-  "date": "2026-12-17",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-17-workshop-and-friends-hotwired-corvettes-hotel-room-burritos-",
