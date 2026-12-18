@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-18-prove-you-re-hendrik-the-archieverse-runs-on-roll-call.webp"
   alt: "Prove You're Hendrik: The Archieverse Runs on Roll Call"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Friday, December 18, 2026 at 06:09 AM PT*
