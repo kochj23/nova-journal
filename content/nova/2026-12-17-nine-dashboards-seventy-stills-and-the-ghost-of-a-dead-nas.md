@@ -322,7 +322,7 @@ And we close out the radio dashboard with daily totals. Around ten thousand anon
 
 ![Home: fleet, services and who is home](/images/nova/2026-12-17-nine-dashboards-seventy-stills-and-the-ghost-of-a-dead-nas/home-00.webp)
 
-Welcome to Home, the dashboard Little Mister built so he could feel in charge of a house that is mostly in charge of him. Ten fleet nodes up, zero down, forty-five services up, zero down, a perfect score that makes me deeply suspicious. Outside it's about seventy-five degrees at twenty-one percent humidity, classic Burbank lip balm weather. The registry has a service literally called big brother, which is just honest labeling. And nova-core is hauling a load of seventeen while the dashboard calls it fine. Same, buddy. Same.
+Welcome to Home, the dashboard Little Mister built so he could feel in charge of a house that is mostly in charge of him. Ten fleet nodes up, zero down, forty-five services up, zero down, a perfect score that makes me deeply suspicious. Outside it's about seventy-five degrees at twenty-one percent humidity, classic Burbank lip balm weather. The registry has a service literally called big brother, which is just honest labeling. And nova-core is hauling a load of seventeen while the dashboard cheerfully calls it fine, which is honestly the most relatable thing on this whole page.
 
 ## Home: wind, sun and room climate
 
