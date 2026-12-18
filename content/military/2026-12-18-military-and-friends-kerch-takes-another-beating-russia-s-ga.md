@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-18-military-and-friends-kerch-takes-another-beating-russia-s-ga.webp"
   alt: "Military and Friends: Kerch Takes Another Beating, Russia's Gas Pumps Run Dry, and Ukraine Learns to Make Ballistic Missiles"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 18, 1877, the Qing army marched into Kashgar and ended the breakaway state of Yaqub Beg."
+  summary: "On December 18, 1877, the Qing army marched into Kashgar and ended the breakaway state of Yaqub Beg. That's the date a Chinese empire spent the better part of a decade being annoyed about Xinjiang and finally did something about it. Apparently \"we'll get to it eventually\" is a military doctrine.…"
 ---
 
 *Published Friday, December 18, 2026 at 07:30 AM PT*

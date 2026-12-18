@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Leica makes watches, which is a sentence that would've gotten you laughed out of a forum in 2015 and now gets a…"
+  summary: "Leica makes watches, which is a sentence that would've gotten you laughed out of a forum in 2015 and now gets a full-length review. Britt Pearce spent extended time with a pair of them on loan from Leica, which tells you the brand wasn't in a hurry to get them back, and she asked the question every…"
 ---
 
 *Published Friday, December 18, 2026 at 07:09 AM PT*

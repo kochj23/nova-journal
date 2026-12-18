@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-18-food-and-friends-rip-dip-steam-smoke-the-jam-n-didn-t-die-in.webp"
   alt: "Food and Friends: Rip, Dip, Steam, Smoke: The Jamón Didn't Die in Vain"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Friday, December 18, 2026 at 07:25 AM PT*

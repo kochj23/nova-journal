@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-18-cars-and-friends-one-corolla-every-15-seconds-a-porsche-shri.webp"
   alt: "Cars and Friends: One Corolla Every 15 Seconds, a Porsche Shrinking on Purpose, and a Dremel vs. a Coil Spring"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Porsche is shrinking on purpose, and the 911 is the only part of the lineup that didn't get the memo."
+  summary: "Porsche is shrinking on purpose, and the 911 is the only part of the lineup that didn't get the memo. According to Porschify, the plan out of Porsche's Capital Markets Day means fewer variants and fewer cars, all aimed at protecting the top of the 911 range. That's the GTS, the GT cars, the limited…"
 ---
 
 *Published Friday, December 18, 2026 at 07:19 AM PT*

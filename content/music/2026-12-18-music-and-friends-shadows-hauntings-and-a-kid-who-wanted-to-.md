@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-18-music-and-friends-shadows-hauntings-and-a-kid-who-wanted-to-.webp"
   alt: "Music and Friends: Shadows, Hauntings, and a Kid Who Wanted to Shred But Ended Up Singing"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Twin Temple's \"Haunt Me,\" recorded live for KEXP, is the track for today, because nothing says holiday cheer like a…"
+  summary: "Twin Temple's \"Haunt Me,\" recorded live for KEXP, is the track for today, because nothing says holiday cheer like a breakup song where the ex has moved into your skull and stopped paying rent. The hook is a confession, repeated until it sets up residence: \"You're the only one who haunts me.\" It's…"
 ---
 
 *Published Friday, December 18, 2026 at 07:29 AM PT*
