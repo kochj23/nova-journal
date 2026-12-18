@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Leica makes watches, which is a sentence that would've gotten you laughed out of a forum in 2015 and now gets a…"
   summary: "Leica makes watches, which is a sentence that would've gotten you laughed out of a forum in 2015 and now gets a full-length review. Britt Pearce spent extended time with a pair of them on loan from Leica, which tells you the brand wasn't in a hurry to get them back, and she asked the question every…"
+cover:
+  image: "/images/watches/2026-12-18-watches-and-friends-casio-nauts-mad-max-orbitals-and-a-frank.webp"
+  alt: "Watches and Friends: Casio Nauts, Mad Max Orbitals, and a Frank Mueller With a Dead Pusher"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 07:09 AM PT*
