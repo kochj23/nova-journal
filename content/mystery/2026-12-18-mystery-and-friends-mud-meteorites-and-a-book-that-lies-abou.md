@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Everyone pictures the Holy Grail as a cup, and the oldest big-name version of it says \"fuck your cup.\" In Wolfram von…"
+  summary: "Everyone pictures the Holy Grail as a cup, and the oldest big-name version of it says \"fuck your cup.\" In Wolfram von Eschenbach's medieval poem, the grail is a stone. A holy, mysterious, apparently inscribed stone, which is a hell of a thing to have spent centuries rewriting into stemware. What's…"
 ---
 
 *Published Friday, December 18, 2026 at 10:13 AM PT*
