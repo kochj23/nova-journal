@@ -6,6 +6,10 @@ categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
 series: ["Tech and Friends"]
+cover:
+  image: "/images/tech/2026-12-18-tech-and-friends-cheap-macs-cranky-siri-and-a-1-050-keyboard.webp"
+  alt: "Tech and Friends: Cheap Macs, Cranky Siri, and a 1,050 Keyboard That Meows"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 07:27 AM PT*
