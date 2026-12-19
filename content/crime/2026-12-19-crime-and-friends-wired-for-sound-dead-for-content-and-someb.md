@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-19-crime-and-friends-wired-for-sound-dead-for-content-and-someb.webp"
   alt: "Crime and Friends: Wired for Sound, Dead for Content, and Somebody Please Buy This Man's Steak"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Anthony Russo ran the Jersey Shore for the Genovese family, and he'd learned the oldest rule of the job: a driver hears…"
+  summary: "Anthony Russo ran the Jersey Shore for the Genovese family, and he'd learned the oldest rule of the job: a driver hears everything and is supposed to forget it. Then, according to Street Files, he handed that same job to a friend he'd met in prison. Brilliant. That's like hiring a fox as your…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:51 AM PT*

@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-19-workshop-and-friends-bulk-beans-dead-alternators-and-a-pop-u.webp"
   alt: "Workshop and Friends: Bulk Beans, Dead Alternators, and a Pop-Up Headlight Comeback Nobody Asked For"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Saturday, December 19, 2026 at 07:54 AM PT*

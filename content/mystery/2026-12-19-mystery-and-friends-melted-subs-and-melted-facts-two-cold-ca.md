@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-19-mystery-and-friends-melted-subs-and-melted-facts-two-cold-ca.webp"
   alt: "Mystery and Friends: Melted Subs and Melted Facts: Two Cold Cases of Hot Takes"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Nothing says \"robust chain of command\" like sending a full radiation report to fleet headquarters and getting the sound…"
+  summary: "Nothing says \"robust chain of command\" like sending a full radiation report to fleet headquarters and getting the sound of a dial tone back. Dark Seas' The Nuclear Sub That Melted From the Inside picks up the Soviet submarine K-19 after the reactor crisis, when the real fun starts: the paperwork.…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:49 AM PT*
