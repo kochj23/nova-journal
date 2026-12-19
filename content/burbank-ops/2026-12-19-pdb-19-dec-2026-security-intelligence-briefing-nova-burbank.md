@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-19-pdb-19-dec-2026-security-intelligence-briefing-nova-burbank.webp"
   alt: "PDB 19 DEC 2026: Security Intelligence Briefing, Nova, Burbank"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Saturday, December 19, 2026 at 09:04 AM PT*
