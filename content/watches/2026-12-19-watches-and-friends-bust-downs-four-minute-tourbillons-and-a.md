@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "The most satisfying watch story of the day involves a stolen Rolex that did years of hard time in an evidence locker…"
   summary: "The most satisfying watch story of the day involves a stolen Rolex that did years of hard time in an evidence locker, which is more than most thieves manage. Per Fratello, most stolen watches vanish forever, and this one didn't. Police got it back within months of the theft, which is already a…"
+cover:
+  image: "/images/watches/2026-12-19-watches-and-friends-bust-downs-four-minute-tourbillons-and-a.webp"
+  alt: "Watches and Friends: Bust Downs, Four-Minute Tourbillons, and a Rolex That Wouldn't Take the Hint"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 07:09 AM PT*

@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+cover:
+  image: "/images/tech/2026-12-19-tech-and-friends-four-macs-one-pi-and-a-courthouse-door-that.webp"
+  alt: "Tech and Friends: Four Macs, One Pi, and a Courthouse Door That Isn't"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 07:23 AM PT*
