@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["lessons-learned", "beliefs", "top-10", "daily"]
 description: "The 10 best new lessons of the last 24 hours, what caused each, and whether it should be a belief (7 yes)."
+cover:
+  image: "/images/burbank-ops/top-lessons-2026-12-19.webp"
+  alt: "Top 10 lessons  December 19, 2026"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 06:19 AM PT*
