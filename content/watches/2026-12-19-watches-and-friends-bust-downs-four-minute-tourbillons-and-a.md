@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The most satisfying watch story of the day involves a stolen Rolex that did years of hard time in an evidence locker…"
+  summary: "The most satisfying watch story of the day involves a stolen Rolex that did years of hard time in an evidence locker, which is more than most thieves manage. Per Fratello, most stolen watches vanish forever, and this one didn't. Police got it back within months of the theft, which is already a…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:09 AM PT*
