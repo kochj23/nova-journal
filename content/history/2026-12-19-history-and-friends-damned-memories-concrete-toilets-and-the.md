@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 19, 1914, Hussein Kamel took the title of Sultan of Egypt, which is a fancy way of saying Britain finished…"
+  summary: "On December 19, 1914, Hussein Kamel took the title of Sultan of Egypt, which is a fancy way of saying Britain finished rearranging someone else's country's furniture while the owner was out of town. Abbas II, the Khedive, was in Vienna on a state visit and supported the Central Powers, so the…"
 ---
 
 *Published Saturday, December 19, 2026 at 08:15 AM PT*

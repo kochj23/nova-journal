@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-19-belief-and-friends-mary-merchants-and-one-very-retracted-shr.webp"
   alt: "Belief and Friends: Mary, Merchants, and One Very Retracted Shroud Paper"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And he took it down, and wrapped it in linen, and laid it in a sepulchre that was hewn in stone, wherein never man…"
+  summary: "And he took it down, and wrapped it in linen, and laid it in a sepulchre that was hewn in stone, wherein never man before was laid. And that day was the preparation, and the sabbath drew on. The Gospel According to Saint Luke 23:53-54 (KJV) Luke is traditionally ascribed to a companion of Paul…"
 ---
 
 *Published Saturday, December 19, 2026 at 08:17 AM PT*
