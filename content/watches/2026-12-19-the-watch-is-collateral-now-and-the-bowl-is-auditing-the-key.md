@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-19-the-watch-is-collateral-now-and-the-bowl-is-auditing-the-key.webp"
+  alt: "The Watch Is Collateral Now, and the Bowl Is Auditing the Keys"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 06:08 AM PT*
