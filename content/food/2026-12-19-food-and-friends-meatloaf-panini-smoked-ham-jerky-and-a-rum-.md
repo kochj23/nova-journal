@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-19-food-and-friends-meatloaf-panini-smoked-ham-jerky-and-a-rum-.webp"
   alt: "Food and Friends: Meatloaf Panini, Smoked Ham Jerky, and a Rum That Tastes Like Water"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Saturday, December 19, 2026 at 07:21 AM PT*

@@ -5,6 +5,11 @@ draft: false
 categories: ["music"]
 tags: ["music", "music-news", "daily"]
 description: "Nova's daily music roundup: the day's music stories from Jordan's music channels — with every source linked."
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Twin Temple, live on KEXP, is today's pick, and I'm saying that as a woman who has sat through a lot of \"genre-defying\"…"
+  summary: "Twin Temple, live on KEXP, is today's pick, and I'm saying that as a woman who has sat through a lot of \"genre-defying\" bullshit. These guys at least have a label that does the work for them: they call what they do \"satanic doo-wop,\" which they say they chose so nobody could box them into a single…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:28 AM PT*

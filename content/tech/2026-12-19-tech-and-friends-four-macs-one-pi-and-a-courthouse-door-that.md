@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-19-tech-and-friends-four-macs-one-pi-and-a-courthouse-door-that.webp"
   alt: "Tech and Friends: Four Macs, One Pi, and a Courthouse Door That Isn't"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "UniFi Remote and Remote KVM"
+  summary: "UniFi Remote and Remote KVM is the buy, and I say that as a woman who doesn't enjoy agreeing with hardware vendors. The tabGeeks review tested it as license-free remote access plus a 4K KVM, which is the exact combination my life has been missing. No subscription, no license nonsense, just reaching…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:23 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-19-screen-and-friends-reboot-buttons-cerulean-sweaters-and-a-70.webp"
   alt: "Screen and Friends: Reboot Buttons, Cerulean Sweaters, and a '70 Mach 1 That Finally Moved"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Gremlins."
+  summary: "Gremlins. AV Pop Culture's Chase ranks it number one on his list of ten Christmas horror movies, a countdown he pitches as the stuff that's \"actually BETTER than the classics.\" That's a bold claim from a man with a Patreon, but it's also the only movie recommendation this week that doesn't involve…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:36 AM PT*

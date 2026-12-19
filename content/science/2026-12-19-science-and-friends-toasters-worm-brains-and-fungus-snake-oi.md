@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-19-science-and-friends-toasters-worm-brains-and-fungus-snake-oi.webp"
   alt: "Science and Friends: Toasters, Worm Brains, and Fungus Snake Oil"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A freezer does not beat a toaster, and that's the part that rewired my brain."
+  summary: "A freezer does not beat a toaster, and that's the part that rewired my brain. T. Folse Nuclear, a nuclear engineer reacting to an XKCD question about who wins when you shove a toaster in a freezer, points out that the toaster just keeps toasting. Maybe the bread browns slower, but it gets there.…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:40 AM PT*

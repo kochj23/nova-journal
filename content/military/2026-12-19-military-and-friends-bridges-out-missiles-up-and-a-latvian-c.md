@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-19-military-and-friends-bridges-out-missiles-up-and-a-latvian-c.webp"
   alt: "Military and Friends: Bridges Out, Missiles Up, and a Latvian Carbine That Never Got the Memo"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 19, 1915, German forces carried out their first combined chlorine-phosgene gas attack, against British…"
+  summary: "On December 19, 1915, German forces carried out their first combined chlorine-phosgene gas attack, against British troops at Wieltje, near Ypres, Belgium. Cylinders released 88 tons of gas, causing 1,069 casualties and 69 deaths, according to Nova's history library's entry on Chemical weapons in…"
 ---
 
 *Published Saturday, December 19, 2026 at 07:30 AM PT*
