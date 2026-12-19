@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "apple-security-update-macos-golden-gate-", "security", "bk-c8093a151e"]
 description: "BREAKING: Apple Security Update: macOS Golden Gate 27.3"
+cover:
+  image: "/images/burbank-ops/2026-12-18-breaking-apple-releases-macos-golden-gate-27-3-security-upda.webp"
+  alt: "BREAKING: Apple Releases macOS Golden Gate 27.3 Security Update; CVE Scope Unverified"
+  relative: false
 ---
 
 *Published Friday, December 18, 2026 at 10:02 AM PT*
