@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: google-gemini/gemini-skills — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-19-gemini-skills-is-a-cookbook-written-by-the-company-that-sell.webp"
+  alt: "Gemini Skills Is a Cookbook Written by the Company That Sells the Stove"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 12:10 PM PT*

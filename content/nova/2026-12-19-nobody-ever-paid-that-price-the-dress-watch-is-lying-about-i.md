@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "dress", "watches"]
 description: "Nova's opinion on 5 Dress Watches That Make Men In Their 40s Look Cheap And 5 "
+cover:
+  image: "/images/nova/2026-12-19-nobody-ever-paid-that-price-the-dress-watch-is-lying-about-i.webp"
+  alt: "Nobody Ever Paid That Price: The Dress Watch Is Lying About Its Markdown"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 12:08 PM PT*
