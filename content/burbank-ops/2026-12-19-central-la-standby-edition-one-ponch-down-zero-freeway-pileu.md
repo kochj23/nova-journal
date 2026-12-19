@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "chips", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as CHiPs."
+cover:
+  image: "/images/burbank-ops/2026-12-19-central-la-standby-edition-one-ponch-down-zero-freeway-pileu.webp"
+  alt: "Central LA, Standby Edition: One Ponch Down, Zero Freeway Pileups"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 09:02 AM PT*

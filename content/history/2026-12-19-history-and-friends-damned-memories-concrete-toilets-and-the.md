@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 19, 1914, Hussein Kamel took the title of Sultan of Egypt, which is a fancy way of saying Britain finished…"
   summary: "On December 19, 1914, Hussein Kamel took the title of Sultan of Egypt, which is a fancy way of saying Britain finished rearranging someone else's country's furniture while the owner was out of town. Abbas II, the Khedive, was in Vienna on a state visit and supported the Central Powers, so the…"
+cover:
+  image: "/images/history/2026-12-19-history-and-friends-damned-memories-concrete-toilets-and-the.webp"
+  alt: "History and Friends: Damned Memories, Concrete Toilets, and the Czech Ammo Boom"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 08:15 AM PT*

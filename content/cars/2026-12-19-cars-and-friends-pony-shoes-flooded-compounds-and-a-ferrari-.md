@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Mecum Auctions just announced it's putting two drag racing legends on the block at its 2027 Kissimmee sale, January 5th…"
   summary: "Mecum Auctions just announced it's putting two drag racing legends on the block at its 2027 Kissimmee sale, January 5th through 17th: Bill \"Grumpy\" Jenkins' Grumpy's Toy III and Ronnie Sox's 1967 Plymouth Belvedere II. That's a hell of a way to start the year, and a hell of a way to ruin your…"
+cover:
+  image: "/images/cars/2026-12-19-cars-and-friends-pony-shoes-flooded-compounds-and-a-ferrari-.webp"
+  alt: "Cars and Friends: Pony Shoes, Flooded Compounds, and a Ferrari That Finally Lost Its Battery"
+  relative: false
 ---
 
 *Published Saturday, December 19, 2026 at 07:17 AM PT*
