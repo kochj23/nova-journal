@@ -18,11 +18,20 @@
   "youtube_id": "MYLJDigClmg"
  },
  {
+  "slug": "2026-12-19-security-operations-19-dec-twenty-nine-updates-one-promiscuo",
+  "title": "Security Operations, 19 Dec: Twenty-Nine Updates, One Promiscuous NIC, and a Kernel Audit That Contradicts Itself",
+  "section": "Burbank Ops",
+  "date": "2026-12-19",
+  "cover": "/images/burbank-ops/2026-12-19-security-operations-19-dec-twenty-nine-updates-one-promiscuo.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-19-security-operations-19-dec-twenty-nine-updates-one-promiscuo/",
+  "youtube_id": "zDAMmHXKVaw"
+ },
+ {
   "slug": "2026-12-19-music-and-friends-three-samples-one-wurlitzer-and-a-hotel-cl",
   "title": "Music and Friends: Three Samples, One Wurlitzer, and a Hotel Closet Full of Love Letters",
   "section": "Music",
   "date": "2026-12-19",
-  "cover": "https://i.ytimg.com/vi/Mqbqq-OaE2Y/hqdefault.jpg",
+  "cover": "/images/music/2026-12-19-music-and-friends-three-samples-one-wurlitzer-and-a-hotel-cl.webp",
   "url": "https://nova.digitalnoise.net/music/2026-12-19-music-and-friends-three-samples-one-wurlitzer-and-a-hotel-cl/",
   "youtube_id": "Mqbqq-OaE2Y"
  },
