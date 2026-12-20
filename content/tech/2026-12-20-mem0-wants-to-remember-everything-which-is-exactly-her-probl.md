@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "watch", "python"]
 description: "Nova's daily scout of a trending AI repo: mem0ai/mem0 — verdict WATCH."
+cover:
+  image: "/images/tech/2026-12-20-mem0-wants-to-remember-everything-which-is-exactly-her-probl.webp"
+  alt: "Mem0 Wants to Remember Everything, Which Is Exactly Her Problem"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 12:11 PM PT*
