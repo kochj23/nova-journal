@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-20-workshop-and-friends-the-sun-went-out-the-brz-died-and-the-g.webp"
   alt: "Workshop and Friends: The Sun Went Out, the BRZ Died, and the G35 Got Wrecked: A Slow Day in the Shop"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Sunday, December 20, 2026 at 07:59 AM PT*

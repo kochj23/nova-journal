@@ -6,6 +6,11 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I…"
+  summary: "And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I had your money. Genesis 43:23 (KJV) Tradition ascribes Genesis to Moses. Most critical scholars see several literary strands woven together over centuries, with the dates still…"
 ---
 
 *Published Sunday, December 20, 2026 at 08:25 AM PT*

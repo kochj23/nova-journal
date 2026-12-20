@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-20-travel-and-friends-a-gallon-of-water-one-dead-radio-and-a-br.webp"
   alt: "Travel and Friends: A Gallon of Water, One Dead Radio, and a Bronx Your Uncle Never Described"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Riverdale, at the northwestern tip of the Bronx, is the part of New York that Peter Santenello walked to at the end of…"
+  summary: "Riverdale, at the northwestern tip of the Bronx, is the part of New York that Peter Santenello walked to at the end of a day that started at the hub, cut through Hunts Point, and stopped off on Arthur Ave. If your mental image of the Bronx is one flavor of grit, Riverdale is the plot twist that…"
 ---
 
 *Published Sunday, December 20, 2026 at 08:00 AM PT*

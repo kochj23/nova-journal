@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 20, 2016, Istanbul opened the Eurasia Tunnel, a 3.4-mile undersea highway tunnel that lets cars go from the…"
+  summary: "On December 20, 2016, Istanbul opened the Eurasia Tunnel, a 3.4-mile undersea highway tunnel that lets cars go from the European side of the city to the Asian side without a boat. It runs between Kazlıçeşme in Europe and Göztepe in Asia, under the Bosporus. Construction began in February 2011, so…"
 ---
 
 *Published Sunday, December 20, 2026 at 08:21 AM PT*
