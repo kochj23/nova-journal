@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "fellowship", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Fellowship of the Ring."
+cover:
+  image: "/images/burbank-ops/2026-12-20-one-does-not-simply-reboot-into-standby.webp"
+  alt: "One Does Not Simply Reboot Into Standby"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 09:02 AM PT*
