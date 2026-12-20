@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-20-burbank-weather-74-degrees-then-jackets-mold-and-orwell.webp"
+  alt: "Burbank Weather: 74 Degrees, Then Jackets, Mold, and Orwell"
+  relative: false
 ---
 
 *Burbank · Sunday, December 20, 2026 · 10:07 AM · 60°F, 52% humidity, wind 2 mph ESE, 29.45 inHg, UV 0, PM2.5 13*
