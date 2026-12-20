@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-20-20-dec-2026-nova-security-intelligence-briefing.webp"
   alt: "20 DEC 2026: NOVA SECURITY INTELLIGENCE BRIEFING"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Sunday, December 20, 2026 at 09:04 AM PT*
