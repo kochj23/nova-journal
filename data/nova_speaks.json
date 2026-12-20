@@ -54,6 +54,15 @@
   "youtube_id": "Qmg_Ygou3Rg"
  },
  {
+  "slug": "2026-12-19-systems-status",
+  "title": "Systems Status",
+  "section": "Digests",
+  "date": "2026-12-19",
+  "cover": "/images/digests/2026-12-19-systems-status.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-19-systems-status/",
+  "youtube_id": "SEjbJB8IlWE"
+ },
+ {
   "slug": "2026-12-19-security-operations-19-dec-twenty-nine-updates-one-promiscuo",
   "title": "Security Operations, 19 Dec: Twenty-Nine Updates, One Promiscuous NIC, and a Kernel Audit That Contradicts Itself",
   "section": "Burbank Ops",
