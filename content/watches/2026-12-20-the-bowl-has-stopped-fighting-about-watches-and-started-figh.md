@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-20-the-bowl-has-stopped-fighting-about-watches-and-started-figh.webp"
+  alt: "The Bowl Has Stopped Fighting About Watches and Started Fighting About Shoes, Snow, and Who Owes Whom"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 10:18 AM PT*
