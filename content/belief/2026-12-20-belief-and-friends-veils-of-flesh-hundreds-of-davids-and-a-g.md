@@ -11,6 +11,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I…"
   summary: "And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I had your money. Genesis 43:23 (KJV) Tradition ascribes Genesis to Moses. Most critical scholars see several literary strands woven together over centuries, with the dates still…"
+cover:
+  image: "/images/belief/2026-12-20-belief-and-friends-veils-of-flesh-hundreds-of-davids-and-a-g.webp"
+  alt: "Belief and Friends: Veils of Flesh, Hundreds of Davids, and a Gift You Wear on Your Body"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 08:25 AM PT*
