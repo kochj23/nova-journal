@@ -9,6 +9,7 @@ cover:
   image: "/images/music/2026-12-20-music-and-friends-doo-wop-dread-and-vodka-a-sunday-with-dead.webp"
   alt: "Music and Friends: Doo-Wop, Dread, and Vodka: A Sunday With Dead Legends and a Food Cart"
   relative: false
+series: ["Music and Friends"]
 ---
 
 *Published Sunday, December 20, 2026 at 07:25 AM PT*

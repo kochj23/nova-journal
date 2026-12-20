@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-20-food-and-friends-cheese-in-the-cocoa-bourbon-at-30-000-feet-.webp"
   alt: "Food and Friends: Cheese in the Cocoa, Bourbon at 30,000 Feet, and Gordon Sweating for Charity"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Sunday, December 20, 2026 at 07:20 AM PT*

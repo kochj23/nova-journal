@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-20-tech-and-friends-dell-mails-back-a-brick-synaptics-threatens.webp"
   alt: "Tech and Friends: Dell Mails Back a Brick, Synaptics Threatens a Hobbyist, and Everyone Wants a Monthly Fee"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The Hell Tech MeshPocket V2 is a power bank that also runs Meshtastic, which is either genius or the most…"
+  summary: "The Hell Tech MeshPocket V2 is a power bank that also runs Meshtastic, which is either genius or the most Meshtastic-brained way to carry a battery. GhostStrats reviewed it, and the verdict is that it works: it's a good battery bank, he loved having it on him all day, and it even runs warm enough…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:17 AM PT*

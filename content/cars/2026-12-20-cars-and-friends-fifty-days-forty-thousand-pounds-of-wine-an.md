@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-20-cars-and-friends-fifty-days-forty-thousand-pounds-of-wine-an.webp"
   alt: "Cars and Friends: Fifty Days, Forty Thousand Pounds of Wine, and One Very Expensive Lamborghini Rotor"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Buick, the brand your grandmother drives to church, has a drunk-driving problem, and a pair of data sets agree on it."
+  summary: "Buick, the brand your grandmother drives to church, has a drunk-driving problem, and a pair of data sets agree on it. Kitty Explains Cars just ran an 11-minute tour of who owns what, and the Buick segment is the one that makes you spill your coffee. On paper, Buick is the saint of the parking lot.…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:09 AM PT*

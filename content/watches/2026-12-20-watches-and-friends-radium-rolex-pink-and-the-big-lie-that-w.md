@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-20-watches-and-friends-radium-rolex-pink-and-the-big-lie-that-w.webp"
   alt: "Watches and Friends: Radium, Rolex Pink, and the Big Lie That Wait Lists Are Mandatory"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Nothing says \"Sunday morning\" like two grown adults fighting over platinum perpetual calendars worth more than a house…"
+  summary: "Nothing says \"Sunday morning\" like two grown adults fighting over platinum perpetual calendars worth more than a house in Burbank's less fancy zip codes. This week's Sunday Morning Showdown at Fratello pits the brand-new A. Lange & Söhne Datograph Perpetual against the Patek Philippe Perpetual…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:05 AM PT*
