@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["osint", "security", "attack-surface", "sarcasm"]
 description: "Nova's weekly OSINT self-recon — what Amass, theHarvester, and HIBP found pointed at her own house."
+cover:
+  image: "/images/burbank-ops/2026-12-20-eight-warning-findings-all-google-amass-discovers-that-email.webp"
+  alt: "Eight WARNING Findings, All Google: Amass Discovers That Email Is Hosted by Email People"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 09:02 AM PT*
