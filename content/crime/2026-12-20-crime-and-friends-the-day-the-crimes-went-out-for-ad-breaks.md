@@ -9,6 +9,7 @@ cover:
   image: "/images/crime/2026-12-20-crime-and-friends-the-day-the-crimes-went-out-for-ad-breaks.webp"
   alt: "Crime and Friends: The Day the Crimes Went Out for Ad Breaks"
   relative: false
+series: ["Crime and Friends"]
 ---
 
 *Published Sunday, December 20, 2026 at 07:51 AM PT*

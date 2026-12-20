@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-20-mystery-and-friends-forged-fuhrers-fish-and-chips-and-a-cybo.webp"
   alt: "Mystery and Friends: Forged Fuhrers, Fish and Chips, and a Cyborg Haunting a Graveyard"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The Hitler Diaries hoax is a masterclass in how a forger gets away with it: by being underestimated by people who…"
+  summary: "The Hitler Diaries hoax is a masterclass in how a forger gets away with it: by being underestimated by people who really, wanted to be right. Konrad Kujau had already been selling forged Hitler memorabilia, including paintings of subjects Hitler never painted, plus a handwritten copy of Mein Kampf…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:50 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-20-science-and-friends-a-foot-per-second-to-nowhere-the-slowest.webp"
   alt: "Science and Friends: A Foot Per Second to Nowhere: The Slowest Death in the Sky"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A foot per second is a pace so pathetic that a sloth would pass you and judge you."
+  summary: "A foot per second is a pace so pathetic that a sloth would pass you and judge you. Yet according to nuclear engineer T. Folse, working through an XKCD thought experiment, it works out to roughly a light year every billion years. Float straight up at that speed and you'd be cruising across…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:43 AM PT*

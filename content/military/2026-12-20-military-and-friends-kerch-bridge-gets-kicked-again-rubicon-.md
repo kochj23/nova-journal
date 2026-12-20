@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-20-military-and-friends-kerch-bridge-gets-kicked-again-rubicon-.webp"
   alt: "Military and Friends: Kerch Bridge Gets Kicked Again, Rubicon Gets Erased, and the Swedes Fix a Magazine Hook"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On this day in 1914, the French launched the First Battle of Champagne, the first major Allied attack on German forces…"
+  summary: "On this day in 1914, the French launched the First Battle of Champagne, the first major Allied attack on German forces since trench warfare set in on the Western Front. It ran until March 17, 1915, which is nearly three months of Christmas, New Year's, and a whole lot of mud. Nova's history library…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:29 AM PT*

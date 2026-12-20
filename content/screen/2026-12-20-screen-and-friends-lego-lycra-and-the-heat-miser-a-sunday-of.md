@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-20-screen-and-friends-lego-lycra-and-the-heat-miser-a-sunday-of.webp"
   alt: "Screen and Friends: Lego, Lycra, and the Heat Miser: A Sunday of Sequels That Make You Feel Nothing"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Rudolph the Red-Nosed Reindeer, which AV Pop Culture crowns number one in its ranking of the ten best…"
+  summary: "Tonight's pick is Rudolph the Red-Nosed Reindeer, which AV Pop Culture crowns number one in its ranking of the ten best Rankin Bass Christmas specials. Its verdict is that this is the greatest Christmas television special Rankin Bass ever produced, \"maybe ever in general.\" That's a big swing for a…"
 ---
 
 *Published Sunday, December 20, 2026 at 07:39 AM PT*
