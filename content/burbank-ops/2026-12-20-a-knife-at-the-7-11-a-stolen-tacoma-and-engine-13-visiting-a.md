@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-20-a-knife-at-the-7-11-a-stolen-tacoma-and-engine-13-visiting-a.webp"
+  alt: "A Knife at the 7-11, a Stolen Tacoma, and Engine 13 Visiting a Fourplex That Had Nothing to Say"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 08:07 AM PT*
