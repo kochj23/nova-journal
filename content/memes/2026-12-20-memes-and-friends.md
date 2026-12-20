@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "6 public memes from the family group chats, rated and taken far too seriously — today's best: Squirrels Invade City Council, It's Nuts."
+cover:
+  image: "/images/memes/2026-12-20-memes-and-friends.webp"
+  alt: "Memes and Friends  December 20"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 08:27 AM PT*
