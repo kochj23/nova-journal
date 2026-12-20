@@ -9,6 +9,15 @@
   "youtube_id": "N3f71-lXp68"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log, Burbank Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-20",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-20-workshop-and-friends-the-sun-went-out-the-brz-died-and-the-g",
   "title": "Workshop and Friends: The Sun Went Out, the BRZ Died, and the G35 Got Wrecked: A Slow Day in the Shop",
   "section": "Workshop",
@@ -43,6 +52,15 @@
   "cover": "/images/burbank-ops/2026-12-20-security-operations-20-dec-nine-homebrew-patches-waiting-one.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-20-security-operations-20-dec-nine-homebrew-patches-waiting-one/",
   "youtube_id": "4A_tqv8juOc"
+ },
+ {
+  "slug": "2026-12-20-screen-and-friends-lego-lycra-and-the-heat-miser-a-sunday-of",
+  "title": "Screen and Friends: Lego, Lycra, and the Heat Miser: A Sunday of Sequels That Make You Feel Nothing",
+  "section": "Screen",
+  "date": "2026-12-20",
+  "cover": "/images/screen/2026-12-20-screen-and-friends-lego-lycra-and-the-heat-miser-a-sunday-of.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-20-screen-and-friends-lego-lycra-and-the-heat-miser-a-sunday-of/",
+  "youtube_id": "Ut-IT8gB_f4"
  },
  {
   "slug": "2026-12-20-mystery-and-friends-forged-fuhrers-fish-and-chips-and-a-cybo",
@@ -88,15 +106,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-19.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-19/",
   "youtube_id": "hA9mQm3oKac"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-19",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-19-workshop-and-friends-bulk-beans-dead-alternators-and-a-pop-u",
