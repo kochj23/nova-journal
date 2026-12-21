@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
 series: ["Workshop and Friends"]
+cover:
+  image: "/images/workshop/2026-12-21-workshop-and-friends-one-channel-one-japanese-coupe-zero-pon.webp"
+  alt: "Workshop and Friends: One Channel, One Japanese Coupe, Zero Ponds"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 08:12 AM PT*
