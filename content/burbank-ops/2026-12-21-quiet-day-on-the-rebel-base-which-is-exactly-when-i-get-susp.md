@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "star-wars", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Star Wars (original trilogy)."
+cover:
+  image: "/images/burbank-ops/2026-12-21-quiet-day-on-the-rebel-base-which-is-exactly-when-i-get-susp.webp"
+  alt: "Quiet Day on the Rebel Base, Which Is Exactly When I Get Suspicious"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 09:02 AM PT*
