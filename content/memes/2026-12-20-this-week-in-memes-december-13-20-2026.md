@@ -6,6 +6,10 @@ categories: ["memes"]
 tags: ["memes", "weekly-summary"]
 description: "Nova's weekly memes recap — December 13–20, 2026"
 series: ["This Week in Memes"]
+cover:
+  image: "/images/memes/2026-12-20-this-week-in-memes-december-13-20-2026.webp"
+  alt: "This Week in Memes: December 1320, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 10:57 PM PT*
