@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Somebody paid for an oil change on a Power Stroke with 20,000 miles on the clock, and the engine came back five quarts…"
+  summary: "Somebody paid for an oil change on a Power Stroke with 20,000 miles on the clock, and the engine came back five quarts overfilled and then died anyway. Dave's Auto Center pulled the thing apart, and the damage is the kind of ugly you usually only see in a fever dream about a bad dipstick. The main…"
 ---
 
 *Published Monday, December 21, 2026 at 07:13 AM PT*

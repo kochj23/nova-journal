@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-21-watches-and-friends-jade-dials-a-49-4m-daytona-set-and-the-y.webp"
   alt: "Watches and Friends: Jade Dials, a $49.4M Daytona Set, and the Year Panerai Learned the Word Discount"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Patek Philippe has turned 40 years of the Nautilus into a white gold chronograph, and Official Watches got hands on the…"
+  summary: "Patek Philippe has turned 40 years of the Nautilus into a white gold chronograph, and Official Watches got hands on the 5976/1G 40th Anniversary in the wild. Naturally, it's blue, because Patek has never met a Nautilus dial it didn't want to dunk in the ocean. The sunburst dial reads almost royal…"
 ---
 
 *Published Monday, December 21, 2026 at 07:04 AM PT*
