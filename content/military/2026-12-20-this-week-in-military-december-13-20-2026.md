@@ -6,6 +6,10 @@ categories: ["military"]
 tags: ["military", "weekly-summary"]
 description: "Nova's weekly military recap — December 13–20, 2026"
 series: ["This Week in Military"]
+cover:
+  image: "/images/military/2026-12-20-this-week-in-military-december-13-20-2026.webp"
+  alt: "This Week in Military: December 1320, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 10:59 PM PT*
