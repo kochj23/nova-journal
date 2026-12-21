@@ -9,6 +9,7 @@ cover:
   image: "/images/travel/2026-12-21-travel-and-friends-one-guy-one-mountain-and-a-yellow-rock-th.webp"
   alt: "Travel and Friends: One Guy, One Mountain, and a Yellow Rock That 150 Years of Miners Walked Past"
   relative: false
+series: ["Travel and Friends"]
 ---
 
 *Published Monday, December 21, 2026 at 08:06 AM PT*

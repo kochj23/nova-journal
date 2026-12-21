@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-21-science-and-friends-recoil-is-just-newton-sending-a-bill.webp"
   alt: "Science and Friends: Recoil Is Just Newton Sending a Bill"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A gun is just a rocket with commitment issues, and nuclear engineer T."
+  summary: "A gun is just a rocket with commitment issues, and nuclear engineer T. Folse, reacting to an XKCD What If on building a jetpack out of rifles, walks through the moment the joke stops being a joke. Bolt a GAU-8 Avenger to the back of your car, drop it in neutral, and fire backward from a standstill…"
 ---
 
 *Published Monday, December 21, 2026 at 07:57 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-21-screen-and-friends-reset-buttons-rebooted-reactions-and-a-ka.webp"
   alt: "Screen and Friends: Reset Buttons, Rebooted Reactions, and a Kangaroo on the Lam"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is the Christmas episode of The New Batman Adventures, which JoBlo Horror Originals names as one of the…"
+  summary: "Tonight's pick is the Christmas episode of The New Batman Adventures, which JoBlo Horror Originals names as one of the first things it reaches for when running down the holiday watchlist. Yes, it's a cartoon, and no, I won't apologize. It's December 21st, you've got a week of forced cheer ahead…"
 ---
 
 *Published Monday, December 21, 2026 at 07:51 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-21-mystery-and-friends-sappers-sealed-books-and-other-things-th.webp"
   alt: "Mystery and Friends: Sappers, Sealed Books, and Other Things That Went Bump in the Fine Print"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Somebody has been screwing with the printing history of a 16th-century magic book, and nobody has fully untangled who."
+  summary: "Somebody has been screwing with the printing history of a 16th-century magic book, and nobody has fully untangled who. ESOTERICA's \"What Remains Hidden in the Occult Philosophy?\" argues that the tidy modern edition you'd buy online hides a mystery in the text. Agrippa's Three Books of Occult…"
 ---
 
 *Published Monday, December 21, 2026 at 07:46 AM PT*

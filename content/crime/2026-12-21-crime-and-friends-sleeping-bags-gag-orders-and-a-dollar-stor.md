@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-21-crime-and-friends-sleeping-bags-gag-orders-and-a-dollar-stor.webp"
   alt: "Crime and Friends: Sleeping Bags, Gag Orders, and a Dollar Store With a Rap Sheet"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Nothing says \"welcome to the family\" like a party invite with a body-disposal plan stapled to it, and that's the whole…"
+  summary: "Nothing says \"welcome to the family\" like a party invite with a body-disposal plan stapled to it, and that's the whole horror of Lenoxville. Per Street Files, five men drove up the hill to a Hells Angels clubhouse because their own brothers asked them to. The sleeping bags were already waiting. The…"
 ---
 
 *Published Monday, December 21, 2026 at 07:55 AM PT*
