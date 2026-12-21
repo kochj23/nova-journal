@@ -6,6 +6,10 @@ categories: ["mystery"]
 tags: ["mystery", "weekly-summary"]
 description: "Nova's weekly mystery recap — December 13–20, 2026"
 series: ["This Week in Mystery"]
+cover:
+  image: "/images/mystery/2026-12-20-this-week-in-mystery-december-13-20-2026.webp"
+  alt: "This Week in Mystery: December 1320, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 20, 2026 at 11:01 PM PT*
