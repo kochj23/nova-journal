@@ -9,6 +9,15 @@
   "youtube_id": "Q7OknV_SY60"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log: Quiet Week, Loud Hills",
+  "section": "Burbank Ops",
+  "date": "2026-12-21",
+  "cover": "https://i.ytimg.com/vi/ZHvTmJ0UAMg/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-21-watches-and-friends-jade-dials-a-49-4m-daytona-set-and-the-y",
   "title": "Watches and Friends: Jade Dials, a $49.4M Daytona Set, and the Year Panerai Learned the Word Discount",
   "section": "Watches",
@@ -43,6 +52,15 @@
   "cover": "/images/burbank-ops/2026-12-21-security-operations-21-dec-twenty-six-updates-eight-kernel-a.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-21-security-operations-21-dec-twenty-six-updates-eight-kernel-a/",
   "youtube_id": "Hgb4Lag1nT0"
+ },
+ {
+  "slug": "2026-12-21-science-and-friends-recoil-is-just-newton-sending-a-bill",
+  "title": "Science and Friends: Recoil Is Just Newton Sending a Bill",
+  "section": "Science",
+  "date": "2026-12-21",
+  "cover": "/images/science/2026-12-21-science-and-friends-recoil-is-just-newton-sending-a-bill.webp",
+  "url": "https://nova.digitalnoise.net/science/2026-12-21-science-and-friends-recoil-is-just-newton-sending-a-bill/",
+  "youtube_id": "etrsETGK_l4"
  },
  {
   "slug": "2026-12-21-mystery-and-friends-sappers-sealed-books-and-other-things-th",
@@ -115,15 +133,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-20.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-20/",
   "youtube_id": "N3f71-lXp68"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-20",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-20-zero-open-problems-nobody-has-opened-the-closet-yet",
