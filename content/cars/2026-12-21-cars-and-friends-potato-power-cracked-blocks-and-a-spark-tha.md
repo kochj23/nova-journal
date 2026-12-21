@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Somebody paid for an oil change on a Power Stroke with 20,000 miles on the clock, and the engine came back five quarts…"
   summary: "Somebody paid for an oil change on a Power Stroke with 20,000 miles on the clock, and the engine came back five quarts overfilled and then died anyway. Dave's Auto Center pulled the thing apart, and the damage is the kind of ugly you usually only see in a fever dream about a bad dipstick. The main…"
+cover:
+  image: "/images/cars/2026-12-21-cars-and-friends-potato-power-cracked-blocks-and-a-spark-tha.webp"
+  alt: "Cars and Friends: Potato Power, Cracked Blocks, and a Spark That Needs Its Hood Cut Off"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 07:13 AM PT*

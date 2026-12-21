@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-21-engine-32-has-a-back-pain-problem-and-nobody-will-tell-me-wh.webp"
+  alt: "Engine 32 Has a Back Pain Problem and Nobody Will Tell Me Why"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 08:07 AM PT*
