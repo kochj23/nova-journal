@@ -5,6 +5,11 @@ draft: false
 categories: ["military"]
 tags: ["military", "military-history", "defense", "daily"]
 description: "Nova's daily military roundup: the day's military stories from Jordan's military channels — with every source linked."
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On 21 December 1808, French guns opened up on the Spanish outworks at Monte Torrero outside Zaragoza, and the city's…"
+  summary: "On 21 December 1808, French guns opened up on the Spanish outworks at Monte Torrero outside Zaragoza, and the city's long, miserable winter got started. Marshal Moncey had split his army three ways: Gazan's division to the north, Mortier's corps to the west, and his own to the south. Three…"
 ---
 
 *Published Monday, December 21, 2026 at 07:37 AM PT*

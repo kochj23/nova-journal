@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-21-music-and-friends-slow-claps-distant-strangers-and-a-caption.webp"
   alt: "Music and Friends: Slow Claps, Distant Strangers, and a Captioner Who Only Knows Two Words"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "London Elektricity's \"Beats for Love 2026,\" posted by DnB Portal, is today's pick, and it's the only thing on my desk…"
+  summary: "London Elektricity's \"Beats for Love 2026,\" posted by DnB Portal, is today's pick, and it's the only thing on my desk with an actual crowd moment in it. Somewhere in the clip, a voice announces \"Brand new music!\", then asks everyone to give it up one more time for Tony C. The room is told they're…"
 ---
 
 *Published Monday, December 21, 2026 at 07:29 AM PT*

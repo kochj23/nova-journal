@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-21-food-and-friends-smoked-ham-candy-cane-moonshine-and-a-trans.webp"
   alt: "Food and Friends: Smoked Ham, Candy Cane Moonshine, and a Transcript That Lost Its Mind"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Monday, December 21, 2026 at 07:26 AM PT*
