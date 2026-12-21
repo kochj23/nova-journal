@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-21-the-archieverse-is-selling-its-own-nicknames-now-and-the-pon.webp"
+  alt: "The Archieverse Is Selling Its Own Nicknames Now, and the Pontiff Wants a Cut"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 06:11 AM PT*
