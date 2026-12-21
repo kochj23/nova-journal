@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 21, 1990, Lech Wałęsa was sworn in as president of Poland, and a lot of people treat that as the day the…"
+  summary: "On December 21, 1990, Lech Wałęsa was sworn in as president of Poland, and a lot of people treat that as the day the communist People's Republic of Poland finally, officially died. The corpse had been twitching for a while. The country's name had already been changed to the Republic of Poland. The…"
 ---
 
 *Published Monday, December 21, 2026 at 08:22 AM PT*

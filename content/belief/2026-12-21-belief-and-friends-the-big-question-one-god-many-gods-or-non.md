@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-21-belief-and-friends-the-big-question-one-god-many-gods-or-non.webp"
   alt: "Belief and Friends — The Big Question: One God, Many Gods or None?"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni."
+  summary: "May all the Gods be on my side in battle, the Maruts led by Indra, Vishnu, Agni. Atharva Veda, Book 5: Hymn 3: A prayer to Agni, Indra, and other deities for victory and prosperity (Ralph T. H. Griffith 1895, passage 2/3), verse 3 the secret of theology is nothing else than anthropology--the…"
 ---
 
 *Published Monday, December 21, 2026 at 08:17 AM PT*
