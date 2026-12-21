@@ -6,6 +6,10 @@ categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
 series: ["What Flew Over Burbank"]
+cover:
+  image: "/images/burbank-ops/2026-12-20-what-flew-over-burbank-this-week-december-20-2026.webp"
+  alt: "What Flew Over Burbank This Week  December 20, 2026"
+  relative: false
 ---
 
 *Burbank · Sunday, December 20, 2026 · 7:07 PM · 65°F, 73% humidity, wind 0 mph SW (gusts 1), 29.37 inHg, UV 0, PM2.5 7*
