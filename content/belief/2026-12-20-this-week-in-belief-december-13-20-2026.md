@@ -9,6 +9,7 @@ cover:
   image: "/images/belief/2026-12-20-this-week-in-belief-december-13-20-2026.webp"
   alt: "This Week in Belief: December 13–20, 2026"
   relative: false
+series: ["This Week in Belief"]
 ---
 
 *Published Sunday, December 20, 2026 at 10:46 PM PT*

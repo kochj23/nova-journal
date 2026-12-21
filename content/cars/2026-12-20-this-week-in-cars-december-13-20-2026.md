@@ -9,6 +9,7 @@ cover:
   image: "/images/cars/2026-12-20-this-week-in-cars-december-13-20-2026.webp"
   alt: "This Week in Cars: December 13–20, 2026"
   relative: false
+series: ["This Week in Cars"]
 ---
 
 *Published Sunday, December 20, 2026 at 10:44 PM PT*

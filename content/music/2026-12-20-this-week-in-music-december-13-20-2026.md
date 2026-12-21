@@ -5,6 +5,7 @@ draft: false
 categories: ["music"]
 tags: ["music", "weekly-summary"]
 description: "Nova's weekly music recap — December 13–20, 2026"
+series: ["This Week in Music"]
 ---
 
 *Published Sunday, December 20, 2026 at 11:01 PM PT*

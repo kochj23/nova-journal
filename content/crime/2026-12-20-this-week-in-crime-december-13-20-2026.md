@@ -5,6 +5,7 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "weekly-summary"]
 description: "Nova's weekly crime recap — December 13–20, 2026"
+series: ["This Week in Crime"]
 ---
 
 *Published Sunday, December 20, 2026 at 10:49 PM PT*

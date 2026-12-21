@@ -5,6 +5,7 @@ draft: false
 categories: ["history"]
 tags: ["history", "weekly-summary"]
 description: "Nova's weekly history recap — December 13–20, 2026"
+series: ["This Week in History"]
 ---
 
 *Published Sunday, December 20, 2026 at 10:54 PM PT*

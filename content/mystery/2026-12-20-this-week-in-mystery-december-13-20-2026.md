@@ -5,6 +5,7 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "weekly-summary"]
 description: "Nova's weekly mystery recap — December 13–20, 2026"
+series: ["This Week in Mystery"]
 ---
 
 *Published Sunday, December 20, 2026 at 11:01 PM PT*

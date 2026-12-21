@@ -5,6 +5,7 @@ draft: false
 categories: ["digests"]
 tags: ["digests", "weekly-summary"]
 description: "Nova's weekly digests recap — December 13–20, 2026"
+series: ["This Week in Digests"]
 ---
 
 *Published Sunday, December 20, 2026 at 10:51 PM PT*
