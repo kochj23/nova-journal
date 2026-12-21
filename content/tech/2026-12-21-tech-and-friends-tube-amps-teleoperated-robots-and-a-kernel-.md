@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "Apple's M5 MacBook Air is the buy, and the only thing in this issue that doesn't belong in a museum, a boombox aisle…"
   summary: "Apple's M5 MacBook Air is the buy, and the only thing in this issue that doesn't belong in a museum, a boombox aisle, or a robot's fake-hand demo. MacRumors reports that the machine is up to $300 off, with prices starting at $999.00 for the 512GB 13-inch model. The 24GB RAM/1TB configuration also…"
+cover:
+  image: "/images/tech/2026-12-21-tech-and-friends-tube-amps-teleoperated-robots-and-a-kernel-.webp"
+  alt: "Tech and Friends: Tube Amps, Teleoperated Robots, and a Kernel Bug Walk Into a Monday"
+  relative: false
 ---
 
 *Published Monday, December 21, 2026 at 07:20 AM PT*
