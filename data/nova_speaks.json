@@ -90,6 +90,15 @@
   "youtube_id": "A3gI4yq3yhs"
  },
  {
+  "slug": "2026-12-20-systems-status",
+  "title": "Systems Status",
+  "section": "Digests",
+  "date": "2026-12-20",
+  "cover": "/images/digests/2026-12-20-systems-status.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-20-systems-status/",
+  "youtube_id": "gnlFOatwDnY"
+ },
+ {
   "slug": "2026-12-20-security-operations-20-dec-nine-homebrew-patches-waiting-one",
   "title": "Security Operations, 20 Dec: Nine Homebrew Patches Waiting, One Promiscuous NIC, and an Audit Scanner That Hasn't Produced a Word",
   "section": "Burbank Ops",
