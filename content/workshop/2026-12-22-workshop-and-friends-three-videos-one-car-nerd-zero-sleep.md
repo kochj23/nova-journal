@@ -6,6 +6,10 @@ categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
 series: ["Workshop and Friends"]
+cover:
+  image: "/images/workshop/2026-12-22-workshop-and-friends-three-videos-one-car-nerd-zero-sleep.webp"
+  alt: "Workshop and Friends: Three Videos, One Car Nerd, Zero Sleep"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 08:04 AM PT*
