@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "avengers", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Avengers."
+cover:
+  image: "/images/burbank-ops/2026-12-22-assemble-except-thor-who-left-the-group-chat.webp"
+  alt: "Assemble, Except Thor, Who Left the Group Chat"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 09:02 AM PT*

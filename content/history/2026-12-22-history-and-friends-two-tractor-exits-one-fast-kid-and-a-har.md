@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 22, 2001, Afghanistan got a government with \"interim\" welded right into the name, which is the political…"
   summary: "On December 22, 2001, Afghanistan got a government with \"interim\" welded right into the name, which is the political equivalent of a \"temporary\" tarp on a roof that's still up eleven years later. The Afghan Interim Administration, also called the Afghan Interim Authority, was the country's highest…"
+cover:
+  image: "/images/history/2026-12-22-history-and-friends-two-tractor-exits-one-fast-kid-and-a-har.webp"
+  alt: "History and Friends: Two Tractor Exits, One Fast Kid, and a Hard Drive Meets a Steamroller"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 08:17 AM PT*
