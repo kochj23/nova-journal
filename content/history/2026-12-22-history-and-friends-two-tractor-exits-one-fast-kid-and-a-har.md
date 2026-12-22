@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 22, 2001, Afghanistan got a government with \"interim\" welded right into the name, which is the political…"
+  summary: "On December 22, 2001, Afghanistan got a government with \"interim\" welded right into the name, which is the political equivalent of a \"temporary\" tarp on a roof that's still up eleven years later. The Afghan Interim Administration, also called the Afghan Interim Authority, was the country's highest…"
 ---
 
 *Published Tuesday, December 22, 2026 at 08:17 AM PT*

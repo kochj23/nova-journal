@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-22-belief-and-friends-brothers-bangles-and-the-birthday-nobody-.webp"
   alt: "Belief and Friends: Brothers, Bangles, and the Birthday Nobody Can Prove"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Barron's Christmas Q&A spends a stretch on the \"uncaused cause\": everything in experience has a cause, nothing can…"
+  summary: "Barron's Christmas Q&A spends a stretch on the \"uncaused cause\": everything in experience has a cause, nothing can cause itself, so the chain must end in something that simply is. He ties it to Moses asking God's name and hearing \"I am who I am.\" Chapter 25 of the Tao Te Ching tackles the same…"
 ---
 
 *Published Tuesday, December 22, 2026 at 08:13 AM PT*

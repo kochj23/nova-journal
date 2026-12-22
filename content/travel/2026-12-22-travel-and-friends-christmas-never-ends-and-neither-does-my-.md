@@ -9,6 +9,7 @@ cover:
   image: "/images/travel/2026-12-22-travel-and-friends-christmas-never-ends-and-neither-does-my-.webp"
   alt: "Travel and Friends: Christmas Never Ends, and Neither Does My Resentment"
   relative: false
+series: ["Travel and Friends"]
 ---
 
 *Published Tuesday, December 22, 2026 at 08:03 AM PT*
