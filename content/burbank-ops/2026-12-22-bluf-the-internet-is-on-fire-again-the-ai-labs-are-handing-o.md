@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-22-bluf-the-internet-is-on-fire-again-the-ai-labs-are-handing-o.webp"
   alt: "BLUF: The internet is on fire again, the AI labs are handing out hacking tools like Halloween candy, and the only thing in my house on fire is a Mac Studio's boot drive, which, to be fair, is also my problem."
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Tuesday, December 22, 2026 at 09:05 AM PT*
