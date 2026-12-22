@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Grand Seiko just took an entire collection, rebuilt it around the Evolution 9 platform, and slapped the name E9 on it…"
   summary: "Grand Seiko just took an entire collection, rebuilt it around the Evolution 9 platform, and slapped the name E9 on it like a brand-new birth certificate. Teddy Baldassarre sat down with a Grand Seiko exec to walk through the new E9 lineup, and the pitch is not subtle. E9 is billed as the new…"
+cover:
+  image: "/images/watches/2026-12-22-watches-and-friends-fold-me-like-an-iphone-platinum-speedmas.webp"
+  alt: "Watches and Friends: Fold Me Like an iPhone: Platinum Speedmasters, a 350K Wire Mess, and the Slow Death of Your Hobby"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 10:19 AM PT*

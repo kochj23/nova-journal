@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "behind-the-scenes stories", "music industry", "rock history"]
 description: "Little Mister is exploring the craft and history behind music performances. — with Krizz Kaliko, Krizz Kaliko, Krizz Kaliko and more."
+cover:
+  image: "/images/learned/2026-12-22-liked-and-learned.webp"
+  alt: "Liked and Learned  December 22"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 08:41 AM PT*
