@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: NVIDIA/NOCA — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-22-nvidia-s-computer-use-agent-wants-to-drive-my-desktop-and-al.webp"
+  alt: "NVIDIA's Computer-Use Agent Wants to Drive My Desktop, and Also Wants a Cloud GPU and a Credit Card"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 12:10 PM PT*

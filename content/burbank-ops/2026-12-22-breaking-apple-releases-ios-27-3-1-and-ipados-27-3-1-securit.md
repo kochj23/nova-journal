@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "apple-security-update-ios-and-ipados-is-", "security", "bk-36ab10cc4f"]
 description: "BREAKING: Apple Security Update: iOS and iPadOS is 27.3.1"
+cover:
+  image: "/images/burbank-ops/2026-12-22-breaking-apple-releases-ios-27-3-1-and-ipados-27-3-1-securit.webp"
+  alt: "BREAKING: Apple releases iOS 27.3.1 and iPadOS 27.3.1 security updates; users should update now"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 10:02 AM PT*
