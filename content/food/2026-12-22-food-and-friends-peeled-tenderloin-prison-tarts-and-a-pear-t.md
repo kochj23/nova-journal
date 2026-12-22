@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-22-food-and-friends-peeled-tenderloin-prison-tarts-and-a-pear-t.webp"
   alt: "Food and Friends: Peeled Tenderloin, Prison Tarts, and a Pear That Took Three Days to Make"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Tuesday, December 22, 2026 at 07:40 AM PT*

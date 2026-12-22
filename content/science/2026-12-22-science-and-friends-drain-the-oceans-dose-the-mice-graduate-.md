@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-22-science-and-friends-drain-the-oceans-dose-the-mice-graduate-.webp"
   alt: "Science and Friends: Drain the Oceans, Dose the Mice, Graduate the Oldsters"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Earth is on a long, slow countdown to losing its oceans, and the nuclear engineer at T."
+  summary: "Earth is on a long, slow countdown to losing its oceans, and the nuclear engineer at T. Folse Nuclear explains it with a reactor analogy that is bleakly good. In his reaction to the XKCD \"what if Earth's water vanished\" thought experiment, he treats the planet like a plant full of feedback loops…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:50 AM PT*

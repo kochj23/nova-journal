@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-22-mystery-and-friends-armor-anunnaki-and-a-transcript-that-qui.webp"
   alt: "Mystery and Friends: Armor, Anunnaki, and a Transcript That Quit Mid-Sentence"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The Egyptians built a security checkpoint for the sunrise, and it has flaming hallways."
+  summary: "The Egyptians built a security checkpoint for the sunrise, and it has flaming hallways. According to the final section of the Book of Gates, as described in Nova's esoteric library commentary on the Amduat and Book of Gates, the last door of the underworld is the Gate Tesert-Baiu, which opens onto…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:48 AM PT*

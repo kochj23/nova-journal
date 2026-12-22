@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-22-screen-and-friends-doom-sits-down-frosty-gets-his-explorer-b.webp"
   alt: "Screen and Friends: Doom Sits Down, Frosty Gets His Explorer Back, and Nobody Finishes a Movie Alone"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Pick Starship Troopers, the 1997 Paul Verhoeven bug-slaughter that critics tried to bury and history dug right back up."
+  summary: "Pick Starship Troopers, the 1997 Paul Verhoeven bug-slaughter that critics tried to bury and history dug right back up. Telescope's rundown of 1990s alien B-movies that accidentally became genius lays out the whole rap sheet. It opened November 7, 1997, to $22 million, and a Washington Post critic…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:39 AM PT*

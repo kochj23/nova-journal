@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-22-music-and-friends-felt-mats-boom-bap-guardians-and-a-drum-ba.webp"
   alt: "Music and Friends: Felt Mats, Boom Bap Guardians, and a Drum & Bass Transcript That Said [loop x32]"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Sunset Rollercoaster, Believe U (Live on KEXP)."
+  summary: "Sunset Rollercoaster, Believe U (Live on KEXP). It's the only thing in today's issue that is just a band playing a song, no podcast couch, no reaction video, no forty-minute argument about a felt mat, and after the rest of this pile that feels like finding a clean fork in a hostel kitchen. The…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:30 AM PT*

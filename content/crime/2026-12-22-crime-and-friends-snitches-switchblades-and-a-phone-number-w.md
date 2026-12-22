@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-22-crime-and-friends-snitches-switchblades-and-a-phone-number-w.webp"
   alt: "Crime and Friends: Snitches, Switchblades, and a Phone Number With a Price Tag"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Your phone number is probably for sale right now, and the people buying it don't need to hack anything."
+  summary: "Your phone number is probably for sale right now, and the people buying it don't need to hack anything. They just need you to be lazy. Former CIA officer Jason Hanson walks through the scam in Your Phone Number Is for Sale and You Might Not Know It, and it's the SIM swap. A criminal assembles your…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:54 AM PT*

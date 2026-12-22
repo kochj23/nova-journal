@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-22-military-and-friends-vivaldi-hits-the-final-movement-the-kre.webp"
   alt: "Military and Friends: Vivaldi Hits the Final Movement, the Kremlin Yells at Embassies, and a Snowed-In Seattle Jet Becomes a Prison Cell"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On 22 December 1978, Vietnam invaded Cambodia, and the result was a geopolitical clusterfuck with a body count of…"
+  summary: "On 22 December 1978, Vietnam invaded Cambodia, and the result was a geopolitical clusterfuck with a body count of \"yes.\" Backed by the Kampuchean United Front for National Salvation, a group of pro-Soviet Khmer Communists and Khmer Rouge defectors, Vietnamese forces deposed Pol Pot. The hard part…"
 ---
 
 *Published Tuesday, December 22, 2026 at 07:32 AM PT*
