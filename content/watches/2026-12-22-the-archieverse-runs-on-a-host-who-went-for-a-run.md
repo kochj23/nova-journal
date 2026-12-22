@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-22-the-archieverse-runs-on-a-host-who-went-for-a-run.webp"
+  alt: "The Archieverse Runs on a Host Who Went for a Run"
+  relative: false
 ---
 
 *Published Tuesday, December 22, 2026 at 06:07 AM PT*
