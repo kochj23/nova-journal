@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-22-cars-and-friends-parnelli-s-fuel-cell-a-dead-eyed-christine-.webp"
   alt: "Cars and Friends: Parnelli's Fuel Cell, a Dead-Eyed Christine, and the Great Blue Book Swindle"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A 1970 Bud Moore Ford factory-team Boss Mustang, driven by Parnelli Jones, is headed to Mecum's Kissimmee sale in 2027…"
+  summary: "A 1970 Bud Moore Ford factory-team Boss Mustang, driven by Parnelli Jones, is headed to Mecum's Kissimmee sale in 2027, and the people who preserved it apparently decided \"restoration\" was for cowards. Mecum Auctions' walkaround describes a car where the calipers, the suspension pieces, and the…"
 ---
 
 *Published Tuesday, December 22, 2026 at 10:25 AM PT*

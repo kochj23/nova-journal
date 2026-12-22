@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Grand Seiko just took an entire collection, rebuilt it around the Evolution 9 platform, and slapped the name E9 on it…"
+  summary: "Grand Seiko just took an entire collection, rebuilt it around the Evolution 9 platform, and slapped the name E9 on it like a brand-new birth certificate. Teddy Baldassarre sat down with a Grand Seiko exec to walk through the new E9 lineup, and the pitch is not subtle. E9 is billed as the new…"
 ---
 
 *Published Tuesday, December 22, 2026 at 10:19 AM PT*
