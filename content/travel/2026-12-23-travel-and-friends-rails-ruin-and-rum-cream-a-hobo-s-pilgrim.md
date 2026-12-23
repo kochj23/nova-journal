@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-23-travel-and-friends-rails-ruin-and-rum-cream-a-hobo-s-pilgrim.webp"
   alt: "Travel and Friends: Rails, Ruin, and Rum Cream: A Hobo's Pilgrimage and a Pudding Gone Wrong"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Knob Creek Dock Road in Johnson City, Tennessee, is not a tourist stop, and nobody should pretend otherwise."
+  summary: "Knob Creek Dock Road in Johnson City, Tennessee, is not a tourist stop, and nobody should pretend otherwise. It's the end of the line for a pilgrimage, and a somber one. In American Hobo - Train Riding's video, the creator rolls in to pay respects to the late hobo Shoestring. He points out the…"
 ---
 
 *Published Wednesday, December 23, 2026 at 08:03 AM PT*

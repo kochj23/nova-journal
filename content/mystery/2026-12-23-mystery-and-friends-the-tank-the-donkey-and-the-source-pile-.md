@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-23-mystery-and-friends-the-tank-the-donkey-and-the-source-pile-.webp"
   alt: "Mystery and Friends: The Tank, the Donkey, and the Source Pile That Showed Up Nearly Empty"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Some men get promoted for heroics."
+  summary: "Some men get promoted for heroics. Crisp got demoted for them, repeatedly, and then got a DSO recommendation killed by a general who took one look at the paperwork and said \"absolutely not.\" That general was Bernard Montgomery, newly in charge of Britain's North African operations in August 1942…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:45 AM PT*

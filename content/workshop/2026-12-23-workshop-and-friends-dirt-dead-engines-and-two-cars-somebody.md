@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-23-workshop-and-friends-dirt-dead-engines-and-two-cars-somebody.webp"
   alt: "Workshop and Friends: Dirt, Dead Engines, and Two Cars Somebody Else Has Opinions About"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Most people strip topsoil like they're mad at it."
+  summary: "Most people strip topsoil like they're mad at it. letsdig18 does it like a man with a plan and a dozer, which is the correct amount of both. The job is clearing topsoil along an easement and hauling it to a pond site. The trick is geometry, not horsepower. He sets center line stakes, offsets them…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:59 AM PT*

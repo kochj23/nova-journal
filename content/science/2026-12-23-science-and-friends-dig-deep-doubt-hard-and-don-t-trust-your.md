@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-23-science-and-friends-dig-deep-doubt-hard-and-don-t-trust-your.webp"
   alt: "Science and Friends: Dig Deep, Doubt Hard, and Don't Trust Your Memory About Nelson Mandela"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "The deepest hole you could ever dig doesn't get stopped by the planet."
+  summary: "The deepest hole you could ever dig doesn't get stopped by the planet. It gets stopped by your own damn equipment. Nuclear engineer T. Folse took on the XKCD question of what happens if you just kept digging, and his answer is that the whole premise leaves physics and wanders into fantasy. In the…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:43 AM PT*

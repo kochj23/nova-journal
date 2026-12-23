@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-23-crime-and-friends-five-words-one-wiped-hard-drive-and-a-came.webp"
   alt: "Crime and Friends: Five Words, One Wiped Hard Drive, and a Cameo From a Man Who Got Expelled"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Russell Bufalino spent most of his life dodging the feds, which makes the way he finally went down perfect."
+  summary: "Russell Bufalino spent most of his life dodging the feds, which makes the way he finally went down perfect. According to Street Files, he did something he'd avoided forever and took the stand. He told the jury he only knew Fratiano from chance meetings and never meant for anybody to be killed.…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:49 AM PT*
