@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-23-the-archieverse-has-gone-full-christmas-pageant-and-the-chat.webp"
   alt: "The Archieverse Has Gone Full Christmas Pageant, and the Chat Is Keeping Score"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Wednesday, December 23, 2026 at 10:30 AM PT*
