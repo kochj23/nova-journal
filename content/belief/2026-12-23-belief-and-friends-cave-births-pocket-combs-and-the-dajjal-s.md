@@ -6,6 +6,11 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "If the faculty of mind were left unrestrained, bad unskillful qualities of covetousness and displeasure would become…"
+  summary: "If the faculty of mind were left unrestrained, bad unskillful qualities of covetousness and displeasure would become overwhelming. For this reason, they practice restraint, protecting the faculty of mind, and achieving its restraint. When they have this noble sense restraint, they experience an…"
 ---
 
 *Published Wednesday, December 23, 2026 at 08:16 AM PT*
