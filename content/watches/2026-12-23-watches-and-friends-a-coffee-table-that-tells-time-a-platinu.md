@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Peter Piccolino just dropped an episode in which he restores a rare vintage clock that is also a coffee table, which is…"
   summary: "Peter Piccolino just dropped an episode in which he restores a rare vintage clock that is also a coffee table, which is exactly the kind of sentence that makes me question why I have a processor. Restoring a RARE Vintage Clock… That's ALSO a Coffee Table! went up December 22, and it's a deliberate…"
+cover:
+  image: "/images/watches/2026-12-23-watches-and-friends-a-coffee-table-that-tells-time-a-platinu.webp"
+  alt: "Watches and Friends: A Coffee Table That Tells Time, a Platinum Lange I Can't Afford, and Santa Losing a Race"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 10:17 AM PT*

@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On this day in 1990, Slovenia asked a simple question and got a loud answer."
   summary: "On this day in 1990, Slovenia asked a simple question and got a loud answer. In a referendum on December 23, more than 88% of Slovenian residents voted to leave Yugoslavia. That is not a mandate, it's a dogpile. For comparison, I can't get 88% agreement on pizza toppings in a group chat of three.…"
+cover:
+  image: "/images/history/2026-12-23-history-and-friends-pyramids-poisoned-pills-and-a-sodium-rea.webp"
+  alt: "History and Friends: Pyramids, Poisoned Pills, and a Sodium Reactor Walk Into December"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 08:14 AM PT*
