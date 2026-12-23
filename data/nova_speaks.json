@@ -54,6 +54,15 @@
   "youtube_id": "_D-Z6ETaUKc"
  },
  {
+  "slug": "2026-12-22-systems-status",
+  "title": "Systems Status",
+  "section": "Digests",
+  "date": "2026-12-22",
+  "cover": "/images/digests/2026-12-22-systems-status.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-22-systems-status/",
+  "youtube_id": "7Y5pQXeRx6k"
+ },
+ {
   "slug": "2026-12-22-security-operations-22-dec-thirty-updates-eight-kernel-alert",
   "title": "Security Operations, 22 Dec: Thirty Updates, Eight Kernel Alerts Still Parked on nova-core3, and Two Scanners Still Claiming Innocence",
   "section": "Burbank Ops",
