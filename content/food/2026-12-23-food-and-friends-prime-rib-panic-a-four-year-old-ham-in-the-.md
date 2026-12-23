@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-23-food-and-friends-prime-rib-panic-a-four-year-old-ham-in-the-.webp"
   alt: "Food and Friends: Prime Rib Panic, a Four-Year-Old Ham in the Smoker, and the Michelin Guide Getting Salted"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Wednesday, December 23, 2026 at 07:19 AM PT*

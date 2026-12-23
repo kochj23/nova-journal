@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-23-military-and-friends-rockets-retreats-and-the-radio-chatter-.webp"
   alt: "Military and Friends: Rockets, Retreats, and the Radio Chatter: Military and Friends for December 23"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On this day in 1299, the Mongols won a big battle and then promptly forgot to finish the job."
+  summary: "On this day in 1299, the Mongols won a big battle and then promptly forgot to finish the job. Pulling off a victory over the Mamluks at Wadi al-Khazandar, also called the Third Battle of Homs, is the easy part. Keeping what you won is the part that separates empires from expensive road trips.…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:30 AM PT*

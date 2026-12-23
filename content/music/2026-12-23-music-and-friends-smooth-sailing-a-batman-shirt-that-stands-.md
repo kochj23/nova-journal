@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-23-music-and-friends-smooth-sailing-a-batman-shirt-that-stands-.webp"
   alt: "Music and Friends: Smooth Sailing, a Batman Shirt That Stands Up Alone, and Two Brothers Nobody Can Google"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Ren and Santa Salut's \"Grassroots\" gets the top slot because it's the only track in this pile that announces its own…"
+  summary: "Ren and Santa Salut's \"Grassroots\" gets the top slot because it's the only track in this pile that announces its own runtime like a hostage negotiator. Ren closes the record by promising it \"will stop at exactly 4 minutes, 20 seconds,\" then adds, \"You know what time it is.\" Yes, Ren, we got the…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:27 AM PT*

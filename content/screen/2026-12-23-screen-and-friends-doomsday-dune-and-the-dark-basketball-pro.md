@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-23-screen-and-friends-doomsday-dune-and-the-dark-basketball-pro.webp"
   alt: "Screen and Friends: Doomsday, Dune, and the Dark Basketball Problem"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is The West Wing, specifically the Christmas-season scene collected in \"Love to the Landinghams\" on the…"
+  summary: "Tonight's pick is The West Wing, specifically the Christmas-season scene collected in \"Love to the Landinghams\" on the show's own channel. It's December 23rd, you've got a tree, some lights and a soul you've been actively neglecting, so you may as well use it. A woman tells Charlie about her twin…"
 ---
 
 *Published Wednesday, December 23, 2026 at 07:35 AM PT*
