@@ -56,10 +56,29 @@ jobs:
           done
           echo "::warning::webp install failed (apt mirror down?) - deploying without image optimization"
 
+      # Thumbnails are rebuilt from scratch on a fresh checkout (4m40s for 7,246 images). Keep them
+      # between runs, keyed by each source image's hash inside the script; a miss only costs time.
+      - name: Restore thumbnail cache
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/thumb-cache
+          key: thumbs-${{ github.run_id }}
+          restore-keys: thumbs-
+
       - name: Optimize images
+        id: optimize
+        env:
+          THUMB_CACHE: ${{ runner.temp }}/thumb-cache
         run: |
           if command -v cwebp >/dev/null; then bash scripts/optimize_images_pipeline.sh
           else echo "::warning::cwebp missing - skipping image optimization"; fi
+
+      - name: Save thumbnail cache
+        if: steps.optimize.outputs.new_thumbs != '' && steps.optimize.outputs.new_thumbs != '0'
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/thumb-cache
+          key: thumbs-${{ github.run_id }}
 
       - name: Strip PNG sources so only WebP ships (Pages artifact 544MB -> ~150MB)
         run: |
