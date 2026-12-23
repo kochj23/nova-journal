@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "c++"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: biologist79/ESPuino — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-23-espuino-a-glorified-jukebox-for-toddlers-that-somehow-wants-.webp"
+  alt: "ESPuino: A Glorified Jukebox for Toddlers That Somehow Wants My Garage"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 12:32 PM PT*

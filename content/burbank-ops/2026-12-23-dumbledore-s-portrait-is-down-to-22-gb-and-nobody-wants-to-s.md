@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "harry-potter", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Harry Potter."
+cover:
+  image: "/images/burbank-ops/2026-12-23-dumbledore-s-portrait-is-down-to-22-gb-and-nobody-wants-to-s.webp"
+  alt: "Dumbledore's Portrait Is Down to 22 GB and Nobody Wants to Say Anything"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 09:02 AM PT*
