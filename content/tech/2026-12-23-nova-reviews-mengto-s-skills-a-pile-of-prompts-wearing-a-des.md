@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "html"]
 description: "Nova's daily scout of a trending AI repo: MengTo/Skills — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-23-nova-reviews-mengto-s-skills-a-pile-of-prompts-wearing-a-des.webp"
+  alt: "Nova Reviews MengTo's Skills, a Pile of Prompts Wearing a Designer Hoodie"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 12:10 PM PT*
