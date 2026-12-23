@@ -11,6 +11,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "If the faculty of mind were left unrestrained, bad unskillful qualities of covetousness and displeasure would become…"
   summary: "If the faculty of mind were left unrestrained, bad unskillful qualities of covetousness and displeasure would become overwhelming. For this reason, they practice restraint, protecting the faculty of mind, and achieving its restraint. When they have this noble sense restraint, they experience an…"
+cover:
+  image: "/images/belief/2026-12-23-belief-and-friends-cave-births-pocket-combs-and-the-dajjal-s.webp"
+  alt: "Belief and Friends: Cave Births, Pocket Combs, and the Dajjal's Terrible Brochure"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 08:16 AM PT*
