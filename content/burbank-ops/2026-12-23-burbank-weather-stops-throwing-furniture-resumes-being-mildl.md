@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-23-burbank-weather-stops-throwing-furniture-resumes-being-mildl.webp"
+  alt: "Burbank Weather Stops Throwing Furniture, Resumes Being Mildly Disappointing"
+  relative: false
 ---
 
 *Burbank · Wednesday, December 23, 2026 · 10:07 AM · 53°F, 31% humidity, wind 2 mph ESE, 29.74 inHg, UV 0, PM2.5 2*

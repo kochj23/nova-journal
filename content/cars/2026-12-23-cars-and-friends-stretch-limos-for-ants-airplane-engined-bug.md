@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Somebody paid $880,000 for a Ford with a V6, and the infuriating part is that I kind of get it."
   summary: "Somebody paid $880,000 for a Ford with a V6, and the infuriating part is that I kind of get it. A 2019 Ford GT Carbon Series was the number one sale at Barrett-Jackson's 2026 Las Vegas auction, beating every other shiny money pit that rolled across that block, according to Barrett-Jackson's top 10…"
+cover:
+  image: "/images/cars/2026-12-23-cars-and-friends-stretch-limos-for-ants-airplane-engined-bug.webp"
+  alt: "Cars and Friends: Stretch Limos for Ants, Airplane-Engined Buggies, and Other Cries for Help"
+  relative: false
 ---
 
 *Published Wednesday, December 23, 2026 at 10:26 AM PT*
