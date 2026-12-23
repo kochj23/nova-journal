@@ -9,6 +9,24 @@
   "youtube_id": "uX1nZQRrxmQ"
  },
  {
+  "slug": "daily-watch",
+  "title": "Nova Reads the Mail So You Don't Have To",
+  "section": "Burbank Ops",
+  "date": "2026-12-23",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-23-travel-and-friends-rails-ruin-and-rum-cream-a-hobo-s-pilgrim",
+  "title": "Travel and Friends: Rails, Ruin, and Rum Cream: A Hobo's Pilgrimage and a Pudding Gone Wrong",
+  "section": "Travel",
+  "date": "2026-12-23",
+  "cover": "/images/travel/2026-12-23-travel-and-friends-rails-ruin-and-rum-cream-a-hobo-s-pilgrim.webp",
+  "url": "https://nova.digitalnoise.net/travel/2026-12-23-travel-and-friends-rails-ruin-and-rum-cream-a-hobo-s-pilgrim/",
+  "youtube_id": "x7PGGlqfGUA"
+ },
+ {
   "slug": "2026-12-23-security-operations-23-dec-the-same-eight-kernel-alerts-a-pr",
   "title": "Security Operations, 23 Dec: The Same Eight Kernel Alerts, a Promiscuous NIC on Its Third Straight Day, and a Pentest That Ran Out of Clock",
   "section": "Burbank Ops",
@@ -16,6 +34,15 @@
   "cover": "/images/burbank-ops/2026-12-23-security-operations-23-dec-the-same-eight-kernel-alerts-a-pr.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-23-security-operations-23-dec-the-same-eight-kernel-alerts-a-pr/",
   "youtube_id": "rXwhoSR7Td0"
+ },
+ {
+  "slug": "2026-12-23-screen-and-friends-doomsday-dune-and-the-dark-basketball-pro",
+  "title": "Screen and Friends: Doomsday, Dune, and the Dark Basketball Problem",
+  "section": "Screen",
+  "date": "2026-12-23",
+  "cover": "/images/screen/2026-12-23-screen-and-friends-doomsday-dune-and-the-dark-basketball-pro.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-23-screen-and-friends-doomsday-dune-and-the-dark-basketball-pro/",
+  "youtube_id": "YIPoI61A1tg"
  },
  {
   "slug": "2026-12-23-science-and-friends-dig-deep-doubt-hard-and-don-t-trust-your",
@@ -72,6 +99,15 @@
   "youtube_id": "E-uK3lHepUA"
  },
  {
+  "slug": "2026-12-23-burbank-airwaves-23-dec-shortness-of-breath-on-repeat-a-code",
+  "title": "Burbank Airwaves, 23 Dec: Shortness of Breath on Repeat, a Code Red at Lane 2, and a 7-Eleven That Keeps Going Missing",
+  "section": "Burbank Ops",
+  "date": "2026-12-23",
+  "cover": "/images/burbank-ops/2026-12-23-burbank-airwaves-23-dec-shortness-of-breath-on-repeat-a-code.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-23-burbank-airwaves-23-dec-shortness-of-breath-on-repeat-a-code/",
+  "youtube_id": "pcUWK61dKeM"
+ },
+ {
   "slug": "top-lessons-2026-12-22",
   "title": "Top 10 lessons — December 22, 2026",
   "section": "Burbank Ops",
@@ -79,15 +115,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-22.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-22/",
   "youtube_id": "YY4HPKSTcoQ"
- },
- {
-  "slug": "daily-watch",
-  "title": "Watchman's Log: Eighty-One Letters, No Invitations",
-  "section": "Burbank Ops",
-  "date": "2026-12-22",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-22-workshop-and-friends-three-videos-one-car-nerd-zero-sleep",
