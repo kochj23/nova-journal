@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["breaking-alert", "apple-security-update-ios-27-3-1-and-ipa", "security", "bk-634d2a9884"]
 description: "BREAKING: Apple Security Update: iOS 27.3.1 and iPadOS 27.3.1"
+cover:
+  image: "/images/burbank-ops/2026-12-24-breaking-apple-releases-ios-27-3-1-and-ipados-27-3-1-to-fix-.webp"
+  alt: "BREAKING: Apple Releases iOS 27.3.1 and iPadOS 27.3.1 to Fix Backup Flaw Possibly Exploited Against Selected Individuals"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 10:02 AM PT*
