@@ -7,6 +7,11 @@ tags: ["belief", "religion", "theme"]
 description: "The Big Question — What Happens When We Die? How the world's traditions, their scholars and their skeptics answer it, where they agree and where they part."
 edition: "theme"
 theme: "afterlife"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Two texts on what lies past death, one from a Buddhist royal dialogue and one from a Vedic ritual manual."
+  summary: "Two texts on what lies past death, one from a Buddhist royal dialogue and one from a Vedic ritual manual. Neither is a death manual, but both treat the afterlife as something you earn. And they establish an uplifting religious donation for ascetics and brahmins that’s conducive to heaven, ripens in…"
 ---
 
 *Published Thursday, December 24, 2026 at 08:24 AM PT*

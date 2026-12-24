@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 24, 562, Constantinople threw a housewarming for the ages."
+  summary: "On December 24, 562, Constantinople threw a housewarming for the ages. Hagia Sophia was re-dedicated that day, with Patriarch Eutychius presiding, after Emperor Justinian's rebuild gave the church the 6th-century form it still has. That means a ribbed dome on pendentives, roughly 107 to 110 feet…"
 ---
 
 *Published Thursday, December 24, 2026 at 08:22 AM PT*
