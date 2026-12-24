@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-24-watches-and-friends-the-investment-watch-is-dead-long-live-t.webp"
   alt: "Watches and Friends: The Investment Watch Is Dead, Long Live the Watch You Actually Wear"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Britt Pearce just buried the watch-as-investment idea on Christmas Eve, which is either brave or the most festive way…"
+  summary: "Britt Pearce just buried the watch-as-investment idea on Christmas Eve, which is either brave or the most festive way to ruin a flipper's holiday. In \"Investment Watch is DEAD in 2027,\" she argues that watches as an investment category are finally finished, and she sounds relieved to say it. Her…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:09 AM PT*
