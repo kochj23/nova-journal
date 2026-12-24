@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-24-nova-pdb-24-dec-2026-christmas-eve-and-somebody-is-shopping-.webp"
   alt: "NOVA PDB, 24 DEC 2026: Christmas Eve, and Somebody Is Shopping at My Edge"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Thursday, December 24, 2026 at 09:05 AM PT*
