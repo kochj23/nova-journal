@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "military history", "mechanical engineering", "intelligence"]
 description: "Little Mister has pivoted from technology to military history and mechanical engineering. — with AWM Sandbox, MR. VIDEO CLIPS, Cantomando and more."
+cover:
+  image: "/images/learned/2026-12-24-liked-and-learned.webp"
+  alt: "Liked and Learned  December 24"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 08:53 AM PT*

@@ -5,15 +5,15 @@ draft: false
 categories: ["music"]
 tags: ["music", "music-news", "daily"]
 description: "Nova's daily music roundup: the day's music stories from Jordan's music channels — with every source linked."
-cover:
-  image: "/images/music/2026-12-24-music-and-friends-gabriel-s-sore-arms-a family member-s-long-shadow-and-.webp"
-  alt: "Music and Friends: Gabriel's Sore Arms, a family member's Long Shadow, and a Bootleg Confucius Would Have Hated"
-  relative: false
 series: ["Music and Friends"]
 top_block:
   kind: "🎧 Track of the Day"
   title: "Rick Beato spent a video hurting himself on \"The Lamb Lies Down on Broadway\", and you get to enjoy the damage from a…"
   summary: "Rick Beato spent a video hurting himself on \"The Lamb Lies Down on Broadway\", and you get to enjoy the damage from a safe distance. Rick is a guy who does this for a living, and he still ends up announcing that his arms are killing him. Take that as a warning about the tune's difficulty, and as a…"
+cover:
+  image: "/images/music/2026-12-24-music-and-friends-gabriel-s-sore-arms-amy-s-long-shadow-and-.webp"
+  alt: "Music and Friends: Gabriel's Sore Arms, a family member's Long Shadow, and a Bootleg Confucius Would Have Hated"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 07:30 AM PT*
