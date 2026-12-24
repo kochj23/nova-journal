@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2026-12-24-everybody-is-running-a-grift-and-nobody-has-a-receipt.webp"
   alt: "Everybody Is Running a Grift, and Nobody Has a Receipt"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Thursday, December 24, 2026 at 06:04 AM PT*
