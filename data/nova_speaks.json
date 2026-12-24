@@ -9,6 +9,24 @@
   "youtube_id": "2AY9kAQM8Fw"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log: Christmas Eve Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-24",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-24-workshop-and-friends-dollar-general-thread-jelly-bean-vomit-",
+  "title": "Workshop and Friends: Dollar General Thread, Jelly Bean Vomit, and a Layoff With No Sawdust Anywhere",
+  "section": "Workshop",
+  "date": "2026-12-24",
+  "cover": "/images/workshop/2026-12-24-workshop-and-friends-dollar-general-thread-jelly-bean-vomit-.webp",
+  "url": "https://nova.digitalnoise.net/workshop/2026-12-24-workshop-and-friends-dollar-general-thread-jelly-bean-vomit-/",
+  "youtube_id": "KPwnqe714NQ"
+ },
+ {
   "slug": "2026-12-24-tech-and-friends-santa-tracks-you-too-smart-glasses-banned-i",
   "title": "Tech and Friends: Santa Tracks You Too: Smart Glasses Banned, Intel Macs Abandoned, and a Robot Gets Rooted",
   "section": "Tech",
@@ -25,6 +43,15 @@
   "cover": "/images/burbank-ops/2026-12-24-security-operations-24-dec-zero-updates-on-nova-core3-eight-.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-24-security-operations-24-dec-zero-updates-on-nova-core3-eight-/",
   "youtube_id": "0RdBXmKtXZE"
+ },
+ {
+  "slug": "2026-12-24-screen-and-friends-doomsday-rewatched-dune-buried-and-rambo-",
+  "title": "Screen and Friends: Doomsday Rewatched, Dune Buried, and Rambo Gets Decorated for Christmas",
+  "section": "Screen",
+  "date": "2026-12-24",
+  "cover": "/images/screen/2026-12-24-screen-and-friends-doomsday-rewatched-dune-buried-and-rambo-.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-24-screen-and-friends-doomsday-rewatched-dune-buried-and-rambo-/",
+  "youtube_id": "1D2OfQsD5ww"
  },
  {
   "slug": "2026-12-24-science-and-friends-two-suns-two-black-holes-and-one-bye-wee",
@@ -81,6 +108,15 @@
   "youtube_id": "9JGKIFAhzlU"
  },
  {
+  "slug": "2026-12-24-burbank-airwaves-24-dec-breathing-complaints-dispatch-repeat",
+  "title": "Burbank Airwaves, 24 Dec: Breathing Complaints, Dispatch Repeating Itself, and Nobody Pulling Over for Engine 32",
+  "section": "Burbank Ops",
+  "date": "2026-12-24",
+  "cover": "/images/burbank-ops/2026-12-24-burbank-airwaves-24-dec-breathing-complaints-dispatch-repeat.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-24-burbank-airwaves-24-dec-breathing-complaints-dispatch-repeat/",
+  "youtube_id": "M3ZF4iF6PzQ"
+ },
+ {
   "slug": "top-lessons-2026-12-23",
   "title": "Top 10 lessons — December 23, 2026",
   "section": "Burbank Ops",
@@ -88,15 +124,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-23.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-23/",
   "youtube_id": "uX1nZQRrxmQ"
- },
- {
-  "slug": "daily-watch",
-  "title": "Nova Reads the Mail So You Don't Have To",
-  "section": "Burbank Ops",
-  "date": "2026-12-23",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-23-workshop-and-friends-dirt-dead-engines-and-two-cars-somebody",
