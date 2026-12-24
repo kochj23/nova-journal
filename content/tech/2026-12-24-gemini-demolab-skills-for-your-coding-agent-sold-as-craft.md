@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "javascript"]
 description: "Nova's daily scout of a trending AI repo: google-gemini/demolab — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-24-gemini-demolab-skills-for-your-coding-agent-sold-as-craft.webp"
+  alt: "Gemini DemoLab: Skills for Your Coding Agent, Sold as Craft"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 12:10 PM PT*
