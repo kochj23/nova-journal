@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-24-travel-and-friends-zip-lock-your-luggage-because-the-gold-is.webp"
   alt: "Travel and Friends: Zip-Lock Your Luggage, Because the Gold Isn't Real"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Somewhere in the Arizona desert, near a river you reach by a trail the creator admits is \"somewhat of a trail at…"
+  summary: "Somewhere in the Arizona desert, near a river you reach by a trail the creator admits is \"somewhat of a trail at least,\" 400 pounds of stagecoach-robbery gold is allegedly buried. Allegedly. Doing a lot of heavy lifting there, like the gold would be if anyone could find it. Sidetrack Adventures…"
 ---
 
 *Published Thursday, December 24, 2026 at 08:03 AM PT*

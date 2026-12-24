@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The Air Force dumped the F-5 decades ago and somehow the jet is still flying anyway, which is the most…"
+  summary: "The Air Force dumped the F-5 decades ago and somehow the jet is still flying anyway, which is the most passive-aggressive breakup in aviation. Dark Skies tells the story in The Cheap Rejected Jet that Humiliated the F-15, and it opens in a dogfight with Iraqi air defenses, not with the F-15. What's…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:54 AM PT*

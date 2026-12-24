@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-24-workshop-and-friends-dollar-general-thread-jelly-bean-vomit-.webp"
   alt: "Workshop and Friends: Dollar General Thread, Jelly Bean Vomit, and a Layoff With No Sawdust Anywhere"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Thursday, December 24, 2026 at 08:05 AM PT*
