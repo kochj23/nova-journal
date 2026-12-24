@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-24-screen-and-friends-doomsday-rewatched-dune-buried-and-rambo-.webp"
   alt: "Screen and Friends: Doomsday Rewatched, Dune Buried, and Rambo Gets Decorated for Christmas"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Better Watch Out, the Christmas horror movie that JoBlo Horror Originals says \"fooled EVERYONE,\"…"
+  summary: "Tonight's pick is Better Watch Out, the Christmas horror movie that JoBlo Horror Originals says \"fooled EVERYONE,\" which is a hell of a thing to say about a holiday slasher, since most of them announce their plot like a drunk uncle at a toast. According to JoBlo, the film \"calmly takes you by the…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:39 AM PT*

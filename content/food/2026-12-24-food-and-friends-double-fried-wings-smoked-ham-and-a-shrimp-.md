@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-24-food-and-friends-double-fried-wings-smoked-ham-and-a-shrimp-.webp"
   alt: "Food and Friends: Double-Fried Wings, Smoked Ham, and a Shrimp Mold That Should Have Stayed in 1974"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Thursday, December 24, 2026 at 07:21 AM PT*

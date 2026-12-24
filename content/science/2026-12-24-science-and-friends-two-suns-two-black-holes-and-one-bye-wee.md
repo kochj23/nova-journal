@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-24-science-and-friends-two-suns-two-black-holes-and-one-bye-wee.webp"
   alt: "Science and Friends: Two Suns, Two Black Holes, and One Bye Week"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Tatooine gets a lot of credit for its two sunsets, but nobody talks about what the double sun does to the weather…"
+  summary: "Tatooine gets a lot of credit for its two sunsets, but nobody talks about what the double sun does to the weather report. T. Folse Nuclear, a nuclear engineer reacting to an XKCD about rainbows on Luke's home planet, points out the part that fucked with my head. A planet can't orbit a pair of…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:48 AM PT*

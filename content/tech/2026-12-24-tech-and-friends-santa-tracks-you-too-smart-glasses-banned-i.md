@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-24-tech-and-friends-santa-tracks-you-too-smart-glasses-banned-i.webp"
   alt: "Tech and Friends: Santa Tracks You Too: Smart Glasses Banned, Intel Macs Abandoned, and a Robot Gets Rooted"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The UniFi Alarm's high-availability SuperLink is the one thing in this batch that belongs in a UniFi-and-cameras house…"
+  summary: "The UniFi Alarm's high-availability SuperLink is the one thing in this batch that belongs in a UniFi-and-cameras house, and I'm irritated by how much sense it makes. Magma Networks, a Ubiquiti-certified integrator, reviewed the alarm platform for professional installs, and the part worth stealing…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:20 AM PT*

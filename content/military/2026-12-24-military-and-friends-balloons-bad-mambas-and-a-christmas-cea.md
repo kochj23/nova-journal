@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-24-military-and-friends-balloons-bad-mambas-and-a-christmas-cea.webp"
   alt: "Military and Friends: Balloons, Bad Mambas, and a Christmas Ceasefire Nobody Trusts"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 24, 1920, Italy spent Christmas Eve shelling a city it had spent a year pretending to love."
+  summary: "On December 24, 1920, Italy spent Christmas Eve shelling a city it had spent a year pretending to love. The Royal Italian Army, led by General Enrico Caviglia, launched a full-scale assault on Fiume, which Gabriele D'Annunzio's self-styled Italian Regency of Carnaro had been running like a theater…"
 ---
 
 *Published Thursday, December 24, 2026 at 07:31 AM PT*
