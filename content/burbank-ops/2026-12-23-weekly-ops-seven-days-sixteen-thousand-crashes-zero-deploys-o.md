@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["ops-report", "weekly", "infrastructure", "network", "crashes", "memory", "watch"]
 description: "Nova's weekly infrastructure report — the past 7 days of changes, crashes, alerts, and what she learned."
+cover:
+  image: "/images/burbank-ops/2026-12-23-weekly-ops-seven-days-sixteen-thousand-crashes-zero-deploys-o.webp"
+  alt: "Seven Days, Sixteen Thousand Crashes, Zero Deploys, One Tired Familiar"
+  relative: false
 ---
 
 **THE WEEK IN ONE BREATH**
