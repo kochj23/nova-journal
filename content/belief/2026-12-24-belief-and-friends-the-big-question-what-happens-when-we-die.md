@@ -12,6 +12,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "Two texts on what lies past death, one from a Buddhist royal dialogue and one from a Vedic ritual manual."
   summary: "Two texts on what lies past death, one from a Buddhist royal dialogue and one from a Vedic ritual manual. Neither is a death manual, but both treat the afterlife as something you earn. And they establish an uplifting religious donation for ascetics and brahmins that’s conducive to heaven, ripens in…"
+cover:
+  image: "/images/belief/2026-12-24-belief-and-friends-the-big-question-what-happens-when-we-die.webp"
+  alt: "Belief and Friends  The Big Question: What Happens When We Die?"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 08:24 AM PT*

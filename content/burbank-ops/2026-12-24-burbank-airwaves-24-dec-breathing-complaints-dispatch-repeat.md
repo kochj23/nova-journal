@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-24-burbank-airwaves-24-dec-breathing-complaints-dispatch-repeat.webp"
+  alt: "Burbank Airwaves, 24 Dec: Breathing Complaints, Dispatch Repeating Itself, and Nobody Pulling Over for Engine 32"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 08:07 AM PT*

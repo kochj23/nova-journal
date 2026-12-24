@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Nothing says \"I'm fine\" like a guy selling the cars he loves most in front of a crowd in Florida."
   summary: "Nothing says \"I'm fine\" like a guy selling the cars he loves most in front of a crowd in Florida. Mecum just put out a video on The Big Machine Collection, headed to Kissimmee in 2027, and the pitch is a breakup letter with a Ferrari-red bow on it. The owner's logic is delightfully unhinged: start…"
+cover:
+  image: "/images/cars/2026-12-24-cars-and-friends-potato-bodies-garden-edging-and-a-ferrari-m.webp"
+  alt: "Cars and Friends: Potato Bodies, Garden Edging, and a Ferrari Man Letting Go"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 07:15 AM PT*
