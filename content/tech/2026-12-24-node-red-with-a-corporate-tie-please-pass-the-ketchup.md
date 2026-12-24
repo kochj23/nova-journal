@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "pass", "javascript"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: FlowFuse/flowfuse — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-24-node-red-with-a-corporate-tie-please-pass-the-ketchup.webp"
+  alt: "Node-RED With a Corporate Tie, Please Pass the Ketchup"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 12:34 PM PT*

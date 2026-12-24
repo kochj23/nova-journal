@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "Necati Arabaci spent years as a man countries kept trying to get rid of."
   summary: "Necati Arabaci spent years as a man countries kept trying to get rid of. Per Street Files, Germany threw him out, the Hells Angels made him president anyway, and eventually there was no country left to deport him to. He landed in Izmir from Belgrade about 14 months ago, and a Turkish court has now…"
+cover:
+  image: "/images/crime/2026-12-24-crime-and-friends-fifteen-years-fifty-four-hundred-pardons-a.webp"
+  alt: "Crime and Friends: Fifteen Years, Fifty-Four Hundred Pardons, and One Very Bad Christmas Eve for Everyone Named in a Wiretap"
+  relative: false
 ---
 
 *Published Thursday, December 24, 2026 at 08:00 AM PT*
