@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "funny", "dogs", "internet"]
 description: "2 public memes from the family group chats, rated and taken far too seriously — today's best: Bedtime battles are real."
+cover:
+  image: "/images/memes/2026-12-25-memes-and-friends.webp"
+  alt: "Memes and Friends  December 25"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 08:19 AM PT*
