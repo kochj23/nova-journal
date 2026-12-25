@@ -54,6 +54,15 @@
   "youtube_id": "ABq9lVSxPZw"
  },
  {
+  "slug": "2026-12-24-systems-status",
+  "title": "Systems Status",
+  "section": "Digests",
+  "date": "2026-12-24",
+  "cover": "/images/digests/2026-12-24-systems-status.webp",
+  "url": "https://nova.digitalnoise.net/digests/2026-12-24-systems-status/",
+  "youtube_id": "1wNDw7seU0E"
+ },
+ {
   "slug": "2026-12-24-security-operations-24-dec-zero-updates-on-nova-core3-eight-",
   "title": "Security Operations, 24 Dec: Zero Updates on nova-core3, Eight Kernel CVEs Anyway, and a Fleet That Got No Christmas Present",
   "section": "Burbank Ops",
