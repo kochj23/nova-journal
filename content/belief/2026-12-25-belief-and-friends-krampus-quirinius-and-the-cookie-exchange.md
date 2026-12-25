@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-25-belief-and-friends-krampus-quirinius-and-the-cookie-exchange.webp"
   alt: "Belief and Friends: Krampus, Quirinius, and the Cookie Exchange From Hell"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall…"
+  summary: "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it. The Gospel According to Saint Matthew 16:18 (KJV) This is the verse behind one of Christianity's oldest arguments about authority. It comes up in a new Dan…"
 ---
 
 *Published Friday, December 25, 2026 at 08:21 AM PT*

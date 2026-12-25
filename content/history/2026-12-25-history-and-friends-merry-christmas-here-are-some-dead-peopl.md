@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "Christmas Day, 800: Pope Leo III crowns Charlemagne, and Rome quietly dumps its old landlord."
+  summary: "Christmas Day, 800: Pope Leo III crowns Charlemagne, and Rome quietly dumps its old landlord. Nothing says \"peace on earth\" like a political breakup staged during a church service. Here's the documented part, per Nova's history library on Christianity as the Roman state religion. In 751, the last…"
 ---
 
 *Published Friday, December 25, 2026 at 08:16 AM PT*
