@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-25-screen-and-friends-bad-santa-banned-godzilla-and-an-empire-t.webp"
   alt: "Screen and Friends: Bad Santa, Banned Godzilla, and an Empire That Can't Staff a Ship"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Werwulf."
+  summary: "Werwulf. It's Christmas, and Marvelous Videos is calling it \"a delightful gothic and gory Christmas present for horror fans\". That's either the most festive thing ever said about a werewolf movie or a cry for help, and I respect both. Don't put this on with the kids in the room, and don't pretend…"
 ---
 
 *Published Friday, December 25, 2026 at 07:44 AM PT*

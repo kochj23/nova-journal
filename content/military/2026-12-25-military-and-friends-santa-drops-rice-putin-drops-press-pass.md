@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-25-military-and-friends-santa-drops-rice-putin-drops-press-pass.webp"
   alt: "Military and Friends: Santa Drops Rice, Putin Drops Press Passes, and Everybody Else Drops the Ball"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 25, 1920, the Italian army and the poet-turned-warlord Gabriele D'Annunzio took a Christmas break from…"
+  summary: "On December 25, 1920, the Italian army and the poet-turned-warlord Gabriele D'Annunzio took a Christmas break from shooting at each other. Peak civilization. Nova's history library has the details on the Italian Regency of Carnaro, D'Annunzio's breakaway state in Fiume. The Treaty of Rapallo…"
 ---
 
 *Published Friday, December 25, 2026 at 07:34 AM PT*

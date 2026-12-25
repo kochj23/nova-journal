@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-25-mystery-and-friends-not-on-the-list-the-christmas-day-soul-a.webp"
   alt: "Mystery and Friends: Not On The List: The Christmas Day Soul Audit"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The hook: a soul tries to leave, and a dormant frequency planted in its astral body by the Anunnaki wakes up and starts…"
+  summary: "The hook: a soul tries to leave, and a dormant frequency planted in its astral body by the Anunnaki wakes up and starts tattling. It's a cosmic ankle monitor with a very bad sense of timing. The Library of Thoth's latest video picks up at the escape clause. According to the narrator, the tag…"
 ---
 
 *Published Friday, December 25, 2026 at 07:47 AM PT*

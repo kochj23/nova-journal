@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-25-music-and-friends-merry-little-sinatra-motown-sit-downs-and-.webp"
   alt: "Music and Friends: Merry Little Sinatra, Motown Sit-Downs, and a Radio Station Taken Hostage by Die Hard"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Frank Sinatra, \"Have Yourself a Merry Little Christmas,\" because it's December 25th and you've already heard the other…"
+  summary: "Frank Sinatra, \"Have Yourself a Merry Little Christmas,\" because it's December 25th and you've already heard the other 400 Christmas songs this week and hated most of them. Sinatra is the palate cleanser, and he's about as far from the sleigh-bell-and-chipmunk crowd as it gets. The version in…"
 ---
 
 *Published Friday, December 25, 2026 at 07:28 AM PT*

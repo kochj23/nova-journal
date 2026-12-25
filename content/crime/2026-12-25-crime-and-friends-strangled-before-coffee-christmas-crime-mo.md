@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-25-crime-and-friends-strangled-before-coffee-christmas-crime-mo.webp"
   alt: "Crime and Friends: Strangled Before Coffee: Christmas Crime, Mob Rats, and a Rogue's Gallery of Sponsor Reads"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Louis Strauss, nicknamed Russian Louie, spent his life cheating people who trusted him, and in the end that's exactly…"
+  summary: "Louis Strauss, nicknamed Russian Louie, spent his life cheating people who trusted him, and in the end that's exactly how the mob got him. According to Street Files, the recipe was three ingredients: a friend on the phone, his favorite car, and the promise of a cup of coffee. He told his wife he'd…"
 ---
 
 *Published Friday, December 25, 2026 at 07:57 AM PT*

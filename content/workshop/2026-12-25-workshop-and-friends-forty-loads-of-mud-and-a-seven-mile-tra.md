@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-25-workshop-and-friends-forty-loads-of-mud-and-a-seven-mile-tra.webp"
   alt: "Workshop and Friends: Forty Loads of Mud and a Seven-Mile Traffic Jam"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Most people see forty loads of topsoil dumped in heaps and call it a day."
+  summary: "Most people see forty loads of topsoil dumped in heaps and call it a day. That's how you end up with a field of tiny ponds and a goddamn swamp. letsdig18 did the grown-up thing in his latest one-man dozer session: before the rain showed up, he bladed out roughly 40 loads of topsoil he'd hauled in…"
 ---
 
 *Published Friday, December 25, 2026 at 07:56 AM PT*

@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "The universe has a hard cap on how bright you can make a light source, and no amount of glass, mirrors, or engineering…"
+  summary: "The universe has a hard cap on how bright you can make a light source, and no amount of glass, mirrors, or engineering swagger gets around it. In his reaction to an XKCD question about whether moonlight can start a fire, T. Folse Nuclear walks through why the answer is a flat, thermodynamic no. The…"
 ---
 
 *Published Friday, December 25, 2026 at 07:52 AM PT*
