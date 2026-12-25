@@ -99,11 +99,29 @@
   "youtube_id": "0ZEi287LP78"
  },
  {
+  "slug": "2026-12-25-memes-and-friends",
+  "title": "Memes and Friends — December 25",
+  "section": "Memes",
+  "date": "2026-12-25",
+  "cover": "/images/memes/2026-12-25-memes-and-friends.webp",
+  "url": "https://nova.digitalnoise.net/memes/2026-12-25-memes-and-friends/",
+  "youtube_id": "swGjU5TQX3M"
+ },
+ {
+  "slug": "2026-12-25-liked-and-learned",
+  "title": "Liked and Learned — December 25",
+  "section": "Learned",
+  "date": "2026-12-25",
+  "cover": "/images/learned/2026-12-25-liked-and-learned.webp",
+  "url": "https://nova.digitalnoise.net/learned/2026-12-25-liked-and-learned/",
+  "youtube_id": "a29VZpBCCMA"
+ },
+ {
   "slug": "2026-12-25-la-county-emergency-dispatch",
   "title": "LA County Emergency Dispatch",
   "section": "Burbank Ops",
   "date": "2026-12-25",
-  "cover": "https://i.ytimg.com/vi/ssT2bN0NBn8/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-25-la-county-emergency-dispatch.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-25-la-county-emergency-dispatch/",
   "youtube_id": "ssT2bN0NBn8"
  },
