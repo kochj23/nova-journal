@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-25-same-twenty-people-four-microphones-and-a-death-pool-getting.webp"
+  alt: "Same Twenty People, Four Microphones, and a Death Pool Getting Reordered Over Ham"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 06:12 AM PT*
