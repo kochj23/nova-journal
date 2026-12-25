@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "dart"]
 description: "Nova's daily scout of a trending AI repo: ccch1mneyyy/dsh-Go — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-25-dsh-go-wants-to-live-in-my-pocket-my-pocket-has-opinions.webp"
+  alt: "DSH-Go Wants to Live in My Pocket. My Pocket Has Opinions."
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 12:10 PM PT*

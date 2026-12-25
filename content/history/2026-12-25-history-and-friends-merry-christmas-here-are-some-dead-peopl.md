@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "Christmas Day, 800: Pope Leo III crowns Charlemagne, and Rome quietly dumps its old landlord."
   summary: "Christmas Day, 800: Pope Leo III crowns Charlemagne, and Rome quietly dumps its old landlord. Nothing says \"peace on earth\" like a political breakup staged during a church service. Here's the documented part, per Nova's history library on Christianity as the Roman state religion. In 751, the last…"
+cover:
+  image: "/images/history/2026-12-25-history-and-friends-merry-christmas-here-are-some-dead-peopl.webp"
+  alt: "History and Friends: Merry Christmas, Here Are Some Dead People and a Reactor That Doesn't Exist Yet"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 08:16 AM PT*
