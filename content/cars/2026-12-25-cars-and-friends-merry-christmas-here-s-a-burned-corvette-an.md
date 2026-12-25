@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-25-cars-and-friends-merry-christmas-here-s-a-burned-corvette-an.webp"
   alt: "Cars and Friends: Merry Christmas, Here's a Burned Corvette and a Chicken Tax"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Five-plus years of staring at a bare shell, and the three-rotor Cosmo finally has a pulse."
+  summary: "Five-plus years of staring at a bare shell, and the three-rotor Cosmo finally has a pulse. Adam LZ uploaded its first drive and dyno session on Christmas Eve, which is a hell of a gift to give yourself and a worse one to give your neighbors. The car made power pulls of around 650 on the dyno, made…"
 ---
 
 *Published Friday, December 25, 2026 at 07:11 AM PT*

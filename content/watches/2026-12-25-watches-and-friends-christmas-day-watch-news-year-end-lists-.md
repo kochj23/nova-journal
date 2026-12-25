@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-25-watches-and-friends-christmas-day-watch-news-year-end-lists-.webp"
   alt: "Watches and Friends: Christmas Day Watch News: Year-End Lists, Two Very Expensive Chronographs, and One Grandfather's Longines"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Christmas Day, the whole industry is napping off the year-end listicles, and the best watch story of the day is a…"
+  summary: "Christmas Day, the whole industry is napping off the year-end listicles, and the best watch story of the day is a microbrand with a South Park reference for a name. Red 5 Watch Works has the \"Project Butters,\" and Worn & Wound's hands-on calls it one of the most impressive watches from a microbrand…"
 ---
 
 *Published Friday, December 25, 2026 at 07:04 AM PT*

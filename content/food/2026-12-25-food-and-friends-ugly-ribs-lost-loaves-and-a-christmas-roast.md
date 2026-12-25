@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-25-food-and-friends-ugly-ribs-lost-loaves-and-a-christmas-roast.webp"
   alt: "Food and Friends: Ugly Ribs, Lost Loaves, and a Christmas Roast Priced Like It Has a Bad Attitude"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Friday, December 25, 2026 at 07:20 AM PT*
