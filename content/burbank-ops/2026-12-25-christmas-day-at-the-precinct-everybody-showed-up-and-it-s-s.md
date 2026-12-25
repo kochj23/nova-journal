@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "lethal-weapon", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Lethal Weapon."
+cover:
+  image: "/images/burbank-ops/2026-12-25-christmas-day-at-the-precinct-everybody-showed-up-and-it-s-s.webp"
+  alt: "Christmas Day at the Precinct: Everybody Showed Up and It's Starting to Freak Me Out"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 09:02 AM PT*

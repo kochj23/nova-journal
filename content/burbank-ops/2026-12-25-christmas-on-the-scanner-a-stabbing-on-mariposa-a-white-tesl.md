@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-25-christmas-on-the-scanner-a-stabbing-on-mariposa-a-white-tesl.webp"
+  alt: "Christmas on the Scanner: A Stabbing on Mariposa, a White Tesla Nobody Can Find, and Pie Consequences"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 08:07 AM PT*

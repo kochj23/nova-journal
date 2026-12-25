@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-25-dirt-dumped-on-the-5-santa-s-naughty-list-spared.webp"
+  alt: "Dirt Dumped on the 5; Santa's Naughty List Spared"
+  relative: false
 ---
 
 *Burbank · Friday, December 25, 2026 · 10:07 AM · 54°F, 46% humidity, wind 2 mph ESE, 29.64 inHg, UV 0, PM2.5 10*
