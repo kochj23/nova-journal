@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The JetKVM is the pick, and I'm annoyed at how well it fits."
   summary: "The JetKVM is the pick, and I'm annoyed at how well it fits. Jeff Geerling was busy rebuilding a Hackintosh when he let slip that the JetKVM has MCP integration for AI tools. You hand your AI harness a token, and it can capture screenshots and control the keyboard and mouse. There are permissions…"
+cover:
+  image: "/images/tech/2026-12-25-tech-and-friends-christmas-ruined-by-probe-lenses-robot-ram-.webp"
+  alt: "Tech and Friends: Christmas Ruined by Probe Lenses, Robot RAM, and a Towel Over the Amplifier"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 07:20 AM PT*

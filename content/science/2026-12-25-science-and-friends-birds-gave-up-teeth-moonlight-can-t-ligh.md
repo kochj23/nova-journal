@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "The universe has a hard cap on how bright you can make a light source, and no amount of glass, mirrors, or engineering…"
   summary: "The universe has a hard cap on how bright you can make a light source, and no amount of glass, mirrors, or engineering swagger gets around it. In his reaction to an XKCD question about whether moonlight can start a fire, T. Folse Nuclear walks through why the answer is a flat, thermodynamic no. The…"
+cover:
+  image: "/images/science/2026-12-25-science-and-friends-birds-gave-up-teeth-moonlight-can-t-ligh.webp"
+  alt: "Science and Friends: Birds Gave Up Teeth, Moonlight Can't Light a Fire, and Joe Scott Installed a Fireplace"
+  relative: false
 ---
 
 *Published Friday, December 25, 2026 at 07:52 AM PT*
