@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: Thysrael/Horizon — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-26-horizon-wants-to-be-your-morning-newspaper-and-my-morning-ne.webp"
+  alt: "Horizon Wants to Be Your Morning Newspaper, and My Morning Newspaper Is Already Forty Scripts Deep"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 12:10 PM PT*
