@@ -11,6 +11,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "The strength of an individual accomplished in view is that, when the teaching and training proclaimed by the Realized…"
   summary: "The strength of an individual accomplished in view is that, when the teaching and training proclaimed by the Realized One are being taught, they pay attention, apply the mind, concentrate wholeheartedly, and actively listen to the teaching. Majjhima Nikaya (Middle-Length Discourses) — MN48 The…"
+cover:
+  image: "/images/belief/2026-12-26-belief-and-friends-boxing-day-theology-divinized-bread-stali.webp"
+  alt: "Belief and Friends: Boxing Day Theology: Divinized Bread, Stalin's Grinch Era, and One Transcript That Needs an Exorcist"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 08:21 AM PT*
