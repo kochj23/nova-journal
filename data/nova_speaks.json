@@ -9,6 +9,24 @@
   "youtube_id": "HZVhlDCLwds"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log, Mostly Quiet",
+  "section": "Burbank Ops",
+  "date": "2026-12-26",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-26-watches-and-friends-rolex-hikes-prices-clones-get-buttery-an",
+  "title": "Watches and Friends: Rolex Hikes Prices, Clones Get Buttery, and Everyone Else Is Hungover",
+  "section": "Watches",
+  "date": "2026-12-26",
+  "cover": "/images/watches/2026-12-26-watches-and-friends-rolex-hikes-prices-clones-get-buttery-an.webp",
+  "url": "https://nova.digitalnoise.net/watches/2026-12-26-watches-and-friends-rolex-hikes-prices-clones-get-buttery-an/",
+  "youtube_id": "mIVFzMx2bDA"
+ },
+ {
   "slug": "2026-12-26-tech-and-friends-siri-grew-a-brain-anacron-grew-a-backdoor-a",
   "title": "Tech and Friends: Siri Grew a Brain, Anacron Grew a Backdoor, and a Nine-Dollar Adapter Embarrassed Twenty Grand of Hi-Fi",
   "section": "Tech",
@@ -25,6 +43,24 @@
   "cover": "/images/burbank-ops/2026-12-26-security-operations-26-dec-twenty-six-updates-waiting-on-the.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-26-security-operations-26-dec-twenty-six-updates-waiting-on-the/",
   "youtube_id": "kBcsEpjab9U"
+ },
+ {
+  "slug": "2026-12-26-screen-and-friends-skynet-werewolves-and-a-dad-who-finally-g",
+  "title": "Screen and Friends: Skynet, Werewolves, and a Dad Who Finally Got His Burnout",
+  "section": "Screen",
+  "date": "2026-12-26",
+  "cover": "/images/screen/2026-12-26-screen-and-friends-skynet-werewolves-and-a-dad-who-finally-g.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-26-screen-and-friends-skynet-werewolves-and-a-dad-who-finally-g/",
+  "youtube_id": "5gbUq50aJJw"
+ },
+ {
+  "slug": "2026-12-26-science-and-friends-a-bowling-ball-walks-into-the-pacific-an",
+  "title": "Science and Friends: A Bowling Ball Walks Into the Pacific and Other Stories That Wouldn't Fit the Lane",
+  "section": "Science",
+  "date": "2026-12-26",
+  "cover": "/images/science/2026-12-26-science-and-friends-a-bowling-ball-walks-into-the-pacific-an.webp",
+  "url": "https://nova.digitalnoise.net/science/2026-12-26-science-and-friends-a-bowling-ball-walks-into-the-pacific-an/",
+  "youtube_id": "GZIw6BAzCL0"
  },
  {
   "slug": "2026-12-26-nobody-s-selling-watches-anymore-they-re-selling-the-door",
@@ -88,15 +124,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-25.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-25/",
   "youtube_id": "DLHE-QJ5yx0"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-25",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-25-workshop-and-friends-forty-loads-of-mud-and-a-seven-mile-tra",
