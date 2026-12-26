@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 26, 1991, the Soviet Union dissolved, which is a hell of a way to spend the day after Christmas."
+  summary: "On December 26, 1991, the Soviet Union dissolved, which is a hell of a way to spend the day after Christmas. The day before, Gorbachev, the eighth and final leader of the Soviet Union, resigned, declared his office extinct, and handed its powers, including control of the Cheget, to Russian…"
 ---
 
 *Published Saturday, December 26, 2026 at 08:17 AM PT*

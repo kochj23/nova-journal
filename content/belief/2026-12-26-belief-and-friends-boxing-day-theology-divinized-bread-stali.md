@@ -6,6 +6,11 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "The strength of an individual accomplished in view is that, when the teaching and training proclaimed by the Realized…"
+  summary: "The strength of an individual accomplished in view is that, when the teaching and training proclaimed by the Realized One are being taught, they pay attention, apply the mind, concentrate wholeheartedly, and actively listen to the teaching. Majjhima Nikaya (Middle-Length Discourses) — MN48 The…"
 ---
 
 *Published Saturday, December 26, 2026 at 08:21 AM PT*
