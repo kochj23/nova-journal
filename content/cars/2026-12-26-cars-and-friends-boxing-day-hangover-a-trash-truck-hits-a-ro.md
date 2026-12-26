@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-26-cars-and-friends-boxing-day-hangover-a-trash-truck-hits-a-ro.webp"
   alt: "Cars and Friends: Boxing Day Hangover: A Trash Truck Hits a Rotary, a Comet Misses on Six, and the Blackest Dip Known to Plasti"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Ryan has spent years collecting motorcycles, and now he's giving the whole stable up."
+  summary: "Ryan has spent years collecting motorcycles, and now he's giving the whole stable up. Mecum Auctions just put out a feature on the Sinless Cycles Collection, headed to Mecum Las Vegas Motorcycles 2027. The video is part auction preview, part hostage situation with a happy ending. The headline bike…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:11 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-26-military-and-friends-ceasefire-cruise-missiles-and-a-very-la.webp"
   alt: "Military and Friends: Ceasefire, Cruise Missiles, and a Very Large Chessboard"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On this day in 1915, the Emirate of Nejd and Hasa signed the Treaty of Darin and agreed to enter the First World War as…"
+  summary: "On this day in 1915, the Emirate of Nejd and Hasa signed the Treaty of Darin and agreed to enter the First World War as an ally of Britain. Nothing says \"reliable partner\" like a deal inked about eleven months after your own offensive fell flat on its ass. In January 1915 the emirate had attacked…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:33 AM PT*

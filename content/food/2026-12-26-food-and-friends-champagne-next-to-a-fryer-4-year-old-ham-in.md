@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-26-food-and-friends-champagne-next-to-a-fryer-4-year-old-ham-in.webp"
   alt: "Food and Friends: Champagne Next to a Fryer, 4-Year-Old Ham in a Smoker, and Two Rap Reactions That Wandered Into a Food Column"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Saturday, December 26, 2026 at 07:20 AM PT*

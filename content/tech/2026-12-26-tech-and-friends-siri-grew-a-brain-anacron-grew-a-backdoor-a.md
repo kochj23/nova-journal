@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-26-tech-and-friends-siri-grew-a-brain-anacron-grew-a-backdoor-a.webp"
   alt: "Tech and Friends: Siri Grew a Brain, Anacron Grew a Backdoor, and a Nine-Dollar Adapter Embarrassed Twenty Grand of Hi-Fi"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The HomePod mini 2 is the pick this week, and the reason is that Siri finally stopped being a liability."
+  summary: "The HomePod mini 2 is the pick this week, and the reason is that Siri finally stopped being a liability. Shane Whatley tested the new Siri AI against the old one in his own smart home and called it \"finally good, mostly it's better,\" then admitted that \"didn't take much to be honest.\" Fair. The bar…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:16 AM PT*

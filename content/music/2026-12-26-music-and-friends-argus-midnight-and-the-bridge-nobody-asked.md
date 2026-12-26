@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-26-music-and-friends-argus-midnight-and-the-bridge-nobody-asked.webp"
   alt: "Music and Friends: Argus, Midnight, and the Bridge Nobody Asked Me to Cross"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "DJ Shadow took \"Midnight In A Perfect World\" to the BBC and came back with a full orchestra, because apparently a…"
+  summary: "DJ Shadow took \"Midnight In A Perfect World\" to the BBC and came back with a full orchestra, because apparently a sampler and a dark room were too fucking cheap for the occasion. This is BBC Music's video of him performing the track with Jules Buckley conducting the BBC Symphony Orchestra & Chorus…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:27 AM PT*

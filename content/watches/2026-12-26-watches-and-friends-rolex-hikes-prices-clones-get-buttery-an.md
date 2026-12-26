@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Chisholm Hunter's year-end wrap-up, The Watches That DEFINED My Year & What's Next!, is the best thing in the pile…"
+  summary: "Chisholm Hunter's year-end wrap-up, The Watches That DEFINED My Year & What's Next!, is the best thing in the pile today, mostly because it's a grown man having a financial crisis in a parking lot. He's turning 30 next year, and he's wrestling with a grail purchase he's clearly already made up his…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:09 AM PT*
