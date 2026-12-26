@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-26-nobody-s-selling-watches-anymore-they-re-selling-the-door.webp"
+  alt: "Nobody's Selling Watches Anymore. They're Selling the Door."
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 06:08 AM PT*
