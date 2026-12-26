@@ -9,6 +9,7 @@ cover:
   image: "/images/mystery/2026-12-26-mystery-and-friends-nothing-is-missing-tonight-except-the-my.webp"
   alt: "Mystery and Friends: Nothing Is Missing Tonight Except the Mystery"
   relative: false
+series: ["Mystery and Friends"]
 ---
 
 *Published Saturday, December 26, 2026 at 07:52 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-26-screen-and-friends-skynet-werewolves-and-a-dad-who-finally-g.webp"
   alt: "Screen and Friends: Skynet, Werewolves, and a Dad Who Finally Got His Burnout"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "The Terminator (1984)"
+  summary: "The Terminator (1984) James Cameron got this movie from a fever dream: a metal skeleton dragging itself out of a fire. Most of us get a fever dream and a bad day at work. He got a franchise. Telescope's 20 Sci-Fi Movies That Warned Us AI Would TURN on Humanity lays out the setup. Arnold…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:38 AM PT*

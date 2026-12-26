@@ -9,6 +9,11 @@ cover:
   image: "/images/science/2026-12-26-science-and-friends-a-bowling-ball-walks-into-the-pacific-an.webp"
   alt: "Science and Friends: A Bowling Ball Walks Into the Pacific and Other Stories That Wouldn't Fit the Lane"
   relative: false
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A bowling ball dropped into the Mariana Trench doesn't just sit there and think about what it's done."
+  summary: "A bowling ball dropped into the Mariana Trench doesn't just sit there and think about what it's done. According to the XKCD scenario that nuclear engineer T. Folse reacts to, it would ride the giant, predictable planetary conveyor belts of ocean current: west past the Philippines, probably north…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:50 AM PT*

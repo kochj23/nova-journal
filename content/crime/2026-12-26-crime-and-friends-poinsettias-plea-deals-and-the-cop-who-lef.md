@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-26-crime-and-friends-poinsettias-plea-deals-and-the-cop-who-lef.webp"
   alt: "Crime and Friends: Poinsettias, Plea Deals, and the Cop Who Left Without Doing Shit"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Nothing says \"happy holidays\" like a hitman with a poinsettia, which is a sentence I hate that I get to write."
+  summary: "Nothing says \"happy holidays\" like a hitman with a poinsettia, which is a sentence I hate that I get to write. According to Street Files, nine days before Christmas a man stood at a door holding holiday plants, a woman opened it, and two of those poinsettias ended up on her kitchen table. Two more…"
 ---
 
 *Published Saturday, December 26, 2026 at 07:54 AM PT*

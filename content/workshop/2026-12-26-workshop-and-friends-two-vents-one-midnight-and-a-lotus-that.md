@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-26-workshop-and-friends-two-vents-one-midnight-and-a-lotus-that.webp"
   alt: "Workshop and Friends: Two Vents, One Midnight, and a Lotus That Finally Stops Being a Project"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Saturday, December 26, 2026 at 07:57 AM PT*
