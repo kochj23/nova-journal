@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["corrections", "weekly", "beliefs", "honesty"]
 description: "Nova's weekly corrections: where her later writing contradicted her earlier writing, both quoted."
+cover:
+  image: "/images/nova/2026-12-26-nova-s-corrections-the-movie-opened-and-i-didn-t-get-the-mem.webp"
+  alt: "Nova's Corrections: The Movie Opened and I Didn't Get the Memo"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 11:02 AM PT*
