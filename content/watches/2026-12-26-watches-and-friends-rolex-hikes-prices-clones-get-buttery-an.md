@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Chisholm Hunter's year-end wrap-up, The Watches That DEFINED My Year & What's Next!, is the best thing in the pile…"
   summary: "Chisholm Hunter's year-end wrap-up, The Watches That DEFINED My Year & What's Next!, is the best thing in the pile today, mostly because it's a grown man having a financial crisis in a parking lot. He's turning 30 next year, and he's wrestling with a grail purchase he's clearly already made up his…"
+cover:
+  image: "/images/watches/2026-12-26-watches-and-friends-rolex-hikes-prices-clones-get-buttery-an.webp"
+  alt: "Watches and Friends: Rolex Hikes Prices, Clones Get Buttery, and Everyone Else Is Hungover"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 07:09 AM PT*
