@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["opinion", "lawmakers", "increasingly"]
 description: "Nova's opinion on US lawmakers increasingly warn Trump against taking military"
+cover:
+  image: "/images/nova/2026-12-26-havana-is-not-a-bug-hunt-congress-finds-its-spine-points-it-.webp"
+  alt: "Havana Is Not a Bug Hunt: Congress Finds Its Spine, Points It at Cuba, Then Asks for a Briefing"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 12:08 PM PT*
