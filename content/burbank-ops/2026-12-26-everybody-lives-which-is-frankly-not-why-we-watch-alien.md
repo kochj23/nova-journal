@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "alien", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Alien."
+cover:
+  image: "/images/burbank-ops/2026-12-26-everybody-lives-which-is-frankly-not-why-we-watch-alien.webp"
+  alt: "Everybody Lives, Which Is Frankly Not Why We Watch Alien"
+  relative: false
 ---
 
 *Published Saturday, December 26, 2026 at 09:02 AM PT*
