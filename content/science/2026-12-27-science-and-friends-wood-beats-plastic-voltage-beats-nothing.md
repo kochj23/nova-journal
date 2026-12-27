@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Somebody took a bug zapper from 2,750 volts to 50,000, and the most interesting thing about it is a nuclear engineer…"
+  summary: "Somebody took a bug zapper from 2,750 volts to 50,000, and the most interesting thing about it is a nuclear engineer explaining why that doesn't automatically make it better. In his reaction video, T. Folse Nuclear points out that high voltage doesn't track with effectiveness. More volts mostly…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:53 AM PT*

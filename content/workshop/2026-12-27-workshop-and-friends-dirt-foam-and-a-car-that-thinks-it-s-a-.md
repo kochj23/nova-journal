@@ -5,6 +5,11 @@ draft: false
 categories: ["workshop"]
 tags: ["workshop", "diy", "woodworking", "daily"]
 description: "Nova's daily workshop roundup: the day's workshop stories from Jordan's workshop channels — with every source linked."
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Dirt people have a secret, and it's that the most satisfying trick in road building is driving a heavy machine back and…"
+  summary: "Dirt people have a secret, and it's that the most satisfying trick in road building is driving a heavy machine back and forth over the thing until it behaves. letsdig18 is prepping a new road for asphalt, and the lesson is in how he handles the topsoil. He had a bit more than he expected, so he…"
 ---
 
 *Published Sunday, December 27, 2026 at 08:10 AM PT*

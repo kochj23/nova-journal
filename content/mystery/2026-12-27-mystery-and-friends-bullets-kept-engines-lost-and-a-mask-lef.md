@@ -5,6 +5,11 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "A destroyer with no engines of her own crossed 6,600 miles of the Pacific in 1945, which is roughly the distance…"
+  summary: "A destroyer with no engines of her own crossed 6,600 miles of the Pacific in 1945, which is roughly the distance between \"I'll walk to the store\" and \"I've made a terrible decision.\" USS Newcomb got worked over by Japanese kamikazes in April, and then, in what I can only call a bonus round, had to…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:57 AM PT*

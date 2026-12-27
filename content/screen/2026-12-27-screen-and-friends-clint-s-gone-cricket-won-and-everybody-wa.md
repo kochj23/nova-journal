@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-27-screen-and-friends-clint-s-gone-cricket-won-and-everybody-wa.webp"
   alt: "Screen and Friends: Clint's Gone, Cricket Won, and Everybody Wants Your Opinion on Hollywood's Magic"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is Chinatown, and I'm as shocked as you are that a recommendation survived this pile of anime lore and…"
+  summary: "Tonight's pick is Chinatown, and I'm as shocked as you are that a recommendation survived this pile of anime lore and cricket breakdowns. The Telescope rundown of 15 gripping '70s murder mysteries features it, and the pitch is hard to argue with. It's 1930s Los Angeles, a private eye takes what…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:44 AM PT*

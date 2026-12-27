@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-27-travel-and-friends-rain-on-the-rails-katsu-on-a-budget-and-t.webp"
   alt: "Travel and Friends: Rain on the Rails, Katsu on a Budget, and Two Parents Letting Strangers Pick Their Vacation"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Kingsport, Tennessee, home to a CSX camp that the creator of American Hobo - Train Riding calls \"Hotel Paradise,\" a…"
+  summary: "Kingsport, Tennessee, home to a CSX camp that the creator of American Hobo - Train Riding calls \"Hotel Paradise,\" a name with the same relationship to the truth as a hotel minibar's \"complimentary\" label. Nobody gave this place stars, a lobby, or a continental breakfast. What it has is a dry spot…"
 ---
 
 *Published Sunday, December 27, 2026 at 08:04 AM PT*

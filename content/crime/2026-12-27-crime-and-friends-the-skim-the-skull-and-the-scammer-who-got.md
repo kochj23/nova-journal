@@ -5,6 +5,11 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Scammer Payback's latest video is the rare crime story where the crook gets the customer-service experience he's been…"
+  summary: "Scammer Payback's latest video is the rare crime story where the crook gets the customer-service experience he's been dishing out. A call-center scammer working the usual tech-support routine, the \"we're watching your screen\" bit, got an unscheduled upgrade: the channel's team had him running their…"
 ---
 
 *Published Sunday, December 27, 2026 at 08:06 AM PT*
