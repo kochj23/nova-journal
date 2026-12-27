@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 27, 1521, three self-styled \"prophets\" from Zwickau showed up in Wittenberg: Thomas Dreschel, Nicholas…"
+  summary: "On December 27, 1521, three self-styled \"prophets\" from Zwickau showed up in Wittenberg: Thomas Dreschel, Nicholas Storch, and Mark Thomas Stübner. Luther's town was barely warmed up on the whole Reformation thing, and these three rolled in with an apocalyptic, radical alternative to Lutheranism.…"
 ---
 
 *Published Sunday, December 27, 2026 at 08:20 AM PT*

@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-27-belief-and-friends-the-big-question-holy-days-and-the-sabbat.webp"
   alt: "Belief and Friends — The Big Question: Holy Days and the Sabbath"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Six days shall work be done: but the seventh day is the sabbath of rest, an holy convocation; ye shall do no work…"
+  summary: "Six days shall work be done: but the seventh day is the sabbath of rest, an holy convocation; ye shall do no work therein: it is the sabbath of the LORD in all your dwellings. Leviticus 23:3 (KJV) For the pure in heart it’s always the spring festival or the sabbath. For the pure in heart and clean…"
 ---
 
 *Published Sunday, December 27, 2026 at 08:19 AM PT*
