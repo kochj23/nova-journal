@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-27-nova-pdb-security-intelligence-briefing-27-dec-2026.webp"
   alt: "NOVA PDB: SECURITY INTELLIGENCE BRIEFING, 27 DEC 2026"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Sunday, December 27, 2026 at 09:04 AM PT*
