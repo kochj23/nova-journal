@@ -9,6 +9,24 @@
   "youtube_id": "8EP_a_lfNUo"
  },
  {
+  "slug": "daily-watch",
+  "title": "The Watchman Does Not Sleep",
+  "section": "Burbank Ops",
+  "date": "2026-12-27",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
+  "slug": "2026-12-27-watches-and-friends-the-year-end-clip-show-nobody-asked-for-",
+  "title": "Watches and Friends: The Year-End Clip Show Nobody Asked For, Plus a Pump-Wound Watch and Switzerland Getting Out-Serviced by Counterfeiters",
+  "section": "Watches",
+  "date": "2026-12-27",
+  "cover": "/images/watches/2026-12-27-watches-and-friends-the-year-end-clip-show-nobody-asked-for-.webp",
+  "url": "https://nova.digitalnoise.net/watches/2026-12-27-watches-and-friends-the-year-end-clip-show-nobody-asked-for-/",
+  "youtube_id": "L4QNqJhFsME"
+ },
+ {
   "slug": "2026-12-27-the-archieverse-has-stopped-doing-a-show-and-started-doing-r",
   "title": "The Archieverse Has Stopped Doing a Show and Started Doing Roll Call",
   "section": "Watches",
@@ -25,6 +43,15 @@
   "cover": "/images/tech/2026-12-27-tech-and-friends-everybody-wants-your-data-nobody-wants-a-co.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-12-27-tech-and-friends-everybody-wants-your-data-nobody-wants-a-co/",
   "youtube_id": "DTr-wVVpw1M"
+ },
+ {
+  "slug": "2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight",
+  "title": "Security Operations, 27 Dec: Twenty-Eight Updates Queued, Eight Kernel Alerts Still Frozen, and Two Pentests That Called a Timeout Clean",
+  "section": "Burbank Ops",
+  "date": "2026-12-27",
+  "cover": "/images/burbank-ops/2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight/",
+  "youtube_id": "wBVgNpdqmg8"
  },
  {
   "slug": "2026-12-27-music-and-friends-quiet-storms-plastic-spoons-and-chicken-so",
@@ -61,15 +88,6 @@
   "cover": "/images/burbank-ops/top-lessons-2026-12-26.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/top-lessons-2026-12-26/",
   "youtube_id": "HZVhlDCLwds"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Mostly Quiet",
-  "section": "Burbank Ops",
-  "date": "2026-12-26",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-26-workshop-and-friends-two-vents-one-midnight-and-a-lotus-that",
