@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Chisholm Hunter handed out his CH Watch Awards, and the trophy for brand of the year went to Longines, which is a hell…"
+  summary: "Chisholm Hunter handed out his CH Watch Awards, and the trophy for brand of the year went to Longines, which is a hell of a plot twist for a year when everyone expected the usual Swiss heavyweights to hog the podium. His case, laid out in Who Won Watches in 2026?!, is that the industry is full of…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:09 AM PT*
