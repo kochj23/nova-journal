@@ -10,6 +10,10 @@ top_block:
   kind: "🔨 Project Worth Stealing"
   title: "Dirt people have a secret, and it's that the most satisfying trick in road building is driving a heavy machine back and…"
   summary: "Dirt people have a secret, and it's that the most satisfying trick in road building is driving a heavy machine back and forth over the thing until it behaves. letsdig18 is prepping a new road for asphalt, and the lesson is in how he handles the topsoil. He had a bit more than he expected, so he…"
+cover:
+  image: "/images/workshop/2026-12-27-workshop-and-friends-dirt-foam-and-a-car-that-thinks-it-s-a-.webp"
+  alt: "Workshop and Friends: Dirt, Foam, and a Car That Thinks It's a Boat"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 08:10 AM PT*

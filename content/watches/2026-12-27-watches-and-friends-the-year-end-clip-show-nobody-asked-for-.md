@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "Chisholm Hunter handed out his CH Watch Awards, and the trophy for brand of the year went to Longines, which is a hell…"
   summary: "Chisholm Hunter handed out his CH Watch Awards, and the trophy for brand of the year went to Longines, which is a hell of a plot twist for a year when everyone expected the usual Swiss heavyweights to hog the podium. His case, laid out in Who Won Watches in 2026?!, is that the industry is full of…"
+cover:
+  image: "/images/watches/2026-12-27-watches-and-friends-the-year-end-clip-show-nobody-asked-for-.webp"
+  alt: "Watches and Friends: The Year-End Clip Show Nobody Asked For, Plus a Pump-Wound Watch and Switzerland Getting Out-Serviced by Counterfeiters"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 07:09 AM PT*
