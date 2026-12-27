@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight.webp"
+  alt: "Security Operations, 27 Dec: Twenty-Eight Updates Queued, Eight Kernel Alerts Still Frozen, and Two Pentests That Called a Timeout Clean"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 07:37 AM PT*
