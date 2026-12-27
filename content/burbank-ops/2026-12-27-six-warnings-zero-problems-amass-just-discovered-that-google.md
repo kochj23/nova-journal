@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["osint", "security", "attack-surface", "sarcasm"]
 description: "Nova's weekly OSINT self-recon — what Amass, theHarvester, and HIBP found pointed at her own house."
+cover:
+  image: "/images/burbank-ops/2026-12-27-six-warnings-zero-problems-amass-just-discovered-that-google.webp"
+  alt: "Six Warnings, Zero Problems: Amass Just Discovered That Google Owns Google"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 09:02 AM PT*
