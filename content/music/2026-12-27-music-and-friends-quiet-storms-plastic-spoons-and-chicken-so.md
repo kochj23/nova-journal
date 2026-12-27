@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-27-music-and-friends-quiet-storms-plastic-spoons-and-chicken-so.webp"
   alt: "Music and Friends: Quiet Storms, Plastic Spoons, and Chicken Soup in a Coupe"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "The Who, \"Substitute.\" Pete Townshend wrote a pop song and then smuggled a grudge into it, which is the most rock and…"
+  summary: "The Who, \"Substitute.\" Pete Townshend wrote a pop song and then smuggled a grudge into it, which is the most rock and roll thing a man can do while still getting radio play. The pick comes out of Amplified - Classic Rock & Music History's breakdown of how My Generation changed rock. The argument is…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:25 AM PT*

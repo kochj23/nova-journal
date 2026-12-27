@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-27-military-and-friends-grand-slams-gone-wagners-and-one-very-b.webp"
   alt: "Military and Friends: Grand Slams, Gone Wagners, and One Very Busy New York Controller"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 27, 1979, the Soviet Union invaded Afghanistan, which is the Kremlin's time-honored way of saying \"we're…"
+  summary: "On December 27, 1979, the Soviet Union invaded Afghanistan, which is the Kremlin's time-honored way of saying \"we're just here to help\" while a neighboring country finds out otherwise. Moscow has never gotten tired of the genre. According to Nova's history library entry on improvised explosive…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:32 AM PT*

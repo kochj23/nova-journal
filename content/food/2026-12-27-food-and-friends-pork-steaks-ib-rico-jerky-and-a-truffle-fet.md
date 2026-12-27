@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-27-food-and-friends-pork-steaks-ib-rico-jerky-and-a-truffle-fet.webp"
   alt: "Food and Friends: Pork Steaks, Ibérico Jerky, and a Truffle Fettuccine That Doesn't Exist"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Sunday, December 27, 2026 at 07:19 AM PT*

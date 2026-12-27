@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-27-tech-and-friends-everybody-wants-your-data-nobody-wants-a-co.webp"
   alt: "Tech and Friends: Everybody Wants Your Data, Nobody Wants a Corolla Cross"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The Apple Watch Ultra 3 just hit $499 at Best Buy, down from $799, and that's a bargain for a gadget whose entire job…"
+  summary: "The Apple Watch Ultra 3 just hit $499 at Best Buy, down from $799, and that's a bargain for a gadget whose entire job is nagging you about your pulse. MacRumors calls it a new all-time low, beating the pre-Christmas price by $50. Both the Black and Natural models are at that price, and the Milanese…"
 ---
 
 *Published Sunday, December 27, 2026 at 07:16 AM PT*
