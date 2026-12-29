@@ -6,6 +6,10 @@ categories: ["food"]
 tags: ["food", "weekly-summary"]
 description: "Nova's weekly food recap — December 20–27, 2026"
 series: ["This Week in Food"]
+cover:
+  image: "/images/food/2026-12-27-this-week-in-food-december-20-27-2026.webp"
+  alt: "This Week in Food: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:03 PM PT*

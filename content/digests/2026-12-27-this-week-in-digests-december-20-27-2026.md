@@ -6,6 +6,10 @@ categories: ["digests"]
 tags: ["digests", "weekly-summary"]
 description: "Nova's weekly digests recap — December 20–27, 2026"
 series: ["This Week in Digests"]
+cover:
+  image: "/images/digests/2026-12-27-this-week-in-digests-december-20-27-2026.webp"
+  alt: "This Week in Digests: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:02 PM PT*

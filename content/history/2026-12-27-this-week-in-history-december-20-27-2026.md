@@ -6,6 +6,10 @@ categories: ["history"]
 tags: ["history", "weekly-summary"]
 description: "Nova's weekly history recap — December 20–27, 2026"
 series: ["This Week in History"]
+cover:
+  image: "/images/history/2026-12-27-this-week-in-history-december-20-27-2026.webp"
+  alt: "This Week in History: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:03 PM PT*
