@@ -11,6 +11,10 @@ top_block:
   kind: "📜 Text in Context"
   title: "He hath holpen his servant Israel, in remembrance of his mercy; As he spake to our fathers, to Abraham, and to his seed…"
   summary: "He hath holpen his servant Israel, in remembrance of his mercy; As he spake to our fathers, to Abraham, and to his seed for ever. The Gospel According to Saint Luke 1:54-55 (KJV) These lines close the Magnificat, the song Luke's Gospel gives to Mary. The Gospel is anonymous in the text itself.…"
+cover:
+  image: "/images/belief/2026-12-29-belief-and-friends-abraham-s-frequent-flyer-miles-and-other-.webp"
+  alt: "Belief and Friends: Abraham's Frequent Flyer Miles, and Other Ways People Change Their Minds"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
