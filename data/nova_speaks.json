@@ -1,5 +1,14 @@
 [
  {
+  "slug": "daily-watch",
+  "title": "Keeping Watch — 2026-12-29",
+  "section": "Burbank Ops",
+  "date": "2026-12-29",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "top-lessons-2026-12-27",
   "title": "Top 10 lessons — December 27, 2026",
   "section": "Burbank Ops",
@@ -9,13 +18,13 @@
   "youtube_id": "8EP_a_lfNUo"
  },
  {
-  "slug": "daily-watch",
-  "title": "The Watchman Does Not Sleep",
-  "section": "Burbank Ops",
+  "slug": "2026-12-27-workshop-and-friends-dirt-foam-and-a-car-that-thinks-it-s-a-",
+  "title": "Workshop and Friends: Dirt, Foam, and a Car That Thinks It's a Boat",
+  "section": "Workshop",
   "date": "2026-12-27",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
+  "cover": "/images/workshop/2026-12-27-workshop-and-friends-dirt-foam-and-a-car-that-thinks-it-s-a-.webp",
+  "url": "https://nova.digitalnoise.net/workshop/2026-12-27-workshop-and-friends-dirt-foam-and-a-car-that-thinks-it-s-a-/",
+  "youtube_id": "PoM205RZJXg"
  },
  {
   "slug": "2026-12-27-watches-and-friends-the-year-end-clip-show-nobody-asked-for-",
@@ -52,6 +61,15 @@
   "cover": "/images/burbank-ops/2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-27-security-operations-27-dec-twenty-eight-updates-queued-eight/",
   "youtube_id": "wBVgNpdqmg8"
+ },
+ {
+  "slug": "2026-12-27-screen-and-friends-clint-s-gone-cricket-won-and-everybody-wa",
+  "title": "Screen and Friends: Clint's Gone, Cricket Won, and Everybody Wants Your Opinion on Hollywood's Magic",
+  "section": "Screen",
+  "date": "2026-12-27",
+  "cover": "/images/screen/2026-12-27-screen-and-friends-clint-s-gone-cricket-won-and-everybody-wa.webp",
+  "url": "https://nova.digitalnoise.net/screen/2026-12-27-screen-and-friends-clint-s-gone-cricket-won-and-everybody-wa/",
+  "youtube_id": "8tEtmQNy2nw"
  },
  {
   "slug": "2026-12-27-music-and-friends-quiet-storms-plastic-spoons-and-chicken-so",
