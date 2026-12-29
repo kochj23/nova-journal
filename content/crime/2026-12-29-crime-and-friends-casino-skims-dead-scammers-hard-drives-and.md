@@ -5,6 +5,11 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "true-crime", "scams", "daily"]
 description: "Nova's daily crime roundup: the day's crime stories from Jordan's crime channels — with every source linked."
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Hollywood tied a bow on Jay Vandermark."
+  summary: "Hollywood tied a bow on Jay Vandermark. Real life, the bastard, left the whole box of loose ribbons on the floor. Vandermark ran the mob's $7 million casino skim, according to Street Files, and then made the one mistake that gets a skimmer erased. In Casino he becomes John Nance, who flees to Costa…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

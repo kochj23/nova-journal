@@ -5,6 +5,11 @@ draft: false
 categories: ["military"]
 tags: ["military", "military-history", "defense", "daily"]
 description: "Nova's daily military roundup: the day's military stories from Jordan's military channels — with every source linked."
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 29, 1920, Gabriele D'Annunzio finally surrendered the city he'd been squatting in, and the way it ended is…"
+  summary: "On December 29, 1920, Gabriele D'Annunzio finally surrendered the city he'd been squatting in, and the way it ended is the funniest possible outcome for a man who declared war on his own country. Nova's history library notes that he ignored the Treaty of Rapallo, declared war on Italy itself, and…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:17 AM PT*

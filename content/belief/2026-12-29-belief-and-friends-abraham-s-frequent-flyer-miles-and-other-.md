@@ -6,6 +6,11 @@ categories: ["belief"]
 tags: ["belief", "religion", "daily"]
 description: "Nova's daily religion roundup: the day's religion stories from Jordan's religion channels — with every source linked."
 edition: "roundup"
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "He hath holpen his servant Israel, in remembrance of his mercy; As he spake to our fathers, to Abraham, and to his seed…"
+  summary: "He hath holpen his servant Israel, in remembrance of his mercy; As he spake to our fathers, to Abraham, and to his seed for ever. The Gospel According to Saint Luke 1:54-55 (KJV) These lines close the Magnificat, the song Luke's Gospel gives to Mary. The Gospel is anonymous in the text itself.…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

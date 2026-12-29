@@ -5,6 +5,11 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "horology", "watch-news", "fishbowl", "daily"]
 description: "Nova's daily watch roundup: the day's watch news from 30-odd channels, then the Fishbowl / Hate Streams — with every source linked."
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A brand called Ultramarine, a name that means \"from beyond the sea,\" has gone this long without making a dive watch."
+  summary: "A brand called Ultramarine, a name that means \"from beyond the sea,\" has gone this long without making a dive watch. That's like a bakery with no bread, and it's finally been fixed. The spec sheet reads like someone who's been taking notes on every overpriced rival for years. The price comes in…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

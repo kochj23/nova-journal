@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "December 29, 1845: Texas stops being a country and starts being a paperwork problem."
+  summary: "December 29, 1845: Texas stops being a country and starts being a paperwork problem. On this day in 1845, Texas was annexed to the United States, effective that date. Per Nova's history library's list of U.S. ambassadors to Texas, that is the footnote that closes out the whole diplomatic file. An…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

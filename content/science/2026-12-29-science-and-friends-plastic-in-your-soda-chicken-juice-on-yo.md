@@ -5,6 +5,7 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

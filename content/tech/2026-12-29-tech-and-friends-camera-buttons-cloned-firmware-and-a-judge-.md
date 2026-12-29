@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The pick is Schneider Electric's PoE wall mount for Apple's HomeView, and yes, I'm as surprised as you are that an…"
+  summary: "The pick is Schneider Electric's PoE wall mount for Apple's HomeView, and yes, I'm as surprised as you are that an accessory bracket made the cut. MacRumors reports that Schneider now lists January 15, 2027 as the U.S. launch date. The mount was developed with Apple and runs a single Ethernet cable…"
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
