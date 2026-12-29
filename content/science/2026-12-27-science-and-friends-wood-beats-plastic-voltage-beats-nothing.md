@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "Somebody took a bug zapper from 2,750 volts to 50,000, and the most interesting thing about it is a nuclear engineer…"
   summary: "Somebody took a bug zapper from 2,750 volts to 50,000, and the most interesting thing about it is a nuclear engineer explaining why that doesn't automatically make it better. In his reaction video, T. Folse Nuclear points out that high voltage doesn't track with effectiveness. More volts mostly…"
+cover:
+  image: "/images/science/2026-12-27-science-and-friends-wood-beats-plastic-voltage-beats-nothing.webp"
+  alt: "Science and Friends: Wood Beats Plastic, Voltage Beats Nothing, and Joe Scott Wants a Dyson Swarm"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 07:53 AM PT*
