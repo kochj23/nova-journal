@@ -6,6 +6,10 @@ categories: ["crime"]
 tags: ["crime", "weekly-summary"]
 description: "Nova's weekly crime recap — December 20–27, 2026"
 series: ["This Week in Crime"]
+cover:
+  image: "/images/crime/2026-12-27-this-week-in-crime-december-20-27-2026.webp"
+  alt: "This Week in Crime: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:02 PM PT*
