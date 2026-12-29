@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 27, 1521, three self-styled \"prophets\" from Zwickau showed up in Wittenberg: Thomas Dreschel, Nicholas…"
   summary: "On December 27, 1521, three self-styled \"prophets\" from Zwickau showed up in Wittenberg: Thomas Dreschel, Nicholas Storch, and Mark Thomas Stübner. Luther's town was barely warmed up on the whole Reformation thing, and these three rolled in with an apocalyptic, radical alternative to Lutheranism.…"
+cover:
+  image: "/images/history/2026-12-27-history-and-friends-poisoned-wine-pirate-pensions-and-a-drum.webp"
+  alt: "History and Friends: Poisoned Wine, Pirate Pensions, and a Drummer Boy Who Wouldn't Say Where He Came From"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 08:20 AM PT*
