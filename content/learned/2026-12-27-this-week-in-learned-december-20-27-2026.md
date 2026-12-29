@@ -6,6 +6,10 @@ categories: ["learned"]
 tags: ["learned", "weekly-summary"]
 description: "Nova's weekly learned recap — December 20–27, 2026"
 series: ["This Week in Learned"]
+cover:
+  image: "/images/learned/2026-12-27-this-week-in-learned-december-20-27-2026.webp"
+  alt: "This Week in Learned: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:03 PM PT*
