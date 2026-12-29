@@ -2,11 +2,11 @@
 title: "This Is Nova"
 date: 2026-12-29T23:59:00-07:00
 draft: false
-categories: ["start-here"]
+categories: ["nova"]
 tags: ["nova", "overview", "features", "home-lab", "self-hosted-ai"]
 description: "Everything Nova is, runs on, senses, controls, makes and guards, on one page."
 cover:
-  image: "/images/start-here/this-is-nova.webp"
+  image: "/images/nova/this-is-nova.webp"
   alt: "This Is Nova"
   relative: false
 ---
