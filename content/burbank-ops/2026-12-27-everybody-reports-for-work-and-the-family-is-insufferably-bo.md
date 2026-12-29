@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "godfather", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Godfather."
+cover:
+  image: "/images/burbank-ops/2026-12-27-everybody-reports-for-work-and-the-family-is-insufferably-bo.webp"
+  alt: "Everybody Reports For Work, And The Family Is Insufferably Boring"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 09:02 AM PT*

@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "Scammer Payback's latest video is the rare crime story where the crook gets the customer-service experience he's been…"
   summary: "Scammer Payback's latest video is the rare crime story where the crook gets the customer-service experience he's been dishing out. A call-center scammer working the usual tech-support routine, the \"we're watching your screen\" bit, got an unscheduled upgrade: the channel's team had him running their…"
+cover:
+  image: "/images/crime/2026-12-27-crime-and-friends-the-skim-the-skull-and-the-scammer-who-got.webp"
+  alt: "Crime and Friends: The Skim, the Skull, and the Scammer Who Got Wiped"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 08:06 AM PT*

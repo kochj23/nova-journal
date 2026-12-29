@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-27-everybody-falls-down-the-tesla-stays-missing-and-the-air-uni.webp"
+  alt: "Everybody Falls Down, the Tesla Stays Missing, and the Air Units Take the Day Off"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 08:07 AM PT*
