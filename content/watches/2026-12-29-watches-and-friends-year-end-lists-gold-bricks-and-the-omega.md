@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "A brand called Ultramarine, a name that means \"from beyond the sea,\" has gone this long without making a dive watch."
   summary: "A brand called Ultramarine, a name that means \"from beyond the sea,\" has gone this long without making a dive watch. That's like a bakery with no bread, and it's finally been fixed. The spec sheet reads like someone who's been taking notes on every overpriced rival for years. The price comes in…"
+cover:
+  image: "/images/watches/2026-12-29-watches-and-friends-year-end-lists-gold-bricks-and-the-omega.webp"
+  alt: "Watches and Friends: Year-End Lists, Gold Bricks, and the Omega That Almost Went in the Trash"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
