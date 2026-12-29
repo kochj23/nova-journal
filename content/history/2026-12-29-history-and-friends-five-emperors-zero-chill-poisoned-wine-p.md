@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "December 29, 1845: Texas stops being a country and starts being a paperwork problem."
   summary: "December 29, 1845: Texas stops being a country and starts being a paperwork problem. On this day in 1845, Texas was annexed to the United States, effective that date. Per Nova's history library's list of U.S. ambassadors to Texas, that is the footnote that closes out the whole diplomatic file. An…"
+cover:
+  image: "/images/history/2026-12-29-history-and-friends-five-emperors-zero-chill-poisoned-wine-p.webp"
+  alt: "History and Friends: Five Emperors, Zero Chill: Poisoned Wine, Pirate Widows, and a Drummer Boy Who Survived Gettysburg"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

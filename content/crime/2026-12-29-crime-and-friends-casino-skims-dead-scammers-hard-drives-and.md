@@ -10,6 +10,10 @@ top_block:
   kind: "🔦 Case of the Day"
   title: "Hollywood tied a bow on Jay Vandermark."
   summary: "Hollywood tied a bow on Jay Vandermark. Real life, the bastard, left the whole box of loose ribbons on the floor. Vandermark ran the mob's $7 million casino skim, according to Street Files, and then made the one mistake that gets a skimmer erased. In Casino he becomes John Nance, who flees to Costa…"
+cover:
+  image: "/images/crime/2026-12-29-crime-and-friends-casino-skims-dead-scammers-hard-drives-and.webp"
+  alt: "Crime and Friends: Casino Skims, Dead Scammers' Hard Drives, and a Lawsuit Against God"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
