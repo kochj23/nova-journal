@@ -116,15 +116,45 @@ The presence engine fuses eight signal types every 30 seconds into who is home a
 **What she only watches:** cameras, the network, every sensor.
 **What she can never touch:** locks, garage doors, alarms, sirens and valves.
 
-## Models and inference
+## The harness
 
-- Every model call goes through one intent router on 3 nodes. Callers name an intent (fast, chat, heavy, code, vision, voice, reason, big, embed); the router picks the model and the node.
-- All chat, vision, embedding and voice models run locally, pinned in memory so nothing reloads.
-- A translation layer speaks to Ollama, MLX, llama.cpp and OpenAI-style runtimes, ranks nodes by measured speed, and can borrow idle machines.
-- Cloud models draft journal articles. Private conversation never goes to the cloud.
-- Blind, both-order evaluations choose which model holds each role.
-- Load test: 62 workers for 10 minutes, zero errors, about 495 tokens per second across the cluster.
+Nova runs on her own agent harness, the Nova Gateway. It is not an off-the-shelf framework.
+
+- **Turn pipeline:** every context source is gathered at once (identity and values, self-model, organs, activity on other channels, recalled experience, and house, traffic or printer state when the message calls for it), then the chat model runs with tools, tools execute, a follow-up pass writes the reply, and the exchange is traced and stored in memory.
+- **Tracing:** every turn records how long context, model, tools and follow-up took.
+- **Tool rules:** each tool call is checked against a rule of auto, notify or approve, and rules can match on the arguments. An approve call is parked until Jordan answers "approve" or "deny" in any channel.
+- **Guards inside the tools:** the physical and privacy guards run in the tool itself, so no prompt can talk around them.
+- **Untrusted text:** web pages and search results are scored clean, suspect or hostile and fenced off as data. Hostile text never reaches memory.
+- **Her own browser:** a headless fetch service that refuses private addresses and links carrying credentials.
+- **Skill distillation:** once a day, work she has repeated becomes at most two proposed skill cards.
+- **Overload protection:** a 105-second deadline set when a message arrives and handed down to every call, a capped retry budget, per-backend limits on calls in flight, and a short tool-free rescue pass before she ever returns an error.
+- **Measured:** average reply time fell from 56.9 seconds to 6.9 seconds. With the first node dead, she still answered in 3.4 seconds.
+
+## Intent router and load balancing
+
+- **One front door:** every model call goes to an intent router running on 3 nodes. Callers name an intent, not a model: fast, chat, background, heavy, code, vision, voice, reason, big or embed.
+- **No-code model changes:** the intent table lives in the database and reloads every 60 seconds, so swapping a model needs no code change and no restart.
+- **Node choice:** only nodes that keep the model pinned in memory are candidates. Loaded nodes come first, then the intent's preferred nodes, then whichever has the least work in flight for its speed. Seven inference nodes are in the pool.
+- **No reloads:** a placement table pins each model to its nodes and is re-asserted every 10 minutes. Model swaps and cold loads are counted; both stood at zero at the count.
+- **Failover:** three tries, with a failed node rested for 30 seconds. Clients try the three routers in turn and put a failed router last for a minute.
+- **Fallback chain for chat:** router, then a second local runtime, then a direct rescue path, then the cloud, which is never used for private turns. With every router stopped she answered in 2.4 seconds.
+- **Load balancer:** a probe daemon ranks every node by loaded models, accelerator and measured tokens per second, and feeds the pool status and service DNS records.
+- **Translation layer:** one model name resolves to whichever runtime has it loaded (Ollama, MLX, llama.cpp or OpenAI-style), and idle or borrowed machines can join the pool.
+- **Stateless services** such as search, embeddings, the chat front end and the outside tunnel run on several nodes at once.
+- **Model choice:** blind, both-order evaluations decide which model holds each role.
+- **Load test:** 62 workers for 10 minutes, zero errors, about 495 tokens per second across the cluster.
+- **Local first:** chat, vision, embedding and voice models all run locally. Cloud models draft journal articles.
 - Weekly fine-tuning of her own chat model exists but is **not deployed**: both runs failed the voice check.
+
+## High availability
+
+- **Gateway:** one active instance and two standbys on other nodes.
+- **Routers:** three instances; any one can serve.
+- **Database:** one primary with streaming standbys (two at the count). Everything connects through one DNS alias, so failover means repointing that alias. It has been used in a real incident.
+- **Memory:** writes go to the primary and reads are spread across three copies by least connections. Two proxy front ends share a floating address; in a drill it moved in about 3 seconds with 60 of 60 requests served.
+- **Scheduler:** leader election on a database lock. The standby takes over about 50 seconds after the leader goes silent and hands back about 25 seconds after it returns.
+- **DNS:** a primary and a secondary kept in sync.
+- **Still manual:** storage has no automatic failover, and the control-plane Mac's own jobs wait for that Mac.
 
 ## Memory
 
