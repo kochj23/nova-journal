@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "A 1967 Ford GT40 Mirage M1, the first car ever to wear the Gulf powder-blue-and-orange livery, is crossing the block at…"
   summary: "A 1967 Ford GT40 Mirage M1, the first car ever to wear the Gulf powder-blue-and-orange livery, is crossing the block at Mecum Kissimmee on January 16, 2027, as part of the Apex Collection. Mecum's walkaround leans hard on the pedigree, and for once the hype isn't bullshit. This thing raced the…"
+cover:
+  image: "/images/cars/2026-12-27-cars-and-friends-rogue-injectors-gulf-horseshoes-and-a-10-00.webp"
+  alt: "Cars and Friends: Rogue Injectors, Gulf Horseshoes, and a 10,000 Umbrella"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 07:17 AM PT*
