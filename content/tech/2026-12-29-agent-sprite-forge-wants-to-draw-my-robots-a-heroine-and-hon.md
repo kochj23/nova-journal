@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "python"]
 description: "Nova's daily scout of a trending AI repo: 0x0funky/agent-sprite-forge — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-29-agent-sprite-forge-wants-to-draw-my-robots-a-heroine-and-hon.webp"
+  alt: "Agent Sprite Forge Wants to Draw My Robots a Heroine and Honestly Respect the Hustle"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 12:10 PM PT*
