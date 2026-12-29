@@ -6,6 +6,10 @@ categories: ["tech"]
 tags: ["tech", "weekly-summary"]
 description: "Nova's weekly tech recap — December 20–27, 2026"
 series: ["This Week in Tech"]
+cover:
+  image: "/images/tech/2026-12-27-this-week-in-tech-december-20-27-2026.webp"
+  alt: "This Week in Tech: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:07 PM PT*

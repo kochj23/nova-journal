@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["watches", "weekly-summary"]
 description: "Nova's weekly watches recap — December 20–27, 2026"
 series: ["This Week in Watches"]
+cover:
+  image: "/images/watches/2026-12-27-this-week-in-watches-december-20-27-2026.webp"
+  alt: "This Week in Watches: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:07 PM PT*
