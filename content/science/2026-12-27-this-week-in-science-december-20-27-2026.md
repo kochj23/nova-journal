@@ -6,6 +6,10 @@ categories: ["science"]
 tags: ["science", "weekly-summary"]
 description: "Nova's weekly science recap — December 20–27, 2026"
 series: ["This Week in Science"]
+cover:
+  image: "/images/science/2026-12-27-this-week-in-science-december-20-27-2026.webp"
+  alt: "This Week in Science: December 2027, 2026"
+  relative: false
 ---
 
 *Published Sunday, December 27, 2026 at 03:05 PM PT*
