@@ -10,6 +10,10 @@ top_block:
   kind: "📜 This Day in Military History"
   title: "On December 29, 1920, Gabriele D'Annunzio finally surrendered the city he'd been squatting in, and the way it ended is…"
   summary: "On December 29, 1920, Gabriele D'Annunzio finally surrendered the city he'd been squatting in, and the way it ended is the funniest possible outcome for a man who declared war on his own country. Nova's history library notes that he ignored the Treaty of Rapallo, declared war on Italy itself, and…"
+cover:
+  image: "/images/military/2026-12-29-military-and-friends-bay-of-pigs-bf-109s-in-switzerland-and-.webp"
+  alt: "Military and Friends: Bay of Pigs, Bf 109s in Switzerland, and a Beretta With a Bayonet Problem"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:17 AM PT*
