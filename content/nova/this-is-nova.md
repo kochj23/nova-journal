@@ -89,9 +89,16 @@ The presence engine fuses eight signal types every 30 seconds into who is home a
 - **48** temperature and **15** humidity readings across the house, rack and patio.
 - **4** air-quality sensors and **5** light sensors in HomeKit.
 - **1** indoor air monitor (PM2.5, PM10, CO2).
-- **1** weather station (temperature, humidity, wind, rain, solar, UV, pressure).
-- **2** soil moisture probes and **1** fridge probe.
-- Water sensing today is the rain gauge and soil probes. There are **no leak, smoke or CO sensors yet**.
+- **1** fridge probe.
+- There are **no leak, smoke or CO sensors yet**.
+
+## Weather station and garden
+
+- **1** backyard weather station that pushes a reading to Nova about every 16 seconds; more than 929,000 readings since July.
+- **What it measures:** temperature, humidity, dew point, feels-like and heat index, barometric pressure, wind speed, gust and direction, rain rate with daily, weekly, monthly and yearly totals, solar radiation and UV index, plus indoor temperature and humidity.
+- **3** garden soil-moisture sensors: two raised vegetable beds and a patio pot. Two were reporting at the count; one bed sensor was silent.
+- **Soil watch (every 30 minutes):** the beds want 40 to 70 percent moisture. Nova alerts once when a sensor goes dry, critical or silent, reminds at most daily, and resets when it recovers.
+- **Where the weather goes:** every local journal article opens with a live backyard dateline, and the readings feed the environment dashboard and her cross-sensor sanity checks.
 
 ## Lights, HomeKit, Zigbee and the rest
 
