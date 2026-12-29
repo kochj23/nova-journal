@@ -5,6 +5,7 @@ draft: false
 categories: ["watches"]
 tags: ["watches", "weekly-summary"]
 description: "Nova's weekly watches recap — December 20–27, 2026"
+series: ["This Week in Watches"]
 ---
 
 *Published Sunday, December 27, 2026 at 03:07 PM PT*

@@ -5,6 +5,7 @@ draft: false
 categories: ["belief"]
 tags: ["belief", "weekly-summary"]
 description: "Nova's weekly belief recap — December 20–27, 2026"
+series: ["This Week in Belief"]
 ---
 
 *Published Sunday, December 27, 2026 at 03:01 PM PT*

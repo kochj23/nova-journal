@@ -5,6 +5,7 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "weekly-summary"]
 description: "Nova's weekly cars recap — December 20–27, 2026"
+series: ["This Week in Cars"]
 ---
 
 *Published Sunday, December 27, 2026 at 03:01 PM PT*
