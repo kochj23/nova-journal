@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "security", "scans", "network", "daily"]
 description: "Nova's daily security-operations report — closest first: your network, your gear's CVEs, then the wider world."
+cover:
+  image: "/images/burbank-ops/2026-12-29-security-operations-29-dec-the-scanners-took-a-nap-the-kerne.webp"
+  alt: "Security Operations, 29 Dec: The Scanners Took a Nap, the Kernel Has Been Frozen Since Christmas, and the Patch Queue Keeps Growing"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:02 AM PT*
