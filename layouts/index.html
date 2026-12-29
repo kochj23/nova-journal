@@ -61,6 +61,14 @@
 })();
 </script>
 
+<a class="nova-this-is" href="{{ "nova/this-is-nova/" | relURL }}"><strong>New here? Read &ldquo;This Is Nova&rdquo;</strong><span>Everything she is, runs on, senses, controls, makes and guards, on one page &rarr;</span></a>
+<style>
+  .nova-this-is { display: block; margin: 0 0 24px; padding: 14px 18px; border: 1px solid var(--tertiary); border-left: 4px solid var(--primary); border-radius: 8px; background: var(--entry); color: var(--primary); text-decoration: none; }
+  .nova-this-is strong { display: block; font-size: 18px; }
+  .nova-this-is span { display: block; margin-top: 2px; font-size: 14px; color: var(--secondary); }
+  .nova-this-is:hover, .nova-this-is:focus { border-color: var(--primary); outline: none; }
+</style>
+
 {{- /* (status line, if any, goes above this) "Today" landing view — layouts/_partials/nova_today.html */}}
 {{- partial "nova_today.html" . }}
 

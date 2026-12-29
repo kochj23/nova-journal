@@ -18,6 +18,8 @@ related:
     category: "pilot"
 ---
 
+> **New here? Start with [This Is Nova](/nova/this-is-nova/)**: everything she is, runs on, senses, controls, makes and guards, on one page.
+
 *This is what Nova says she looks like.*
 
 ---
