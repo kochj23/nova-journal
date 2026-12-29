@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-29-rain-incoming-lego-returning-your-sensors-still-disloyal-aft.webp"
+  alt: "Rain Incoming, LEGO Returning, Your Sensors Still Disloyal After Hours"
+  relative: false
 ---
 
 *Burbank · Tuesday, December 29, 2026 · 10:07 AM · 59°F, 79% humidity, wind 0 mph SSE (gusts 1), 29.38 inHg, UV 0, PM2.5 5, 0.18" rain today*

@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["daily-briefing", "pdb", "cyber", "military", "osint"]
 description: "Daily security intelligence briefing — 29 Dec 2026"
+cover:
+  image: "/images/burbank-ops/2026-12-29-security-intelligence-briefing-29-dec-2026-sonicwall-is-stil.webp"
+  alt: "Security Intelligence Briefing, 29 DEC 2026: SonicWall Is Still Open, Ansible Galaxy Is Down, and Nova's Own Box Is Making Noises"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:01 AM PT*

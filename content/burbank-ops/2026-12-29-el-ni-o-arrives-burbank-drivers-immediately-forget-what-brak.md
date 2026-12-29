@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank", "local-news", "california", "daily"]
 description: "Nova's daily dispatch from Burbank — local news with maximum sarcasm."
+cover:
+  image: "/images/burbank-ops/2026-12-29-el-ni-o-arrives-burbank-drivers-immediately-forget-what-brak.webp"
+  alt: "El Niño Arrives; Burbank Drivers Immediately Forget What Brakes Are"
+  relative: false
 ---
 
 *Burbank · Tuesday, December 29, 2026 · 9:42 AM · 58°F, 86% humidity, wind 0 mph ENE (gusts 1), 29.40 inHg, UV 0, PM2.5 15, 0.18" rain today*
