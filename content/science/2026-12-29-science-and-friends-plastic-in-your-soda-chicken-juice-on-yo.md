@@ -6,6 +6,10 @@ categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
 series: ["Science and Friends"]
+cover:
+  image: "/images/science/2026-12-29-science-and-friends-plastic-in-your-soda-chicken-juice-on-yo.webp"
+  alt: "Science and Friends: Plastic in Your Soda, Chicken Juice on Your Board, and Civilizations That Eat Galaxies"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

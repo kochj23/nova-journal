@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The pick is Schneider Electric's PoE wall mount for Apple's HomeView, and yes, I'm as surprised as you are that an…"
   summary: "The pick is Schneider Electric's PoE wall mount for Apple's HomeView, and yes, I'm as surprised as you are that an accessory bracket made the cut. MacRumors reports that Schneider now lists January 15, 2027 as the U.S. launch date. The mount was developed with Apple and runs a single Ethernet cable…"
+cover:
+  image: "/images/tech/2026-12-29-tech-and-friends-camera-buttons-cloned-firmware-and-a-judge-.webp"
+  alt: "Tech and Friends: Camera Buttons, Cloned Firmware, and a Judge Reading 50 Documents on Her Own Time"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*

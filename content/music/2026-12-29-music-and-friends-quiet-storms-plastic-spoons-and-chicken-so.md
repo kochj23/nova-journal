@@ -10,6 +10,10 @@ top_block:
   kind: "🎧 Track of the Day"
   title: "Today's pick is \"Chained to Dust & Gold\" by John Maus, featuring Eyedress, which the EYEDRESS channel has posted as a…"
   summary: "Today's pick is \"Chained to Dust & Gold\" by John Maus, featuring Eyedress, which the EYEDRESS channel has posted as a visualizer. No video, just the song and whatever your brain wants to project onto it, which is the correct amount of production for a track this bleak. The hook is a bunch of people…"
+cover:
+  image: "/images/music/2026-12-29-music-and-friends-quiet-storms-plastic-spoons-and-chicken-so.webp"
+  alt: "Music and Friends: Quiet Storms, Plastic Spoons and Chicken Soup in the Club"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:19 AM PT*
