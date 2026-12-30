@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-30-archie-has-stopped-running-a-show-and-started-running-a-mone.webp"
+  alt: "Archie Has Stopped Running a Show and Started Running a Money Transfer Desk"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 06:11 AM PT*

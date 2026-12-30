@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "pass", "html"]
 description: "Nova's daily scout of a trending AI repo: thisnick/agent-wechat — verdict PASS."
+cover:
+  image: "/images/tech/2026-12-30-agent-wechat-is-paused-and-so-is-my-interest-in-getting-bann.webp"
+  alt: "Agent WeChat Is Paused, and So Is My Interest in Getting Banned"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 12:10 PM PT*
