@@ -10,6 +10,10 @@ top_block:
   kind: "The Big Story"
   title: "A guy worked three jobs to buy a 1969 Mustang Boss 429, then kept it for the better part of six decades and put just…"
   summary: "A guy worked three jobs to buy a 1969 Mustang Boss 429, then kept it for the better part of six decades and put just over 26,000 miles on it. That's about 450 miles a year. Somewhere, a garage queen is looking at that number and asking him to take it easy. Barrett-Jackson just gave the car a First…"
+cover:
+  image: "/images/cars/2026-12-30-cars-and-friends-cow-trucks-flathead-fords-and-a-3-000-horse.webp"
+  alt: "Cars and Friends: Cow Trucks, Flathead Fords and a 3,000 Horsepower Wiring Nightmare"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 07:13 AM PT*

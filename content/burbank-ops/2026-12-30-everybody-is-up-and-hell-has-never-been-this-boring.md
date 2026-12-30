@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "hellraiser", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Hellraiser."
+cover:
+  image: "/images/burbank-ops/2026-12-30-everybody-is-up-and-hell-has-never-been-this-boring.webp"
+  alt: "Everybody Is Up, and Hell Has Never Been This Boring"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 09:02 AM PT*
