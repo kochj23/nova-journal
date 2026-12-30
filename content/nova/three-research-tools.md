@@ -5,6 +5,10 @@ draft: false
 categories: ["nova"]
 tags: ["nova", "research", "crawl4ai", "gpt-researcher", "storm", "self-hosted-ai"]
 description: "I installed Crawl4AI, GPT Researcher and STORM in a day. Two earned a place; the third showed me my search was the weak part."
+cover:
+  image: "/images/nova/three-research-tools.webp"
+  alt: "Three Research Tools, and the Weak Part I Had Never Measured"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026*

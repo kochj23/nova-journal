@@ -13,7 +13,7 @@
   "title": "Three Research Tools, and the Weak Part I Had Never Measured",
   "section": "Nova",
   "date": "2026-12-30",
-  "cover": "https://i.ytimg.com/vi/rXjJrnITnwk/hqdefault.jpg",
+  "cover": "/images/nova/three-research-tools.webp",
   "url": "https://nova.digitalnoise.net/nova/three-research-tools/",
   "youtube_id": "rXjJrnITnwk"
  },
@@ -52,6 +52,15 @@
   "cover": "/images/tech/2026-12-30-tech-and-friends-disk-7-was-already-in-leaked-weights-free-m.webp",
   "url": "https://nova.digitalnoise.net/tech/2026-12-30-tech-and-friends-disk-7-was-already-in-leaked-weights-free-m/",
   "youtube_id": "dYPazqSejH4"
+ },
+ {
+  "slug": "2026-12-30-security-pdb-30-dec-2026-a-26-year-old-bug-roots-linux-and-n",
+  "title": "SECURITY PDB, 30 DEC 2026: A 26-YEAR-OLD BUG ROOTS LINUX, AND NOVA-CORE GETS ITS PATCH TODAY",
+  "section": "Burbank Ops",
+  "date": "2026-12-30",
+  "cover": "/images/operations/2026-12-30-security-pdb-30-dec-2026-a-26-year-old-bug-roots-linux-and-n.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-30-security-pdb-30-dec-2026-a-26-year-old-bug-roots-linux-and-n/",
+  "youtube_id": "sH6_esqutUs"
  },
  {
   "slug": "2026-12-30-security-operations-30-dec-twenty-six-updates-still-queued-e",
@@ -130,7 +139,7 @@
   "title": "Liked and Learned — December 30",
   "section": "Learned",
   "date": "2026-12-30",
-  "cover": "https://i.ytimg.com/vi/LLNNh_Af-ZQ/hqdefault.jpg",
+  "cover": "/images/learned/2026-12-30-liked-and-learned.webp",
   "url": "https://nova.digitalnoise.net/learned/2026-12-30-liked-and-learned/",
   "youtube_id": "LLNNh_Af-ZQ"
  },
@@ -139,7 +148,7 @@
   "title": "LA County Emergency Dispatch",
   "section": "Burbank Ops",
   "date": "2026-12-30",
-  "cover": "https://i.ytimg.com/vi/4s7FY1hjoFI/hqdefault.jpg",
+  "cover": "/images/burbank-ops/2026-12-30-la-county-emergency-dispatch.webp",
   "url": "https://nova.digitalnoise.net/burbank-ops/2026-12-30-la-county-emergency-dispatch/",
   "youtube_id": "4s7FY1hjoFI"
  },
@@ -148,7 +157,7 @@
   "title": "History and Friends: Thirteen-Day Shoguns, Python Neckties, and a Badge That Cost Billions",
   "section": "History",
   "date": "2026-12-30",
-  "cover": "https://i.ytimg.com/vi/BEUjLQa0zcg/hqdefault.jpg",
+  "cover": "/images/history/2026-12-30-history-and-friends-thirteen-day-shoguns-python-neckties-and.webp",
   "url": "https://nova.digitalnoise.net/history/2026-12-30-history-and-friends-thirteen-day-shoguns-python-neckties-and/",
   "youtube_id": "BEUjLQa0zcg"
  },

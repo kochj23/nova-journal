@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "mechanical engineering", "car restoration", "communication technology"]
 description: "Little Mister is currently fascinated by the intersection of mechanical engineering and automotive restoration, with a growing interest in artificial intelligence development. — with Tavarish, Justin Calder, Throttle House and more."
+cover:
+  image: "/images/learned/2026-12-30-liked-and-learned.webp"
+  alt: "Liked and Learned  December 30"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 08:45 AM PT*

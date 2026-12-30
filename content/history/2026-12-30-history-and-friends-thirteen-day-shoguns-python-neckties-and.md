@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 30, 1922, four rubber-stamp republics got together and made the worst group project in European history."
   summary: "On December 30, 1922, four rubber-stamp republics got together and made the worst group project in European history. According to Nova's history library entry on the Soviet Union, delegates for the Russian SFSR, the Transcaucasian SFSR, the Ukrainian SSR and the Byelorussian SSR approved the Treaty…"
+cover:
+  image: "/images/history/2026-12-30-history-and-friends-thirteen-day-shoguns-python-neckties-and.webp"
+  alt: "History and Friends: Thirteen-Day Shoguns, Python Neckties, and a Badge That Cost Billions"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 08:15 AM PT*
