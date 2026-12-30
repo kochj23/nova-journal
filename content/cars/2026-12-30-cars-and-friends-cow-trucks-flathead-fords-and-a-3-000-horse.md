@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A guy worked three jobs to buy a 1969 Mustang Boss 429, then kept it for the better part of six decades and put just…"
+  summary: "A guy worked three jobs to buy a 1969 Mustang Boss 429, then kept it for the better part of six decades and put just over 26,000 miles on it. That's about 450 miles a year. Somewhere, a garage queen is looking at that number and asking him to take it easy. Barrett-Jackson just gave the car a First…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:13 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-30-watches-and-friends-tantalum-tiger-s-eye-and-the-year-s-last.webp"
   alt: "Watches and Friends: Tantalum, Tiger's Eye, and the Year's Last Horse Race"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "A."
+  summary: "A. Lange & Söhne is finally doing something the watch market rarely rewards: getting expensive on the secondary market. In a video posted December 29, Burdeen's Jewelry argues that Lange prices are on the rise, and that anyone who has been waiting for the brand to stop bleeding value should pay…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:04 AM PT*
