@@ -5,15 +5,6 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
-series: ["Mystery and Friends"]
-top_block:
-  kind: "🕯️ The Rabbit Hole of the Day"
-  title: "Germany built the largest aircraft the Axis ever flew, a flying boat roughly 200 feet long, and then discovered it had…"
-  summary: "Germany built the largest aircraft the Axis ever flew, a flying boat roughly 200 feet long, and then discovered it had nowhere safe to go. A lumbering giant can't cross Berlin's airspace without Allied fighters turning it into confetti, and the sea was hardly friendlier. It's the world's most…"
-cover:
-  image: "/images/mystery/2026-12-29-mystery-and-friends-the-biggest-plane-nobody-could-fly-anywh.webp"
-  alt: "Mystery and Friends: The Biggest Plane Nobody Could Fly Anywhere, and Two Countries Fighting Over Who Killed It"
-  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
