@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-30-security-pdb-30-dec-2026-a-26-year-old-bug-roots-linux-and-n.webp"
   alt: "SECURITY PDB, 30 DEC 2026: A 26-YEAR-OLD BUG ROOTS LINUX, AND NOVA-CORE GETS ITS PATCH TODAY"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Wednesday, December 30, 2026 at 09:06 AM PT*
