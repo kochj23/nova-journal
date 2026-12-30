@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2026-12-30-workshop-and-friends-rust-on-purpose-water-uphill-and-hot-sa.webp"
   alt: "Workshop and Friends: Rust on Purpose, Water Uphill, and Hot Sauce Politics"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "The pond overflow nobody asked you to admire is the one that keeps your dam from becoming a creek."
+  summary: "The pond overflow nobody asked you to admire is the one that keeps your dam from becoming a creek. In letsdig18's \"Finished The Longest Pond Overflow With Test Flow!\", the builder runs a pipe through two hills, across the valley, and over another hill, then charges it into the pond below. It's a…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:53 AM PT*

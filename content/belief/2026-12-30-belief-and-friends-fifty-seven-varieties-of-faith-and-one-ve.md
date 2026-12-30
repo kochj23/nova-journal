@@ -10,6 +10,11 @@ cover:
   image: "/images/belief/2026-12-30-belief-and-friends-fifty-seven-varieties-of-faith-and-one-ve.webp"
   alt: "Belief and Friends: Fifty-Seven Varieties of Faith and One Very Confused Caption Bot"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people…"
+  summary: "Unto a land flowing with milk and honey: for I will not go up in the midst of thee; for thou art a stiffnecked people: lest I consume thee in the way. And when the people heard these evil tidings, they mourned: and no man did put on him his ornaments. Exodus 33:3-4 (KJV) This is the morning after…"
 ---
 
 *Published Wednesday, December 30, 2026 at 08:13 AM PT*

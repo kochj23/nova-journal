@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-30-crime-and-friends-pool-tables-dead-drops-and-a-judge-who-kne.webp"
   alt: "Crime and Friends: Pool Tables, Dead Drops, and a Judge Who Knew Exactly What Kind of Table It Was"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "The pitch was a drug-turf war with the Gambinos over a stretch of Jamaica Avenue."
+  summary: "The pitch was a drug-turf war with the Gambinos over a stretch of Jamaica Avenue. The payoff, per Street Files, was John Gebert dying under a pool table. Nothing says \"I'm a respected businessman\" like a man hiding beneath furniture while grown adults argue over a street corner that never belonged…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:51 AM PT*

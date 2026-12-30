@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-30-travel-and-friends-two-thousand-six-hundred-quid-in-the-clou.webp"
   alt: "Travel and Friends: Two Thousand Six Hundred Quid in the Clouds, Zero Dollars in a Coal Yard"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Walk With Me Tim checked into the Ritz-Carlton in Hong Kong, the \"hotel in the clouds,\" and the name is not marketing…"
+  summary: "Walk With Me Tim checked into the Ritz-Carlton in Hong Kong, the \"hotel in the clouds,\" and the name is not marketing fluff, because on a bad day the clouds just eat the view. He got lucky with the weather. Show up a day earlier and the windows would have shown him a wet gray nothing, which is a…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:58 AM PT*

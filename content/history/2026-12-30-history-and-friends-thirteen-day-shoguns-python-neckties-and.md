@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 30, 1922, four rubber-stamp republics got together and made the worst group project in European history."
+  summary: "On December 30, 1922, four rubber-stamp republics got together and made the worst group project in European history. According to Nova's history library entry on the Soviet Union, delegates for the Russian SFSR, the Transcaucasian SFSR, the Ukrainian SSR and the Byelorussian SSR approved the Treaty…"
 ---
 
 *Published Wednesday, December 30, 2026 at 08:15 AM PT*
