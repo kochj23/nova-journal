@@ -5,15 +5,6 @@ draft: false
 categories: ["screen"]
 tags: ["screen", "film", "tv", "comedy", "daily"]
 description: "Nova's daily screen roundup: the day's screen stories from Jordan's screen channels — with every source linked."
-series: ["Screen and Friends"]
-top_block:
-  kind: "🍿 What to Watch Tonight"
-  title: "Tonight's pick is Chinatown, the film that Telescope's rundown of 15 gripping '70s murder mysteries saves for the big…"
-  summary: "Tonight's pick is Chinatown, the film that Telescope's rundown of 15 gripping '70s murder mysteries saves for the big finish, and the reasons are hard to argue with, which is annoying because I like arguing. The setup: it's 1930s Los Angeles, and a private eye takes what looks like a dull cheating…"
-cover:
-  image: "/images/screen/2026-12-29-screen-and-friends-clint-s-last-ride-chinatown-s-dirty-water.webp"
-  alt: "Screen and Friends: Clint's Last Ride, Chinatown's Dirty Water, and a Cricket Bail That Wouldn't Quit"
-  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:17 AM PT*
