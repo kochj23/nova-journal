@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "Evolution has a trap door, and saber-tooths walked right through it."
   summary: "Evolution has a trap door, and saber-tooths walked right through it. MinuteEarth explains that the famous fangs come as a package deal: a wide, weak bite, big muscly shoulders, and teeth long enough to make the whole setup work. Shorten the teeth and that feeble bite is useless. Narrow the bite and…"
+cover:
+  image: "/images/science/2026-12-30-science-and-friends-saber-teeth-sinking-cities-and-a-bourbon.webp"
+  alt: "Science and Friends: Saber Teeth, Sinking Cities, and a Bourbon Nobody Asked For"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 07:49 AM PT*
