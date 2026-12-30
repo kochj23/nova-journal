@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2026-12-30-screen-and-friends-contagions-ringwraiths-and-a-goalkeeper-w.webp"
   alt: "Screen and Friends: Contagions, Ringwraiths, and a Goalkeeper Who Shoved a Child"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight's pick is The Vanishing, the original Dutch one, and the pitch comes from Telescope's countdown of horror…"
+  summary: "Tonight's pick is The Vanishing, the original Dutch one, and the pitch comes from Telescope's countdown of horror movies that get scarier as the story unfolds. The Netherlands submitted it as its Oscar entry, and the Academy disqualified it because too much of the dialogue was in French.…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:40 AM PT*

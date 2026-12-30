@@ -9,6 +9,11 @@ cover:
   image: "/images/tech/2026-12-30-tech-and-friends-disk-7-was-already-in-leaked-weights-free-m.webp"
   alt: "Tech and Friends: Disk 7 Was Already In: Leaked Weights, Free Meta Lunches, and a Lisa Running Linux"
   relative: false
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The Elecrow ThinkNode M8 is a watch that talks to people without a cell tower, which is the one kind of gadget that…"
+  summary: "The Elecrow ThinkNode M8 is a watch that talks to people without a cell tower, which is the one kind of gadget that makes sense in a house already full of radios nobody asked for. GhostStrats covers it in \"This Watch Lets You Communicate WITHOUT Cell Service!\", and the verdict is mostly good. It…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:18 AM PT*

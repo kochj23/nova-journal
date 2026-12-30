@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-30-food-and-friends-last-sausage-first-hangover-black-eyed-peas.webp"
   alt: "Food and Friends: Last Sausage, First Hangover: Black-Eyed Peas, Bad Transcripts, and a Hundred Dollars of Costco Wings"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Wednesday, December 30, 2026 at 07:20 AM PT*

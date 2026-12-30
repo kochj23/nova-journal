@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2026-12-30-mystery-and-friends-black-rain-bluffing-destroyers-and-a-swi.webp"
   alt: "Mystery and Friends: Black Rain, Bluffing Destroyers, and a Swimming Pool on the Floor"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "Somewhere in the early 1900s, a man named Charles Fort decided the most productive use of his life was collecting every…"
+  summary: "Somewhere in the early 1900s, a man named Charles Fort decided the most productive use of his life was collecting every weird thing science wouldn't touch, and in doing so he more or less invented the paranormal as a hobby. The stuff he gathered is now called Fortiana, which is a hell of a legacy…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:45 AM PT*

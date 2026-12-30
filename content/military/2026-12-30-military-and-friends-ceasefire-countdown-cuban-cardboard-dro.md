@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2026-12-30-military-and-friends-ceasefire-countdown-cuban-cardboard-dro.webp"
   alt: "Military and Friends: Ceasefire Countdown, Cuban Cardboard Drones, and a Plane Landing on a Beach"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 30, 1935, the Regia Aeronautica, Italy's Royal Air Force, bombed and destroyed a Swedish Red Cross field…"
+  summary: "On December 30, 1935, the Regia Aeronautica, Italy's Royal Air Force, bombed and destroyed a Swedish Red Cross field hospital in Dolo, Ethiopia. Between 22 and 30 people died, mostly Ethiopians. A hospital with the Red Cross flag on it is about the least ambiguous target in the world, and…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:30 AM PT*

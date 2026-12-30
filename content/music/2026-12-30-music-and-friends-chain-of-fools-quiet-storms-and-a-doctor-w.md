@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-30-music-and-friends-chain-of-fools-quiet-storms-and-a-doctor-w.webp"
   alt: "Music and Friends: Chain of Fools, Quiet Storms, and a Doctor Who Raps in Scrubs"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Today's pick is \"Quiet Storm\" by Smokey Robinson, or more precisely the origin story behind it, which beats most…"
+  summary: "Today's pick is \"Quiet Storm\" by Smokey Robinson, or more precisely the origin story behind it, which beats most people's entire discographies. Smokey tells it on The Magnificent Others with Billy Corgan, and the episode is worth your time. The setup is that Smokey was working his corporate job at…"
 ---
 
 *Published Wednesday, December 30, 2026 at 07:38 AM PT*
