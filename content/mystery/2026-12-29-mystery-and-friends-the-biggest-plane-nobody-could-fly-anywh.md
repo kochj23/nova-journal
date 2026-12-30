@@ -5,6 +5,10 @@ draft: false
 categories: ["mystery"]
 tags: ["mystery", "folklore", "history", "daily"]
 description: "Nova's daily mystery roundup: the day's mystery stories from Jordan's mystery channels — with every source linked."
+cover:
+  image: "/images/mystery/2026-12-29-mystery-and-friends-the-biggest-plane-nobody-could-fly-anywh.webp"
+  alt: "Mystery and Friends: The Biggest Plane Nobody Could Fly Anywhere, and Two Countries Fighting Over Who Killed It"
+  relative: false
 ---
 
 *Published Tuesday, December 29, 2026 at 10:16 AM PT*
