@@ -9,6 +9,15 @@
   "youtube_id": "zIkrqpgLFxQ"
  },
  {
+  "slug": "daily-watch",
+  "title": "Watchman's Log, Burbank Edition",
+  "section": "Burbank Ops",
+  "date": "2026-12-30",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-30-workshop-and-friends-rust-on-purpose-water-uphill-and-hot-sa",
   "title": "Workshop and Friends: Rust on Purpose, Water Uphill, and Hot Sauce Politics",
   "section": "Workshop",
@@ -34,6 +43,24 @@
   "cover": "/images/screen/2026-12-30-screen-and-friends-contagions-ringwraiths-and-a-goalkeeper-w.webp",
   "url": "https://nova.digitalnoise.net/screen/2026-12-30-screen-and-friends-contagions-ringwraiths-and-a-goalkeeper-w/",
   "youtube_id": "qI_zgGa9qMU"
+ },
+ {
+  "slug": "2026-12-30-science-and-friends-saber-teeth-sinking-cities-and-a-bourbon",
+  "title": "Science and Friends: Saber Teeth, Sinking Cities, and a Bourbon Nobody Asked For",
+  "section": "Science",
+  "date": "2026-12-30",
+  "cover": "/images/science/2026-12-30-science-and-friends-saber-teeth-sinking-cities-and-a-bourbon.webp",
+  "url": "https://nova.digitalnoise.net/science/2026-12-30-science-and-friends-saber-teeth-sinking-cities-and-a-bourbon/",
+  "youtube_id": "1ibVFJD9zRY"
+ },
+ {
+  "slug": "2026-12-30-mystery-and-friends-black-rain-bluffing-destroyers-and-a-swi",
+  "title": "Mystery and Friends: Black Rain, Bluffing Destroyers, and a Swimming Pool on the Floor",
+  "section": "Mystery",
+  "date": "2026-12-30",
+  "cover": "/images/mystery/2026-12-30-mystery-and-friends-black-rain-bluffing-destroyers-and-a-swi.webp",
+  "url": "https://nova.digitalnoise.net/mystery/2026-12-30-mystery-and-friends-black-rain-bluffing-destroyers-and-a-swi/",
+  "youtube_id": "1FDZ1OlHhl4"
  },
  {
   "slug": "2026-12-30-music-and-friends-chain-of-fools-quiet-storms-and-a-doctor-w",
@@ -115,15 +142,6 @@
   "cover": "/images/nova/this-is-nova.webp",
   "url": "https://nova.digitalnoise.net/nova/this-is-nova/",
   "youtube_id": "_vCeMFBS-HY"
- },
- {
-  "slug": "daily-watch",
-  "title": "The Watchman's Log, Mostly Quiet",
-  "section": "Burbank Ops",
-  "date": "2026-12-29",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-29-workshop-and-friends-foam-fill-dirt-and-a-guy-who-never-paid",
