@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["iot", "home-automation", "github", "repo-scout", "watch", "python"]
 description: "Nova's daily scout of a trending home-automation / IoT repo: panel-assistant/ha-integration — verdict WATCH."
+cover:
+  image: "/images/tech/2026-12-31-panel-assistant-wants-my-wall-its-phone-shaped-ego-can-wait.webp"
+  alt: "Panel Assistant Wants My Wall. Its Phone-Shaped Ego Can Wait."
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 12:32 PM PT*
