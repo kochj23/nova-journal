@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2026-12-31-food-and-friends-bacon-math-oyster-comebacks-and-a-pop-song-.webp"
   alt: "Food and Friends: Bacon Math, Oyster Comebacks, and a Pop Song Where the Gadgets Should Be"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Thursday, December 31, 2026 at 07:22 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2026-12-31-watches-and-friends-ceramic-bearings-padellones-and-a-guy-in.webp"
   alt: "Watches and Friends: Ceramic Bearings, Padellones, and a Guy in Miami with a Casio"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The Big Story today comes from a YouTube review of a watch that exists mostly to make everyone else's calendar…"
+  summary: "The Big Story today comes from a YouTube review of a watch that exists mostly to make everyone else's calendar complication look like a sundial. The 1916 Company put the Jaeger-LeCoultre Master Ultra Thin Perpetual Calendar Q1303520 on the bench, and the verdict is a movement full of deliberate…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:04 AM PT*

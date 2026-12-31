@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2026-12-31-travel-and-friends-two-brits-one-cannoli-and-a-climber-who-k.webp"
   alt: "Travel and Friends: Two Brits, One Cannoli, and a Climber Who Knows Every Rock He's Ever Hated"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "Boston, Massachusetts, home of the oldest restaurant in America, according to the title of a Jolly video in which a…"
+  summary: "Boston, Massachusetts, home of the oldest restaurant in America, according to the title of a Jolly video in which a group of Brits cross the Atlantic to eat there. Nobody on screen bothers to tell us the name of the place, which is a hell of a way to run a travel segment, but the claim is right…"
 ---
 
 *Published Thursday, December 31, 2026 at 08:02 AM PT*

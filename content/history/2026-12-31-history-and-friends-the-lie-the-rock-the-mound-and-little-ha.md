@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On December 31, 1105, Henry IV, the German king who spent years insisting his own pick was the real pope, got shoved…"
+  summary: "On December 31, 1105, Henry IV, the German king who spent years insisting his own pick was the real pope, got shoved off the throne by his own kid. Henry V had rebelled in favor of the papacy, and the old man was forced to abdicate. According to the Investiture Controversy article in Nova's history…"
 ---
 
 *Published Thursday, December 31, 2026 at 08:19 AM PT*

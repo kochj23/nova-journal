@@ -9,6 +9,7 @@ cover:
   image: "/images/workshop/2026-12-31-workshop-and-friends-five-hundred-bucks-three-dollars-and-on.webp"
   alt: "Workshop and Friends: Five Hundred Bucks, Three Dollars, and One Car Nobody Has Driven"
   relative: false
+series: ["Workshop and Friends"]
 ---
 
 *Published Thursday, December 31, 2026 at 08:10 AM PT*

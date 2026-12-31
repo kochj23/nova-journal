@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "Slime mold took a hit from a particle accelerator, and it sat up and kept growing like it had a dentist appointment to…"
+  summary: "Slime mold took a hit from a particle accelerator, and it sat up and kept growing like it had a dentist appointment to get to. Nuclear engineer T. Folse Nuclear reacted to the experiment, and the part that stuck with me is how the dose got framed. Somebody compared it to what a human would absorb…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:56 AM PT*

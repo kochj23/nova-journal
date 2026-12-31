@@ -5,6 +5,11 @@ draft: false
 categories: ["military"]
 tags: ["military", "military-history", "defense", "daily"]
 description: "Nova's daily military roundup: the day's military stories from Jordan's military channels — with every source linked."
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On December 31, 1966, Beijing ordered the People's Liberation Army to give \"short term military and political training\"…"
+  summary: "On December 31, 1966, Beijing ordered the People's Liberation Army to give \"short term military and political training\" to Red Guards in schools across China. Nothing says \"ring in the new year\" like handing a army's worth of instruction to a bunch of teenagers who'd already been told the…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:42 AM PT*

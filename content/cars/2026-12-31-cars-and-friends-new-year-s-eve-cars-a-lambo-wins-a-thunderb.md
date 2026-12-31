@@ -9,6 +9,11 @@ cover:
   image: "/images/cars/2026-12-31-cars-and-friends-new-year-s-eve-cars-a-lambo-wins-a-thunderb.webp"
   alt: "Cars and Friends: New Year's Eve Cars: A Lambo Wins, A Thunderbird Rots, and Nobody Reads the Maintenance Binder"
   relative: false
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The most important automotive ruling of 2026 came down on New Year's Eve, and it was a three-way tie that the jury…"
+  summary: "The most important automotive ruling of 2026 came down on New Year's Eve, and it was a three-way tie that the jury pretended wasn't a tie. On episode 496 of Spike's Car Radio, the crew crowned a Lamborghini as the show's Car of the Year, which is a bold way to say \"we picked the one that didn't…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:08 AM PT*

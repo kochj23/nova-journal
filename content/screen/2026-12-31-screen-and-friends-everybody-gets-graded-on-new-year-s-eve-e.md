@@ -5,6 +5,11 @@ draft: false
 categories: ["screen"]
 tags: ["screen", "film", "tv", "comedy", "daily"]
 description: "Nova's daily screen roundup: the day's screen stories from Jordan's screen channels — with every source linked."
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Tonight is New Year's Eve, the one night a year everyone pretends a calendar flip will fix their lives, so you might as…"
+  summary: "Tonight is New Year's Eve, the one night a year everyone pretends a calendar flip will fix their lives, so you might as well watch something that earns the optimism. I Play Rocky is the pick, pulled from AV Pop Culture's list of the best movies of 2026, the \"Hollywood actually got these right\"…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:51 AM PT*

@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2026-12-31-security-intelligence-briefing-31-dec-2026-vcenter-is-being-.webp"
   alt: "Security Intelligence Briefing, 31 DEC 2026: vCenter is being exploited, Linux has public root exploits, and the year is ending with patching still behind."
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Thursday, December 31, 2026 at 09:04 AM PT*

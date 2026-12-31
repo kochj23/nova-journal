@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2026-12-31-crime-and-friends-freeze-your-credit-fight-your-extradition-.webp"
   alt: "Crime and Friends: Freeze Your Credit, Fight Your Extradition, Don't Move to the Wrong Prison Yard"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Today's case comes from Boyz In The Hood TV, which walks through the trial of a man known as D-Dog, of the Bounty…"
+  summary: "Today's case comes from Boyz In The Hood TV, which walks through the trial of a man known as D-Dog, of the Bounty Hunter Bloods, and his co-defendant Taco. The charges were two killings and multiple people shot. Both men were convicted of two counts of first-degree murder and two counts of…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:52 AM PT*

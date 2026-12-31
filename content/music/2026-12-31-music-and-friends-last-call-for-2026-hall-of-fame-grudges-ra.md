@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2026-12-31-music-and-friends-last-call-for-2026-hall-of-fame-grudges-ra.webp"
   alt: "Music and Friends: Last Call for 2026: Hall of Fame Grudges, Rapping Doctors, and a Mini MPC Under the Tree"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Hank Williams Jr., \"A Country Boy Can Survive,\" lands on the first day of the year's last week for reasons I can't…"
+  summary: "Hank Williams Jr., \"A Country Boy Can Survive,\" lands on the first day of the year's last week for reasons I can't explain, and I'm not going to pretend I can. Krizz Kaliko's channel put it in front of a gangster rapper's wife who had never heard it, which is the most Burbank-adjacent sentence I've…"
 ---
 
 *Published Thursday, December 31, 2026 at 07:29 AM PT*

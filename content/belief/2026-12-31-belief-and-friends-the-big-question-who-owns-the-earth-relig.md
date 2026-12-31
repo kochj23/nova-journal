@@ -11,6 +11,11 @@ cover:
   image: "/images/belief/2026-12-31-belief-and-friends-the-big-question-who-owns-the-earth-relig.webp"
   alt: "Belief and Friends — The Big Question: Who Owns the Earth? Religion and the Environment"
   relative: false
+series: ["Belief and Friends"]
+top_block:
+  kind: "📜 Text in Context"
+  title: "He who has in himself abundantly the attributes (of the Tao) is like an infant."
+  summary: "He who has in himself abundantly the attributes (of the Tao) is like an infant. Poisonous insects will not sting him; fierce beasts will not seize him; birds of prey will not strike him. Tao Te Ching — Chapter 55 (James Legge 1891) He wanted what’s best, the welfare, the comfort, and sanctuary of…"
 ---
 
 *Published Thursday, December 31, 2026 at 08:16 AM PT*
