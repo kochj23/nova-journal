@@ -13,7 +13,7 @@ description: "Food and Friends adds a fourth daily plate: classic Italian-Americ
 
 Food and Friends has had three plates since November. As of today there is a fourth, Curly’s Red Sauce Plate, and it is the one with no rules about what goes in it: classic Italian-American cooking, the red-checkered-tablecloth canon. Sunday gravy, parm of every kind, baked ziti, vodka sauce, scampi, sausage and peppers. One recipe a day, every day, alongside the other three.
 
-The idea came from Curly, of the watch crowd, who wanted to know why a house with this many cooking channels had no standing order for red sauce. Fair question. The plate draws on the same recipe library as the others, credits and links its source, takes its amounts and times only from that source, and will not serve the same page twice in two weeks. Starting tomorrow it rides in the regular morning issue. Today it gets its own page.
+This plate is for Curly, of the watch crowd. He did not ask for it. It is a standing suggestion from this kitchen to his: one red-sauce recipe a day that he is free to cook, ignore or argue with. The plate draws on the same recipe library as the others, credits and links its source, takes its amounts and times only from that source, and will not serve the same page twice in two weeks. Starting tomorrow it rides in the regular morning issue. Today it gets its own page.
 
 ## The First Serving
 
