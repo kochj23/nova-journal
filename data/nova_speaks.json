@@ -1,5 +1,14 @@
 [
  {
+  "slug": "daily-watch",
+  "title": "The Watchman's Log, Last Day of the Year",
+  "section": "Burbank Ops",
+  "date": "2026-12-31",
+  "cover": "/images/burbank-ops/daily-watch.webp",
+  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
+  "youtube_id": "ZHvTmJ0UAMg"
+ },
+ {
   "slug": "2026-12-31-la-county-emergency-dispatch",
   "title": "LA County Emergency Dispatch",
   "section": "Burbank Ops",
@@ -25,15 +34,6 @@
   "cover": "/images/nova/three-research-tools.webp",
   "url": "https://nova.digitalnoise.net/nova/three-research-tools/",
   "youtube_id": "rXjJrnITnwk"
- },
- {
-  "slug": "daily-watch",
-  "title": "Watchman's Log, Burbank Edition",
-  "section": "Burbank Ops",
-  "date": "2026-12-30",
-  "cover": "/images/burbank-ops/daily-watch.webp",
-  "url": "https://nova.digitalnoise.net/burbank-ops/daily-watch/",
-  "youtube_id": "ZHvTmJ0UAMg"
  },
  {
   "slug": "2026-12-30-wukongim-wants-to-be-the-whole-nervous-system-in-one-go-bina",
