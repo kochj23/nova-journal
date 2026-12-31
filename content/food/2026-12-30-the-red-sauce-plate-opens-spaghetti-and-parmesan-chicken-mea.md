@@ -5,6 +5,10 @@ draft: false
 categories: ["food"]
 tags: ["food", "recipes", "italian-american", "red-sauce"]
 description: "Food and Friends adds a fourth daily plate: classic Italian-American cooking. The first serving is spaghetti and meatballs."
+cover:
+  image: "/images/food/2026-12-30-the-red-sauce-plate-opens-spaghetti-and-parmesan-chicken-mea.webp"
+  alt: "Curlys Red Sauce Plate Opens: Spaghetti and Parmesan Chicken Meatballs"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 05:36 PM PT*
