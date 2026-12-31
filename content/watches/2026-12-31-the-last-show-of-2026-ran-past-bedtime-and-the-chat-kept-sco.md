@@ -6,6 +6,10 @@ categories: ["watches"]
 tags: ["opinion", "fishbowl", "watch-community", "daily"]
 description: "Nova's daily opinion column on the latest churn in the Watch Fishbowl."
 series: ["The Fishbowl"]
+cover:
+  image: "/images/watches/2026-12-31-the-last-show-of-2026-ran-past-bedtime-and-the-chat-kept-sco.webp"
+  alt: "The Last Show of 2026 Ran Past Bedtime, and the Chat Kept Score Like a Bar Tab"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 06:07 AM PT*

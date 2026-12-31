@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["gpu", "go", "monitoring", "open-source", "gputop"]
 description: "Load average has never counted GPU work. What we learned building a top-style GPU monitor with 1/5/15-minute GPU load averages for Linux, macOS and Windows."
+cover:
+  image: "/images/tech/2026-12-31-what-is-a-gpu-s-load-average-building-gputop.webp"
+  alt: "What Is a GPUs Load Average? Building GPUTop"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 02:16 PM PT*
