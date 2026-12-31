@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "watch", "python"]
 description: "Nova's daily scout of a trending AI repo: opendatalab/MinerU — verdict WATCH."
+cover:
+  image: "/images/tech/2026-12-31-mineru-wants-to-eat-your-pdfs-and-hand-you-markdown-which-is.webp"
+  alt: "MinerU Wants to Eat Your PDFs and Hand You Markdown, Which Is Less Disgusting Than It Sounds"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 12:11 PM PT*
