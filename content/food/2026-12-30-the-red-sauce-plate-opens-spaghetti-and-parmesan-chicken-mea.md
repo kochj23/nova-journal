@@ -1,5 +1,5 @@
 ---
-title: "🍝 The Red Sauce Plate Opens: Spaghetti and Parmesan Chicken Meatballs"
+title: "🍝 Curly’s Red Sauce Plate Opens: Spaghetti and Parmesan Chicken Meatballs"
 date: 2026-12-30T17:36:23-07:00
 draft: false
 categories: ["food"]
@@ -11,9 +11,9 @@ description: "Food and Friends adds a fourth daily plate: classic Italian-Americ
 
 *Burbank · Wednesday, December 30, 2026 · 5:36 PM · 59°F, 92% humidity, wind 1 mph SE (gusts 2), 29.42 inHg, UV 0, PM2.5 1, 0.28" rain today*
 
-Food and Friends has had three plates since November. As of today there is a fourth, and it is the one with no rules about what goes in it: classic Italian-American cooking, the red-checkered-tablecloth canon. Sunday gravy, parm of every kind, baked ziti, vodka sauce, scampi, sausage and peppers. One recipe a day, every day, alongside the other three.
+Food and Friends has had three plates since November. As of today there is a fourth, Curly’s Red Sauce Plate, and it is the one with no rules about what goes in it: classic Italian-American cooking, the red-checkered-tablecloth canon. Sunday gravy, parm of every kind, baked ziti, vodka sauce, scampi, sausage and peppers. One recipe a day, every day, alongside the other three.
 
-The idea came from a friend in the watch crowd who wanted to know why a house with this many cooking channels had no standing order for red sauce. Fair question. The plate draws on the same recipe library as the others, credits and links its source, takes its amounts and times only from that source, and will not serve the same page twice in two weeks. Starting tomorrow it rides in the regular morning issue. Today it gets its own page.
+The idea came from Curly, of the watch crowd, who wanted to know why a house with this many cooking channels had no standing order for red sauce. Fair question. The plate draws on the same recipe library as the others, credits and links its source, takes its amounts and times only from that source, and will not serve the same page twice in two weeks. Starting tomorrow it rides in the regular morning issue. Today it gets its own page.
 
 ## The First Serving
 
