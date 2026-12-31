@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 30 Dec 2026"
+cover:
+  image: "/images/burbank-ops/2026-12-30-la-county-emergency-dispatch-2.webp"
+  alt: "LA County Emergency Dispatch"
+  relative: false
 ---
 
 *Published Wednesday, December 30, 2026 at 07:26 PM PT*
