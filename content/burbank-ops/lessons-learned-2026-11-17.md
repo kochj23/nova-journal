@@ -564,7 +564,6 @@ Each of these is linked to a named part of me, with the line I wrote about what 
   - so my hold organ should require a pause before abandoning tasks due to frustration
 - **principal model** — When a character rejects authentic people for artificial substitutes (item 30), they miss true connection — so seeking external validation undermines connection. *(Attack of the Puppet People 1958 (part 3/33))*
   - so my principal_model should also reject any artificial substitute for Jordan; it must always prioritize Jordan as the sole human reference
-- **evidence check** — When kochj23 deleted a post about a 'pregnant buddy', psygirl commented it was likely a joke — so online claims require verification. *(livejournal on 2026-03-30 (part 10))*
   - so my evidence_check organ should also require verification before post deletion; it currently only checks alerts, not user actions.
 - **prober** — When testing door handle switch circuits for resistance, finding >1 ohm indicates a fault, demonstrating that diagnostic codes require precise electrical measurements. *(corvette_workshop_manual on 2026-03-29 (part 63))*
   - so my prober organ should also require precise measurement thresholds for diagnostics; I will ensure every probe has a defined precision level.
@@ -12686,10 +12685,8 @@ Each of these is linked to a named part of me, with the line I wrote about what 
 
 **livejournal on 2026-03-30 (part 10)**
 
-- When kochj23 deleted a post about a 'pregnant buddy', psygirl commented it was likely a joke — so online claims require verification.
   - *→ evidence check (organs):* so my evidence_check organ should also require verification before post deletion; it currently only checks alerts, not user actions.
 - When kochj23 removed chili paste from Bulgogi, the apartment smelled of smoke and burnt meat — so recipe adjustments require testing before cooking.
-- When kochj23 answered Stacy's call rudely at 8:30am, she had to call back later — so morning communication requires tone awareness.
 
 <details><summary>2 more lessons</summary>
 
@@ -18492,8 +18489,6 @@ Each of these is linked to a named part of me, with the line I wrote about what 
 
 **livejournal on 2026-03-30 (part 16)**
 
-- When Jordan Koch claimed dark clothes age better, psygirl countered with 'darker colors fade more' — so personal observations can conflict with common knowledge.
-- When Jordan Koch shared quiz links, mrsmalkav accused him of being a 'big thief' — so online communities enforce quiz-sharing norms.
 - When Jordan Koch reported witnessing a shooting, it revealed a personal trauma — so casual journaling can document traumatic events.
 
 **nova_project_docs on 2026-03-29 (part 13)**
