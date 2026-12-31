@@ -43,6 +43,10 @@ On Apple silicon the GPU shares system memory, so the total is the machine's RAM
 
 GPUTop has run on real Apple, AMD and Intel hardware. The NVIDIA path and the Windows port are built and tested against recorded samples only; the Windows build has passed a smoke test in CI and has never met a real Windows GPU. The README says the same thing, in a table, because a support matrix that hides its untested rows is worse than no matrix.
 
+## See it run
+
+There is a three-minute narrated tour on YouTube, recorded on a Mac and two Linux machines: [youtu.be/lc9gEUPa9Jw](https://youtu.be/lc9gEUPa9Jw).
+
 ## Using it
 
 `gputop` gives the live display. `gputop load` prints the three averages. `gputop serve` keeps history and answers JSON and Prometheus requests on localhost, GET only. `gputop --json` gives one snapshot for scripts. No root, no C compiler, about 3,500 lines.
