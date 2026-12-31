@@ -167,7 +167,7 @@ Nova's 1.48M memories span 409 domains including:
 - **13K** Slack messages
 - **11K** Corvette workshop manual pages
 - **10K** geology, local knowledge
-- **8K** each: Robotech, neuroscience, LiveJournal, sci-fi, music history
+- **8K** each: Robotech, neuroscience, sci-fi, music history
 - **7K** each: hardcore punk, cooking, occult texts, Apple Health data
 - And 370+ other domains (linguistics, jazz, architecture, law, no-wave, EDM, botany...)
 
