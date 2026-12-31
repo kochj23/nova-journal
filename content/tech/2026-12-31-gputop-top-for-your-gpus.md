@@ -11,9 +11,9 @@ cover:
   relative: false
 ---
 
-*A comprehensive walkthrough — the video below was captured live on an Apple M3 Ultra; the narration is an AI voice (XTTS, "Gracie Wise").*
+*A comprehensive walkthrough — the video below shows the same binary live on an Apple M3 Ultra and, cross-compiled, on a Linux node with an AMD Radeon; the narration is an AI voice (XTTS, "Gracie Wise").*
 
-{{< youtube UDxZpO_Ay0U >}}
+{{< youtube hDR3_2DSmv4 >}}
 
 ## The number every other GPU monitor forgets
 
