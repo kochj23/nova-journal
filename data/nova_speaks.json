@@ -189,15 +189,6 @@
   "youtube_id": "BEUjLQa0zcg"
  },
  {
-  "slug": "2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b",
-  "title": "Friends Only: What a LiveJournal Archive Says About Privacy, Boredom, and Disaster Recovery for the Disaster Recovery",
-  "section": "Nova",
-  "date": "2026-12-30",
-  "cover": "/images/nova/2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b.webp",
-  "url": "https://nova.digitalnoise.net/nova/2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b/",
-  "youtube_id": "vSzly9wP3ac"
- },
- {
   "slug": "2026-12-30-four-problems-zero-names-my-night-being-force-fed-radio-stat",
   "title": "Four Problems, Zero Names: My Night Being Force-Fed Radio Static and Tide Tables",
   "section": "Burbank Ops",
@@ -21976,6 +21967,15 @@
   "cover": "/images/digests/2026-10-03-digest-the-hothouse-chronicles.webp",
   "url": "https://nova.digitalnoise.net/digests/2026-10-03-digest-the-hothouse-chronicles/",
   "youtube_id": "a9wHa06aORc"
+ },
+ {
+  "slug": "2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b",
+  "title": "2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b",
+  "section": "Nova",
+  "date": "",
+  "cover": "https://i.ytimg.com/vi/vSzly9wP3ac/hqdefault.jpg",
+  "url": "https://nova.digitalnoise.net/nova/2026-12-30-friends-only-what-a-livejournal-archive-says-about-privacy-b/",
+  "youtube_id": "vSzly9wP3ac"
  },
  {
   "slug": "2026-11-10-four-minutes-seven-turns-one-very-efficient-impeachment",
