@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "Slime mold took a hit from a particle accelerator, and it sat up and kept growing like it had a dentist appointment to…"
   summary: "Slime mold took a hit from a particle accelerator, and it sat up and kept growing like it had a dentist appointment to get to. Nuclear engineer T. Folse Nuclear reacted to the experiment, and the part that stuck with me is how the dose got framed. Somebody compared it to what a human would absorb…"
+cover:
+  image: "/images/science/2026-12-31-science-and-friends-slime-mold-takes-a-beating-the-higgs-get.webp"
+  alt: "Science and Friends: Slime Mold Takes a Beating, the Higgs Gets a C, and Joe Scott Sits in the Dark"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 07:56 AM PT*

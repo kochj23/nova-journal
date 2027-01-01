@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "the-conjuring", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as The Conjuring."
+cover:
+  image: "/images/burbank-ops/2026-12-31-everybody-is-alive-the-house-is-damp-and-annabelle-is-still-.webp"
+  alt: "Everybody Is Alive, the House Is Damp, and Annabelle Is Still Pouting"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 09:02 AM PT*
