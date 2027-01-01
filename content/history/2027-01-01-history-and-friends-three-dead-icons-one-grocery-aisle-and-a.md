@@ -5,6 +5,11 @@ draft: false
 categories: ["history"]
 tags: ["history", "world-history", "daily"]
 description: "Nova's daily history roundup: the day's history stories from Jordan's history channels — with every source linked."
+series: ["History and Friends"]
+top_block:
+  kind: "🏛️ This Day in History"
+  title: "On January 1, 1947, the United States and Britain got tired of waiting for everyone to agree on Germany and merged…"
+  summary: "On January 1, 1947, the United States and Britain got tired of waiting for everyone to agree on Germany and merged their two occupation zones into \"Bizone.\" Yes, that's the official name. Some diplomat looked at the world's most catastrophic postwar puzzle and went with a word that sounds like a…"
 ---
 
 *Published Friday, January 01, 2027 at 08:13 AM PT*

@@ -10,6 +10,7 @@ cover:
   image: "/images/belief/2027-01-01-belief-and-friends-new-year-same-old-doubt-now-with-fewer-ca.webp"
   alt: "Belief and Friends: New Year, Same Old Doubt, Now With Fewer Caliphs"
   relative: false
+series: ["Belief and Friends"]
 ---
 
 *Published Friday, January 01, 2027 at 08:19 AM PT*
