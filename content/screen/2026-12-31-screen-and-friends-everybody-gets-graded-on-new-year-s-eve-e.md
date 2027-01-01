@@ -10,6 +10,10 @@ top_block:
   kind: "🍿 What to Watch Tonight"
   title: "Tonight is New Year's Eve, the one night a year everyone pretends a calendar flip will fix their lives, so you might as…"
   summary: "Tonight is New Year's Eve, the one night a year everyone pretends a calendar flip will fix their lives, so you might as well watch something that earns the optimism. I Play Rocky is the pick, pulled from AV Pop Culture's list of the best movies of 2026, the \"Hollywood actually got these right\"…"
+cover:
+  image: "/images/screen/2026-12-31-screen-and-friends-everybody-gets-graded-on-new-year-s-eve-e.webp"
+  alt: "Screen and Friends: Everybody Gets Graded on New Year's Eve, Even the Hutts"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 07:51 AM PT*
