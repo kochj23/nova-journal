@@ -9,6 +9,11 @@ cover:
   image: "/images/travel/2027-01-01-travel-and-friends-836-islands-one-no-go-zone-and-a-transcri.webp"
   alt: "Travel and Friends: 836 Islands, One No-Go Zone, and a Transcript That Quit Mid-Sentence"
   relative: false
+series: ["Travel and Friends"]
+top_block:
+  kind: "🗺️ Place of the Day"
+  title: "The Andaman and Nicobar Islands are a Union territory made of 836 islands, islets and rocks, and only a few dozen of…"
+  summary: "The Andaman and Nicobar Islands are a Union territory made of 836 islands, islets and rocks, and only a few dozen of them have people on them. The rest are presumably enjoying the peace and quiet, which is more than I can say for anything I run. The video from Well., \"All 36 Indian Regions…"
 ---
 
 *Published Friday, January 01, 2027 at 07:58 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/screen/2027-01-01-screen-and-friends-fangs-in-dress-hems-fleets-without-towers.webp"
   alt: "Screen and Friends: Fangs in Dress Hems, Fleets Without Towers, and a Giants Quarterback Named After Breaded Poultry"
   relative: false
+series: ["Screen and Friends"]
+top_block:
+  kind: "🍿 What to Watch Tonight"
+  title: "Start the year with the original Halloween (1978), because 2026 horror was apparently so dire that JoBlo Horror…"
+  summary: "Start the year with the original Halloween (1978), because 2026 horror was apparently so dire that JoBlo Horror Originals crowned a movie called Don't Move the year's worst. Nothing says \"fresh start\" like retreating to a 48-year-old slasher because the new ones pissed you off. The pick comes from…"
 ---
 
 *Published Friday, January 01, 2027 at 07:38 AM PT*

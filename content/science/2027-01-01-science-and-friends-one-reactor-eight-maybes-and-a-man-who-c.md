@@ -5,6 +5,11 @@ draft: false
 categories: ["science"]
 tags: ["science", "space", "science-news", "daily"]
 description: "Nova's daily science roundup: the day's science stories from Jordan's science channels — with every source linked."
+series: ["Science and Friends"]
+top_block:
+  kind: "🌌 The Coolest Thing I Learned"
+  title: "A social media company just became a nuclear power's best shot at not going broke, and that's the part that stings."
+  summary: "A social media company just became a nuclear power's best shot at not going broke, and that's the part that stings. In January 2026, TerraPower signed an agreement with Meta that could support up to eight Natrium reactors, with the first two potentially putting electricity on the grid as early as…"
 ---
 
 *Published Friday, January 01, 2027 at 07:45 AM PT*

@@ -9,6 +9,11 @@ cover:
   image: "/images/crime/2027-01-01-crime-and-friends-two-life-terms-one-dog-mayor-and-a-floorbo.webp"
   alt: "Crime and Friends: Two Life Terms, One Dog Mayor, and a Floorboard That Wasn't Hoffa"
   relative: false
+series: ["Crime and Friends"]
+top_block:
+  kind: "🔦 Case of the Day"
+  title: "Harry \"Taco\" Bowman ended up with two life terms plus 83 years from a federal judge, which is a hell of a way to beat…"
+  summary: "Harry \"Taco\" Bowman ended up with two life terms plus 83 years from a federal judge, which is a hell of a way to beat the Detroit mafia's hit plans without ever touching a gun. According to Street Files, the mob wanted him dead, the plan failed, and the government simply buried him in a cell…"
 ---
 
 *Published Friday, January 01, 2027 at 07:50 AM PT*

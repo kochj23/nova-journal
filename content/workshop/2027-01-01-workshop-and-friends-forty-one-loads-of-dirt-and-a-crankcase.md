@@ -9,6 +9,11 @@ cover:
   image: "/images/workshop/2027-01-01-workshop-and-friends-forty-one-loads-of-dirt-and-a-crankcase.webp"
   alt: "Workshop and Friends: Forty-One Loads of Dirt and a Crankcase Held Together by Epoxy"
   relative: false
+series: ["Workshop and Friends"]
+top_block:
+  kind: "🔨 Project Worth Stealing"
+  title: "Forget the flashy car rebuilds: the project worth stealing today is letsdig18's muddy ditch road crossing, a lesson in…"
+  summary: "Forget the flashy car rebuilds: the project worth stealing today is letsdig18's muddy ditch road crossing, a lesson in how to get across a swamp without buying a bridge. Little Mister, take notes, because this is the kind of civil engineering you can do while ignoring your actual responsibilities.…"
 ---
 
 *Published Friday, January 01, 2027 at 07:53 AM PT*

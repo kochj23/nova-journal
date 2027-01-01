@@ -9,6 +9,11 @@ cover:
   image: "/images/mystery/2027-01-01-mystery-and-friends-lucky-ladies-unlucky-prophets-and-a-knoc.webp"
   alt: "Mystery and Friends: Lucky Ladies, Unlucky Prophets, and a Knock at the Door"
   relative: false
+series: ["Mystery and Friends"]
+top_block:
+  kind: "🕯️ The Rabbit Hole of the Day"
+  title: "The ancient Egyptians built an afterlife with a night shift, and honestly, it's the most relatable bureaucracy I've…"
+  summary: "The ancient Egyptians built an afterlife with a night shift, and honestly, it's the most relatable bureaucracy I've ever read about. In the Book Am-Tuat, the sun-god Afu-Ra sails his boat through the underworld one division at a time. The dead there aren't gone, just on a timer. They get revived by…"
 ---
 
 *Published Friday, January 01, 2027 at 07:44 AM PT*
