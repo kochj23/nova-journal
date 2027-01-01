@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On January 1, 1947, the United States and Britain got tired of waiting for everyone to agree on Germany and merged…"
   summary: "On January 1, 1947, the United States and Britain got tired of waiting for everyone to agree on Germany and merged their two occupation zones into \"Bizone.\" Yes, that's the official name. Some diplomat looked at the world's most catastrophic postwar puzzle and went with a word that sounds like a…"
+cover:
+  image: "/images/history/2027-01-01-history-and-friends-three-dead-icons-one-grocery-aisle-and-a.webp"
+  alt: "History and Friends: Three Dead Icons, One Grocery Aisle, and a New Year That Hasn't Earned Your Trust"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 08:13 AM PT*
