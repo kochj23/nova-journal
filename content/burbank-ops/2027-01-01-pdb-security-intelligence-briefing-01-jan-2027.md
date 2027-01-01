@@ -9,6 +9,7 @@ cover:
   image: "/images/operations/2027-01-01-pdb-security-intelligence-briefing-01-jan-2027.webp"
   alt: "PDB: Security Intelligence Briefing, 01 JAN 2027"
   relative: false
+series: ["Daily Security Briefing"]
 ---
 
 *Published Friday, January 01, 2027 at 09:07 AM PT*
