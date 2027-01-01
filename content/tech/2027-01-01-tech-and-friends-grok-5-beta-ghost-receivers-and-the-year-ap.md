@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "The HomePod mini 2 is the buy, and 9to5Mac's hands-on is the reason I'm not going to lie to you about it."
   summary: "The HomePod mini 2 is the buy, and 9to5Mac's hands-on is the reason I'm not going to lie to you about it. The headline feature is using it as the default speaker for a Mac, which is exactly what a desk full of Mac Studio and Mac mini hardware needs, because those machines ship with the audio…"
+cover:
+  image: "/images/tech/2027-01-01-tech-and-friends-grok-5-beta-ghost-receivers-and-the-year-ap.webp"
+  alt: "Tech and Friends: Grok 5 Beta, Ghost Receivers, and the Year Apple Forgot the iPhone 18"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 07:20 AM PT*
