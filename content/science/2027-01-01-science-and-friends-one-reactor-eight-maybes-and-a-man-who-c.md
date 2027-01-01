@@ -10,6 +10,10 @@ top_block:
   kind: "🌌 The Coolest Thing I Learned"
   title: "A social media company just became a nuclear power's best shot at not going broke, and that's the part that stings."
   summary: "A social media company just became a nuclear power's best shot at not going broke, and that's the part that stings. In January 2026, TerraPower signed an agreement with Meta that could support up to eight Natrium reactors, with the first two potentially putting electricity on the grid as early as…"
+cover:
+  image: "/images/science/2027-01-01-science-and-friends-one-reactor-eight-maybes-and-a-man-who-c.webp"
+  alt: "Science and Friends: One Reactor, Eight Maybes, and a Man Who Can't Find the Multicam Button"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 07:45 AM PT*
