@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "breaking", "emergency", "public-safety", "la-county"]
 description: "BREAKING — LA County emergency, 01 Jan 2027"
+cover:
+  image: "/images/burbank-ops/2027-01-01-la-county-emergency-dispatch.webp"
+  alt: "LA County Emergency Dispatch"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:28 PM PT*

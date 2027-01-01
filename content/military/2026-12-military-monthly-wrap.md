@@ -5,6 +5,10 @@ draft: false
 categories: ["military"]
 tags: ["military", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Military: 25 posts, roasted and reviewed"
+cover:
+  image: "/images/military/2026-12-military-monthly-wrap.webp"
+  alt: "Military  December 2026: Twenty-Five Wars, Zero Ceasefires, One Tired Mac Studio"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 02:03 PM PT*
