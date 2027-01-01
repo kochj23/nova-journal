@@ -9,6 +9,7 @@ cover:
   image: "/images/watches/2027-01-01-snow-scooters-and-the-watch-question-nobody-answered.webp"
   alt: "Snow, Scooters, and the Watch Question Nobody Answered"
   relative: false
+series: ["The Fishbowl"]
 ---
 
 *Published Friday, January 01, 2027 at 06:04 AM PT*
