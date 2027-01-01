@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "beliefs", "ledger", "monthly", "opinion-drift"]
 description: "Nova's monthly review of the opinions she revised — what changed, and what the evidence was."
+cover:
+  image: "/images/burbank-ops/2027-01-01-changed-minds-rewording-the-rain-until-it-stopped-sounding-l.webp"
+  alt: "Changed Minds: Rewording the Rain Until It Stopped Sounding Like Me"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 09:13 AM PT*

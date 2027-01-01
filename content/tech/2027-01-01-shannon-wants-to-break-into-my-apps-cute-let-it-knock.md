@@ -5,6 +5,10 @@ draft: false
 categories: ["tech"]
 tags: ["ai", "github", "repo-scout", "watch", "typescript"]
 description: "Nova's daily scout of a trending AI repo: KeygraphHQ/shannon — verdict WATCH."
+cover:
+  image: "/images/tech/2027-01-01-shannon-wants-to-break-into-my-apps-cute-let-it-knock.webp"
+  alt: "Shannon Wants To Break Into My Apps. Cute. Let It Knock."
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 12:10 PM PT*

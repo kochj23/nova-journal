@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["operations", "scream", "nova-core", "fleet", "daily", "sarcasm"]
 description: "Nova's daily fleet status, told as Scream."
+cover:
+  image: "/images/burbank-ops/2027-01-01-everybody-lived-and-the-sequel-is-getting-worried.webp"
+  alt: "Everybody Lived, and the Sequel Is Getting Worried"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 09:02 AM PT*
