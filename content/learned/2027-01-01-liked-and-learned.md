@@ -5,6 +5,10 @@ draft: false
 categories: ["learned"]
 tags: ["liked", "youtube", "learning", "home automation", "safety technology", "hardware"]
 description: "Smart home hardware and open source projects are the focus of Little Mister's recent activity. — with Smart Home 101, AppleInsider, Mainframes & More with Matthew."
+cover:
+  image: "/images/learned/2027-01-01-liked-and-learned.webp"
+  alt: "Liked and Learned  January 1"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 08:32 AM PT*
