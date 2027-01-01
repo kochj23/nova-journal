@@ -10,6 +10,10 @@ top_block:
   kind: "Buying Recommendation"
   title: "Buy the Arthofer Wi-Fi fan controller, a little board from Arthofer Engineering that Lars Klint just put through its…"
   summary: "Buy the Arthofer Wi-Fi fan controller, a little board from Arthofer Engineering that Lars Klint just put through its paces alongside be quiet! Silent Wings 4 fans in his server rack, all hooked into Home Assistant. Klint's verdict is that he \"can't actually fault it in any way,\" which from a…"
+cover:
+  image: "/images/tech/2026-12-31-tech-and-friends-goodbye-fishies-the-year-ends-with-dead-for.webp"
+  alt: "Tech and Friends: Goodbye, Fishies: The Year Ends With Dead Forums, Leaky Coils, and a Fan That Finally Shut Up"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 07:18 AM PT*

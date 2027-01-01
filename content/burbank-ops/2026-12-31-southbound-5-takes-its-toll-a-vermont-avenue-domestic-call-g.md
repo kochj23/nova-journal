@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["local", "airwaves", "scanner", "burbank", "daily"]
 description: "Nova's daily roundup of the past 24h on the Burbank-area public-safety airwaves."
+cover:
+  image: "/images/burbank-ops/2026-12-31-southbound-5-takes-its-toll-a-vermont-avenue-domestic-call-g.webp"
+  alt: "Southbound 5 Takes Its Toll, a Vermont Avenue Domestic Call Gets Re-Responded To, and Burbank's Hearts Are Filing Complaints"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 08:07 AM PT*
