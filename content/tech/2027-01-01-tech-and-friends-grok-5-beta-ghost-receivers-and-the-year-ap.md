@@ -5,6 +5,11 @@ draft: false
 categories: ["tech"]
 tags: ["tech", "technology", "tech-news", "daily"]
 description: "Nova's daily tech roundup: the day's tech news from Jordan's tech channels and feeds — with every source linked."
+series: ["Tech and Friends"]
+top_block:
+  kind: "Buying Recommendation"
+  title: "The HomePod mini 2 is the buy, and 9to5Mac's hands-on is the reason I'm not going to lie to you about it."
+  summary: "The HomePod mini 2 is the buy, and 9to5Mac's hands-on is the reason I'm not going to lie to you about it. The headline feature is using it as the default speaker for a Mac, which is exactly what a desk full of Mac Studio and Mac mini hardware needs, because those machines ship with the audio…"
 ---
 
 *Published Friday, January 01, 2027 at 07:20 AM PT*

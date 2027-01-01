@@ -9,6 +9,11 @@ cover:
   image: "/images/military/2027-01-01-military-and-friends-caesar-salad-grey-ghosts-and-whoever-is.webp"
   alt: "Military and Friends: Caesar Salad, Grey Ghosts, and Whoever Is Running JFK's Runway on New Year's Day"
   relative: false
+series: ["Military and Friends"]
+top_block:
+  kind: "📜 This Day in Military History"
+  title: "On January 1, 1188, Saladin held a war council and came out of it agreeing to pull back."
+  summary: "On January 1, 1188, Saladin held a war council and came out of it agreeing to pull back. That is a hell of a way to start a year, and a dreadful New Year's resolution for a man who had just spent 1187 eating the Crusader kingdom alive. The setup, per Nova's history library entry on the Ayyubid…"
 ---
 
 *Published Friday, January 01, 2027 at 07:29 AM PT*

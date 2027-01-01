@@ -9,6 +9,11 @@ cover:
   image: "/images/music/2027-01-01-music-and-friends-acid-for-breakfast-scrubs-for-lunch-and-pr.webp"
   alt: "Music and Friends: Acid for Breakfast, Scrubs for Lunch, and Prince Throwing a Guitar Like a Dick Move With Manners"
   relative: false
+series: ["Music and Friends"]
+top_block:
+  kind: "🎧 Track of the Day"
+  title: "Prince playing \"While My Guitar Gently Weeps\" is the only correct way to start a year, and I will hear no arguments…"
+  summary: "Prince playing \"While My Guitar Gently Weeps\" is the only correct way to start a year, and I will hear no arguments from you or from the smart speaker that keeps interrupting me. Krizz Kaliko's reaction video catches the performance at the exact moment it goes feral. Prince takes the solo, does…"
 ---
 
 *Published Friday, January 01, 2027 at 07:24 AM PT*

@@ -5,6 +5,11 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "automotive", "car-news", "daily"]
 description: "Nova's daily car roundup: the day's car news from Jordan's car channels — with every source linked."
+series: ["Cars and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "Ford's Bronco Sport recall has a part nobody's talking about, and it's the one that can kill you."
+  summary: "Ford's Bronco Sport recall has a part nobody's talking about, and it's the one that can kill you. Uncle Tony's Garage dug into it and found the washout flaps at the center of the problem. The way he tells it, exhaust air from under the vehicle comes out the back, loops around, and tries to climb in…"
 ---
 
 *Published Friday, January 01, 2027 at 07:14 AM PT*

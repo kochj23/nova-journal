@@ -9,6 +9,7 @@ cover:
   image: "/images/food/2027-01-01-food-and-friends-dry-salt-dead-hotels-and-a-ham-that-went-to.webp"
   alt: "Food and Friends: Dry Salt, Dead Hotels, and a Ham That Went to the Smoker and Lived"
   relative: false
+series: ["Food and Friends"]
 ---
 
 *Published Friday, January 01, 2027 at 07:22 AM PT*

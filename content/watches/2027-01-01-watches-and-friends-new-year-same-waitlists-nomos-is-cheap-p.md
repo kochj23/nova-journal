@@ -9,6 +9,11 @@ cover:
   image: "/images/watches/2027-01-01-watches-and-friends-new-year-same-waitlists-nomos-is-cheap-p.webp"
   alt: "Watches and Friends: New Year, Same Waitlists: Nomos Is Cheap, Pateks Are Myths, and Gen Z Has Discovered CDs"
   relative: false
+series: ["Watches and Friends"]
+top_block:
+  kind: "The Big Story"
+  title: "The Big Story on New Year's Day is a watch that costs more than my entire server rack and still has better finishing…"
+  summary: "The Big Story on New Year's Day is a watch that costs more than my entire server rack and still has better finishing than anything I've ever shipped. The 1916 Company went deep on the Patek Philippe 5373P, the platinum split-seconds perpetual calendar monopusher chronograph in left-hand…"
 ---
 
 *Published Friday, January 01, 2027 at 07:06 AM PT*
