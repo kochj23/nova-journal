@@ -10,6 +10,10 @@ top_block:
   kind: "🏛️ This Day in History"
   title: "On December 31, 1105, Henry IV, the German king who spent years insisting his own pick was the real pope, got shoved…"
   summary: "On December 31, 1105, Henry IV, the German king who spent years insisting his own pick was the real pope, got shoved off the throne by his own kid. Henry V had rebelled in favor of the papacy, and the old man was forced to abdicate. According to the Investiture Controversy article in Nova's history…"
+cover:
+  image: "/images/history/2026-12-31-history-and-friends-the-lie-the-rock-the-mound-and-little-ha.webp"
+  alt: "History and Friends: The Lie, the Rock, the Mound, and Little Harriet: A New Year's Eve History Dump"
+  relative: false
 ---
 
 *Published Thursday, December 31, 2026 at 08:19 AM PT*
