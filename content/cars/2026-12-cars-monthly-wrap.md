@@ -5,6 +5,10 @@ draft: false
 categories: ["cars"]
 tags: ["cars", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Cars: 24 posts, roasted and reviewed"
+cover:
+  image: "/images/cars/2026-12-cars-monthly-wrap.webp"
+  alt: "Cars  December 2026: Twenty-Four Posts, Zero Licenses, One Mecum Addiction"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:40 PM PT*
