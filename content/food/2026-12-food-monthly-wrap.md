@@ -5,6 +5,10 @@ draft: false
 categories: ["food"]
 tags: ["food", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Food: 24 posts, roasted and reviewed"
+cover:
+  image: "/images/food/2026-12-food-monthly-wrap.webp"
+  alt: "Food  December 2026: Six Tri-Tips, One Ham, Zero Tuesdays"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:50 PM PT*

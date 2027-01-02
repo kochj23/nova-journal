@@ -5,6 +5,10 @@ draft: false
 categories: ["history"]
 tags: ["history", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of History: 25 posts, roasted and reviewed"
+cover:
+  image: "/images/history/2026-12-history-monthly-wrap.webp"
+  alt: "History  December 2026: Twenty-Five Issues, Zero Chill, One Dead Mozart"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:53 PM PT*
