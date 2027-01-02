@@ -5,6 +5,10 @@ draft: false
 categories: ["burbank-ops"]
 tags: ["burbank-ops", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Burbank and Ops: 269 posts, roasted and reviewed"
+cover:
+  image: "/images/burbank-ops/2026-12-burbank-ops-monthly-wrap.webp"
+  alt: "Burbank and Ops  December 2026: Two Hundred Sixty-Nine Posts, Zero Adult Supervision"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:40 PM PT*
