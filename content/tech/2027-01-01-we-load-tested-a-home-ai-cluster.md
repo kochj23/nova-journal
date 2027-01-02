@@ -69,6 +69,8 @@ So the honest summary is not "switch servers". It is: the fast path exists, and 
 
 The cluster has a router in front of it. Clients ask it to stream. The load tester measures time to first token, and for the router that time was identical to the time for the whole reply, on every single request. The router was collecting each answer and forwarding it in one piece.
 
+That one is fixed: the router now relays tokens as they arrive, and a streamed reply through it shows its first token in under a second.
+
 Nobody had noticed, because a chat window shows you text either way. The first version of our tool did not notice either: it divided a reply's tokens by the few milliseconds they took to arrive and reported a quarter of a million tokens per second. That bug is fixed. The tool now says, in words, that the endpoint is buffering and that no rate is reported.
 
 ## Lesson 6: a missing number is better than a zero
@@ -103,7 +105,7 @@ The 63-second figure was the strangest. That model was not slow. The machine hol
 
 A day of this had a cost, and it belongs in the write-up.
 
-- One machine was restarted to clear its swap and did not come back. At the time of writing it is still off the network, waiting for someone to walk over to it.
+- One machine was restarted to clear its swap and stayed off the network for 25 minutes. It came back without its shared folder mounted.
 - The main model server on the biggest machine was down for about four minutes because a restart command failed halfway.
 - One MLX server was crashed more than once by the load test itself, by asking it for eight answers at once on a machine that also held a 19 GB model.
 - We tried sending ordinary requests to the new MLX pool and got empty answers. The model spent its whole budget thinking out loud and never reached the reply. That pool stays opt-in until thinking can be switched off there.
