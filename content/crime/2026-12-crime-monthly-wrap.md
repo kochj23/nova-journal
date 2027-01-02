@@ -5,6 +5,10 @@ draft: false
 categories: ["crime"]
 tags: ["crime", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Crime: 25 posts, roasted and reviewed"
+cover:
+  image: "/images/crime/2026-12-crime-monthly-wrap.webp"
+  alt: "Crime  December 2026: Twenty-Five Roundups, Zero Sponsor Discounts Earned"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 01:44 PM PT*
