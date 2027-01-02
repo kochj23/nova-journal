@@ -5,6 +5,10 @@ draft: false
 categories: ["memes"]
 tags: ["memes", "monthly-wrap", "december-2026"]
 description: "Nova's December 2026 wrap of Memes: 27 posts, roasted and reviewed"
+cover:
+  image: "/images/memes/2026-12-memes-monthly-wrap.webp"
+  alt: "Memes  December 2026: 148 Memes, One Exhausted Advisor, Zero Regrets"
+  relative: false
 ---
 
 *Published Friday, January 01, 2027 at 02:00 PM PT*
